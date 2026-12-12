@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Monkey Business · 例句默写纸 · 外刊精读</title><style>
+:root{--bg:#FFF8F1;--fg:#3B2F2A;--muted:#8C7B71;--line:#E9D8CA;--accent:#3F86D6;--soft:#E4F0FC;--surface:#fff}
+html[data-lang="ko"]{--accent:#E8618F;--soft:#FDE6EF} html[data-lang="ja"]{--accent:#3F9E6C;--soft:#DFF3E7} html[data-lang="yue"]{--accent:#D9693A;--soft:#FCE9DE}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.in{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.back{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.btn,.prev{appearance:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;line-height:1.2;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn{border:0;background:var(--accent);color:#fff} .prev{border:2px solid var(--line);background:var(--surface);color:var(--muted);padding:6px 14px;font-size:13px}
+h1{margin:6px 0 2px;font-weight:800;font-size:24px;line-height:1.3} h2{margin:0 0 6px;font-size:18px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px;padding:12px 14px;background:var(--surface);border-radius:16px}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600}
+.sheet{background:var(--surface);border-radius:16px;padding:16px 18px}
+.blk{margin:0 0 6px;color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.04em}
+.q{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.zh{margin:0;font-size:15.5px;line-height:1.6} .zh b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 13px ui-monospace,Menlo,monospace}
+.hint{display:none;margin:2px 0 0 1.9em;color:var(--muted);font-size:12.5px}
+.hints .hint{display:block}
+.ln{height:30px;margin-left:1.9em;border-bottom:1px solid #C9B8AA}
+.gap{height:8px}
+.ans{margin-top:22px}
+.noans .ans{display:none}
+.a{margin:0 0 6px;font:400 15px/1.55 Georgia,'Times New Roman',serif} .a b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.a .r{display:block;margin-left:2.2em;color:var(--muted);font:400 12.5px/1.5 ui-rounded,system-ui,sans-serif}
+.foot{margin:12px 0 0;color:var(--muted);font-size:12.5px}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff} .in{max-width:none;padding:0} .noprint{display:none!important}
+  h1{font-size:16px;margin:0} .sub{font-size:9.5px;margin:0 0 6px}
+  .sheet{padding:0;border-radius:0}
+  .zh{font-size:11.5px} .zh b{font-size:10px} .hint{font-size:9.5px}
+  .q{margin:0 0 7px} .ln{height:8.5mm;border-bottom-color:#999}
+  .ans{margin-top:0;break-before:page;page-break-before:always}
+  h2{font-size:14px} .a{font-size:11px;margin:0 0 3px} .a b{font-size:9px} .a .r{font-size:9.5px}
+  .foot{display:none}
+}
+
+.sheet{counter-reset:q}
+.it{break-inside:avoid;page-break-inside:avoid;margin:0 0 8px;counter-increment:q}
+.zh2{margin:0;font-size:14.5px;line-height:1.55}
+.zh2::before,.a::before{display:inline-block;min-width:2em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.zh2::before{content:counter(q)}
+.cl{margin:2px 0 0 2em;font:400 15px/1.9 Georgia,'Times New Roman',serif}
+.cl u{display:inline-block;min-width:5em;border-bottom:1px solid #777;text-decoration:none;color:transparent}
+.it .ln{margin-left:2em}
+.m-cloze .ln,.m-sent .cl{display:none}
+.one .e1{display:none}
+.list{counter-reset:a}
+.a{counter-increment:a} .a::before{content:counter(a)}
+#mm{position:absolute;left:-9999px;top:0;width:1px;height:277mm}
+.tip{margin:0 0 12px;color:var(--muted);font-size:13px}
+/* print: explicit pages (div.pg) each with two (or three) side-by-side columns (div.col); the script fills them in order and
+   picks the largest type that fits. No CSS multi-column: Safari/WebKit lays columns out wrongly when printing. */
+@page{size:A4;margin:10mm}
+body.printing{background:#fff}
+.printing .in{width:186mm;max-width:none;padding:0;margin:0 auto;line-height:1.35}
+.printing .top,.printing .ctl,.printing .foot,.printing .tip,.printing .sheet,.printing .in > h1,.printing .in > .sub{display:none}
+.pages{display:none}
+.printing .pages{display:block}
+.pg{break-after:page;page-break-after:always;overflow:hidden}
+.pg:last-child{break-after:auto;page-break-after:auto}
+@media screen{.printing .pg{margin-bottom:10mm;padding-bottom:8mm;border-bottom:1px dashed #999}}
+.pg h1{font-size:1.5em;margin:0} .pg .sub{font-size:.85em;margin:0 0 .5em}
+.cols{display:flex;gap:5mm;align-items:flex-start}
+.col{flex:1 1 0;min-width:0;overflow:hidden}
+.col + .col{border-left:.3pt solid #ccc;padding-left:2.5mm}
+.pg .it{margin:0 0 .5em}
+.pg .zh2{font-size:1em;line-height:1.3} .pg .zh2::before,.pg .a::before{font-size:.85em}
+.pg .cl{font-size:1.05em;line-height:1.85;margin:0 0 0 2em}
+.pg .it .ln{height:2.3em;margin-left:2em;border-bottom:.4pt solid #888}
+.pg h2{font-size:1.2em;margin:0 0 .3em}
+.pg .a{font-size:1em;margin:0 0 .25em} .pg .a .r{font-size:.85em}
+.pg .zh2::before{content:attr(data-n)} .pg .a::before{content:attr(data-n)}
+@media print{.noprint{display:none!important}}
+</style></head><body class="m-sent"><div class="in"><div class="top noprint"><a class="back" href="./#words">‹ 回到文章</a><span><a class="prev" href="list.html">单词表</a> <button class="prev" type="button" id="prevBtn">预览打印效果</button> <button class="btn" type="button" id="printBtn">打印 / 存成 PDF</button></span></div><h1>Monkey Business · 例句默写纸</h1><p class="sub">2026-12-12 · 生词例句 · 看中文写出英文例句（或填出空着的词），写完再看最后的答案。　姓名 ________　日期 ________</p><div class="ctl noprint"><label><input type="radio" name="mode" value="sent"> 整句默写（看中文写整句）</label><label><input type="radio" name="mode" value="cloze"> 挖空填词（句子里空出生词）</label><label><input type="checkbox" id="one"> 每个词只要 1 句</label><label><input type="checkbox" id="withans"> 附答案（另起一页）</label></div><p class="tip noprint">打印：点“预览打印效果”→“打印”，打印设置里选“双面打印”。默写占一张纸的正反两面，答案在第三页（单独一张）。</p><div class="sheet"><div class="qs" id="qs1"><div class="it e0"><p class="zh2">老师警告男孩们，旅行时不许胡闹。</p><p class="cl">The teacher told the boys there would be no <u>monkey business</u> on the trip.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我怀疑账目上有猫腻。</p><p class="cl">I suspect some <u>monkey business</u> with the accounts.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">酒店为 500 位客人举办了宴会。</p><p class="cl">The hotel hosted a <u>banquet</u> for 500 guests.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">婚宴一直持续到半夜。</p><p class="cl">The wedding <u>banquet</u> lasted until midnight.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">邻居们投诉那个吵吵闹闹的派对。</p><p class="cl">The neighbours complained about the <u>rowdy</u> party.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">一群吵闹的青少年上了公交车。</p><p class="cl">A group of <u>rowdy</u> teenagers got on the bus.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">酒店为我们准备了一顿特别的晚餐。</p><p class="cl">The hotel <u>laid on</u> a special dinner for us.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">比赛期间会加开火车。</p><p class="cl">Extra trains will be <u>laid on</u> for the match.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他们为她的生日办了个奢华的派对。</p><p class="cl">They threw a <u>lavish</u> party for her birthday.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这部电影的服装很华丽。</p><p class="cl">The film has <u>lavish</u> costumes.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">一只猕猴抢了我的香蕉！</p><p class="cl">A <u>macaque</u> stole my banana!</p><div class="ln"></div></div><div class="it e1"><p class="zh2">猕猴群居生活。</p><p class="cl"><u>Macaques</u> live in large groups.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">两位领导人进行了友好的会面。</p><p class="cl">The two leaders had a <u>cordial</u> meeting.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">和邻居的关系仍然很融洽。</p><p class="cl">Relations with the neighbours remain <u>cordial</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他们住在一座占地很大的老农舍里。</p><p class="cl">They live in a <u>sprawling</u> old farmhouse.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">墨西哥城是一座巨大的、不断扩张的城市。</p><p class="cl">Mexico City is a vast, <u>sprawling</u> city.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">孩子们拼命吃巧克力。</p><p class="cl">The children <u>gorged</u> on chocolate.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们每年圣诞都吃到撑。</p><p class="cl">We <u>gorge ourselves</u> every Christmas.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">抗议者朝车扔鸡蛋。</p><p class="cl">Protesters <u>hurled</u> eggs at the car.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他把手机扔到房间另一头。</p><p class="cl">He <u>hurled</u> his phone across the room.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我的兄弟们什么事都要吵。</p><p class="cl">My brothers <u>squabble</u> about everything.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他们为谁付钱吵了起来。</p><p class="cl">They were <u>squabbling</u> over who should pay.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这家餐厅只买上等牛肉。</p><p class="cl">The restaurant buys only <u>choice</u> beef.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">最好的水果都运到东京的市场去了。</p><p class="cl">The <u>choicest</u> fruit goes to the market in Tokyo.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她一整天一口东西都没吃。</p><p class="cl">She didn't eat a <u>morsel</u> all day.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">鸟儿们为每一小块面包争抢。</p><p class="cl">The birds fought over every <u>morsel</u> of bread.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">粉丝们推推搡搡想离舞台近点。</p><p class="cl">Fans <u>jostled</u> to get closer to the stage.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">摄影师们挤着抢最好的位置。</p><p class="cl">Photographers <u>jostle for</u> the best spot.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">小偷抢走了她的手提包。</p><p class="cl">A thief <u>snatched</u> her handbag.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">孩子一把从妹妹手里抢走了玩具。</p><p class="cl">The child <u>snatched</u> the toy from his sister.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她给孩子们想了个新游戏。</p><p class="cl">She <u>dreamed up</u> a new game for the kids.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这个疯狂的计划是谁想出来的？</p><p class="cl">Who <u>dreamt up</u> this crazy plan?</p><div class="ln"></div></div><div class="it e0"><p class="zh2">低价把购物者吸引到了边境另一边。</p><p class="cl">Low prices <u>lure</u> shoppers across the border.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他被更高的薪水挖走了。</p><p class="cl">He was <u>lured</u> away by a bigger salary.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">请把发言限制在本话题内。</p><p class="cl">Please <u>confine</u> your comments to the topic.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他卧床了一个星期。</p><p class="cl">He was <u>confined</u> to bed for a week.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">人群增加到了一万多人。</p><p class="cl">The crowd <u>swelled</u> to over 10,000.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我的手指肿起来了。</p><p class="cl">My finger has <u>swollen</u> up.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我奶奶一下午不停地给我塞蛋糕。</p><p class="cl">My grandmother <u>plied me with</u> cakes all afternoon.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">服务员不停地给我们倒酒。</p><p class="cl">The waiter kept <u>plying us with</u> wine.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">一群狒狒穿过马路。</p><p class="cl">A <u>troop</u> of baboons crossed the road.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">部队回国了。</p><p class="cl">The <u>troops</u> returned home.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">孩子们手脚并用地爬上了屋顶。</p><p class="cl">The kids <u>clambered</u> onto the roof.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们爬过岩石到了海滩。</p><p class="cl">We <u>clambered over</u> the rocks to reach the beach.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他开始走路上班了。</p><p class="cl">He has <u>taken to</u> walking to work.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她开始爱戴帽子了。</p><p class="cl">She <u>took to</u> wearing hats.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">一只老鼠飞快地跑过地板。</p><p class="cl">A mouse <u>scurried</u> across the floor.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">一下雨，人们纷纷跑去躲雨。</p><p class="cl">When it started raining, people <u>scurried</u> for cover.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">天黑后公园就成了没人敢去的地方。</p><p class="cl">The park becomes a <u>no-go zone</u> after dark.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">厨房是狗的禁区。</p><p class="cl">The kitchen is a <u>no-go zone</u> for the dog.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">商场关掉了一半的店铺。</p><p class="cl">The mall has <u>shuttered</u> half its stores.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">危机期间很多电影院关了门。</p><p class="cl">Many cinemas were <u>shuttered</u> during the crisis.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这家慈善机构出钱给流浪猫做绝育。</p><p class="cl">The charity pays for the <u>sterilisation</u> of stray cats.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">工具消毒需要十分钟。</p><p class="cl"><u>Sterilisation</u> of the tools takes ten minutes.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们试了新的饮食法，效果好坏参半。</p><p class="cl">We tried the new diet, <u>with mixed results</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这个计划实施了一年，成效不一。</p><p class="cl">The scheme has been running for a year, <u>with mixed results</u>.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">农夫把羊赶到了一起。</p><p class="cl">The farmer <u>rounded up</u> his sheep.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">警方抓捕了嫌犯。</p><p class="cl">Police <u>rounded up</u> the suspects.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">老师对付一个难管的班级很吃力。</p><p class="cl">The teacher struggled with an <u>unruly</u> class.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她想把乱蓬蓬的头发梳好。</p><p class="cl">She tried to brush her <u>unruly</u> hair.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">学校搬进了专门建造的新校园。</p><p class="cl">The school moved into a <u>purpose-built</u> campus.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他们在专用体育馆训练。</p><p class="cl">They train in a <u>purpose-built</u> gym.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">狮子在动物园有一个很大的围场。</p><p class="cl">The lions have a large <u>enclosure</u> at the zoo.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">把狗关在围栏里。</p><p class="cl">Keep the dogs in the <u>enclosure</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">别发愁了，一切都会好的。</p><p class="cl">Stop <u>fretting</u>; everything will be fine.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">家长们为孩子看屏幕的时间发愁。</p><p class="cl">Parents <u>fret</u> about their children's screen time.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们六个人住在一间狭小的公寓里。</p><p class="cl">Six of us lived in a <u>cramped</u> flat.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">经济舱的座位总是很挤。</p><p class="cl">Economy seats are always <u>cramped</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">总的来说，这次旅行很成功。</p><p class="cl"><u>By and large</u>, the trip was a success.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这里的人大体上都很友好。</p><p class="cl">People here are, <u>by and large</u>, very friendly.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">雨没有让我们扫兴。</p><p class="cl">The rain did not <u>dampen</u> our spirits.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">擦桌子前先把抹布弄湿。</p><p class="cl"><u>Dampen</u> the cloth before you clean the table.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她拎着一大堆购物袋回了家。</p><p class="cl">She came home <u>laden with</u> shopping bags.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">树上结满了苹果。</p><p class="cl">The trees were <u>laden with</u> apples.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">市里想限制市中心的交通。</p><p class="cl">The city wants to <u>curb</u> traffic in the centre.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">新规定将控制夜间噪音。</p><p class="cl">New rules will <u>curb</u> noise at night.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">“少管闲事。”他回嘴道。</p><p class="cl">“Mind your own business,” he <u>retorted</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她反驳说迟到的又不是她。</p><p class="cl">She <u>retorted</u> that she was not the one who was late.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">泡个长长的澡是我每周的小享受。</p><p class="cl">A long bath is my weekly <u>indulgence</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">圣诞节是放开吃喝的时候。</p><p class="cl">Christmas is a time of <u>indulgence</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">恐慌的顾客把货架抢购一空。</p><p class="cl">Panic buyers <u>stripped the shelves bare</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">大风把树叶刮得精光。</p><p class="cl">The wind <u>stripped the trees bare</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">老鼠是城市里常见的害兽。</p><p class="cl">Rats are a common <u>pest</u> in cities.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我弟弟真烦人！</p><p class="cl">My little brother is such a <u>pest</u>!</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他们因为没交房租被赶了出去。</p><p class="cl">They were <u>evicted</u> for not paying the rent.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">房东不能不通知就把你赶走。</p><p class="cl">The landlord cannot <u>evict</u> you without notice.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她学中文那么轻松，让我很惊讶。</p><p class="cl">I was amazed at the ease <u>with which</u> she learned Chinese.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">这就是我长大的房子。</p><p class="cl">This is the house <u>in which</u> I grew up.</p><div class="ln"></div></div></div><div class="ans"><h2>答案（例句原文，生词加粗）</h2><div class="list"><p class="a e0">The teacher told the boys there would be no <strong>monkey business</strong> on the trip.</p><p class="a e1">I suspect some <strong>monkey business</strong> with the accounts.</p><p class="a e0">The hotel hosted a <strong>banquet</strong> for 500 guests.</p><p class="a e1">The wedding <strong>banquet</strong> lasted until midnight.</p><p class="a e0">The neighbours complained about the <strong>rowdy</strong> party.</p><p class="a e1">A group of <strong>rowdy</strong> teenagers got on the bus.</p><p class="a e0">The hotel <strong>laid on</strong> a special dinner for us.</p><p class="a e1">Extra trains will be <strong>laid on</strong> for the match.</p><p class="a e0">They threw a <strong>lavish</strong> party for her birthday.</p><p class="a e1">The film has <strong>lavish</strong> costumes.</p><p class="a e0">A <strong>macaque</strong> stole my banana!</p><p class="a e1"><strong>Macaques</strong> live in large groups.</p><p class="a e0">The two leaders had a <strong>cordial</strong> meeting.</p><p class="a e1">Relations with the neighbours remain <strong>cordial</strong>.</p><p class="a e0">They live in a <strong>sprawling</strong> old farmhouse.</p><p class="a e1">Mexico City is a vast, <strong>sprawling</strong> city.</p><p class="a e0">The children <strong>gorged</strong> on chocolate.</p><p class="a e1">We <strong>gorge ourselves</strong> every Christmas.</p><p class="a e0">Protesters <strong>hurled</strong> eggs at the car.</p><p class="a e1">He <strong>hurled</strong> his phone across the room.</p><p class="a e0">My brothers <strong>squabble</strong> about everything.</p><p class="a e1">They were <strong>squabbling</strong> over who should pay.</p><p class="a e0">The restaurant buys only <strong>choice</strong> beef.</p><p class="a e1">The <strong>choicest</strong> fruit goes to the market in Tokyo.</p><p class="a e0">She didn't eat a <strong>morsel</strong> all day.</p><p class="a e1">The birds fought over every <strong>morsel</strong> of bread.</p><p class="a e0">Fans <strong>jostled</strong> to get closer to the stage.</p><p class="a e1">Photographers <strong>jostle for</strong> the best spot.</p><p class="a e0">A thief <strong>snatched</strong> her handbag.</p><p class="a e1">The child <strong>snatched</strong> the toy from his sister.</p><p class="a e0">She <strong>dreamed up</strong> a new game for the kids.</p><p class="a e1">Who <strong>dreamt up</strong> this crazy plan?</p><p class="a e0">Low prices <strong>lure</strong> shoppers across the border.</p><p class="a e1">He was <strong>lured</strong> away by a bigger salary.</p><p class="a e0">Please <strong>confine</strong> your comments to the topic.</p><p class="a e1">He was <strong>confined</strong> to bed for a week.</p><p class="a e0">The crowd <strong>swelled</strong> to over 10,000.</p><p class="a e1">My finger has <strong>swollen</strong> up.</p><p class="a e0">My grandmother <strong>plied me with</strong> cakes all afternoon.</p><p class="a e1">The waiter kept <strong>plying us with</strong> wine.</p><p class="a e0">A <strong>troop</strong> of baboons crossed the road.</p><p class="a e1">The <strong>troops</strong> returned home.</p><p class="a e0">The kids <strong>clambered</strong> onto the roof.</p><p class="a e1">We <strong>clambered over</strong> the rocks to reach the beach.</p><p class="a e0">He has <strong>taken to</strong> walking to work.</p><p class="a e1">She <strong>took to</strong> wearing hats.</p><p class="a e0">A mouse <strong>scurried</strong> across the floor.</p><p class="a e1">When it started raining, people <strong>scurried</strong> for cover.</p><p class="a e0">The park becomes a <strong>no-go zone</strong> after dark.</p><p class="a e1">The kitchen is a <strong>no-go zone</strong> for the dog.</p><p class="a e0">The mall has <strong>shuttered</strong> half its stores.</p><p class="a e1">Many cinemas were <strong>shuttered</strong> during the crisis.</p><p class="a e0">The charity pays for the <strong>sterilisation</strong> of stray cats.</p><p class="a e1"><strong>Sterilisation</strong> of the tools takes ten minutes.</p><p class="a e0">We tried the new diet, <strong>with mixed results</strong>.</p><p class="a e1">The scheme has been running for a year, <strong>with mixed results</strong>.</p><p class="a e0">The farmer <strong>rounded up</strong> his sheep.</p><p class="a e1">Police <strong>rounded up</strong> the suspects.</p><p class="a e0">The teacher struggled with an <strong>unruly</strong> class.</p><p class="a e1">She tried to brush her <strong>unruly</strong> hair.</p><p class="a e0">The school moved into a <strong>purpose-built</strong> campus.</p><p class="a e1">They train in a <strong>purpose-built</strong> gym.</p><p class="a e0">The lions have a large <strong>enclosure</strong> at the zoo.</p><p class="a e1">Keep the dogs in the <strong>enclosure</strong>.</p><p class="a e0">Stop <strong>fretting</strong>; everything will be fine.</p><p class="a e1">Parents <strong>fret</strong> about their children's screen time.</p><p class="a e0">Six of us lived in a <strong>cramped</strong> flat.</p><p class="a e1">Economy seats are always <strong>cramped</strong>.</p><p class="a e0"><strong>By and large</strong>, the trip was a success.</p><p class="a e1">People here are, <strong>by and large</strong>, very friendly.</p><p class="a e0">The rain did not <strong>dampen</strong> our spirits.</p><p class="a e1"><strong>Dampen</strong> the cloth before you clean the table.</p><p class="a e0">She came home <strong>laden with</strong> shopping bags.</p><p class="a e1">The trees were <strong>laden with</strong> apples.</p><p class="a e0">The city wants to <strong>curb</strong> traffic in the centre.</p><p class="a e1">New rules will <strong>curb</strong> noise at night.</p><p class="a e0">“Mind your own business,” he <strong>retorted</strong>.</p><p class="a e1">She <strong>retorted</strong> that she was not the one who was late.</p><p class="a e0">A long bath is my weekly <strong>indulgence</strong>.</p><p class="a e1">Christmas is a time of <strong>indulgence</strong>.</p><p class="a e0">Panic buyers <strong>stripped the shelves bare</strong>.</p><p class="a e1">The wind <strong>stripped the trees bare</strong>.</p><p class="a e0">Rats are a common <strong>pest</strong> in cities.</p><p class="a e1">My little brother is such a <strong>pest</strong>!</p><p class="a e0">They were <strong>evicted</strong> for not paying the rent.</p><p class="a e1">The landlord cannot <strong>evict</strong> you without notice.</p><p class="a e0">I was amazed at the ease <strong>with which</strong> she learned Chinese.</p><p class="a e1">This is the house <strong>in which</strong> I grew up.</p></div></div></div><p class="foot">选项会记住，下次打开还是这样。</p></div><div id="mm"></div><script>
+/* 例句默写纸. Options: 整句默写 / 挖空填词, one example per word, answers. Print (or 预览): the exercise is split over two pages
+   (front and back of one sheet) with the largest type that fits, page 1 filled first; the answers follow on a new page. If even
+   two pages are not enough, one example per word is used (and the preview says so). */
+(function(){
+  var b = document.body, root = document.documentElement, key = 'wk-ex-print', st = {mode:'sent', one:false, ans:true};
+  try { var r = JSON.parse(localStorage.getItem(key) || 'null'); if (r) st = {mode:r.mode === 'cloze' ? 'cloze' : 'sent', one:!!r.one, ans:r.ans !== false}; } catch (e) {}
+  var M = document.querySelectorAll('input[name=mode]'), one = document.getElementById('one'), ans = document.getElementById('withans');
+  function draw(){
+    b.classList.toggle('m-sent', st.mode === 'sent'); b.classList.toggle('m-cloze', st.mode === 'cloze');
+    b.classList.toggle('one', st.one); b.classList.toggle('noans', !st.ans);
+    M.forEach(function(x){ x.checked = x.value === st.mode; }); one.checked = st.one; ans.checked = st.ans;
+  }
+  function save(){ try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} }
+  M.forEach(function(x){ x.addEventListener('change', function(){ st.mode = x.value; save(); draw(); }); });
+  one.addEventListener('change', function(){ st.one = one.checked; save(); draw(); });
+  ans.addEventListener('change', function(){ st.ans = ans.checked; save(); draw(); });
+
+  /* print layout: copies of the visible items are laid into explicit pages and columns (measured on screen in mm-sized boxes) */
+  var inn = document.querySelector('.in'), pages = document.createElement('div'); pages.className = 'pages'; inn.appendChild(pages);
+  var SPARE = 0.95, auto1 = false, over = false, preview = false;
+  function H(){ return document.getElementById('mm').getBoundingClientRect().height * SPARE; }
+  function visible(sel){ return [].slice.call(document.querySelectorAll(sel)).filter(function(x){ return getComputedStyle(x).display !== 'none'; }); }
+  /* lay `els` (clones) into pages of `ncol` columns at font size fs; returns the number of pages used */
+  function layout(els, ncol, fs, head, maxPages){
+    pages.innerHTML = '';
+    var pgNo = 0, pg, cols, ci, avail;
+    function newPage(){
+      pg = document.createElement('div'); pg.className = 'pg'; pg.style.fontSize = fs + 'px'; pages.appendChild(pg);
+      if (pgNo === 0 && head) pg.appendChild(head.cloneNode(true));
+      var row = document.createElement('div'); row.className = 'cols'; pg.appendChild(row);
+      cols = []; for (var c = 0; c < ncol; c++){ var d = document.createElement('div'); d.className = 'col'; row.appendChild(d); cols.push(d); }
+      avail = H() - (row.getBoundingClientRect().top - pg.getBoundingClientRect().top);
+      ci = 0; pgNo++;
+    }
+    newPage();
+    for (var k = 0; k < els.length; k++){
+      var el = els[k]; cols[ci].appendChild(el);
+      if (cols[ci].scrollHeight > avail && cols[ci].children.length > 1){     /* full: move it to the next column / page */
+        cols[ci].removeChild(el);
+        if (++ci >= ncol){ if (pgNo >= maxPages) return 99; newPage(); }
+        cols[ci].appendChild(el);
+      }
+    }
+    return pgNo;
+  }
+  function clones(sel, attr){
+    var n = 0;
+    return visible(sel).map(function(x){ var c = x.cloneNode(true); n++; var t = c.querySelector(attr) || c; t.setAttribute('data-n', n); return c; });
+  }
+  var ansPage = null;
+  function header(){ var d = document.createElement('div'); d.appendChild(document.querySelector('h1').cloneNode(true)); d.appendChild(document.querySelector('.sub').cloneNode(true)); return d; }
+  function fitEx(){
+    var head = header();
+    var cols = st.mode === 'cloze' ? [2, 3] : [2];
+    for (var c = 0; c < cols.length; c++)
+      for (var f = 14; f >= 7.5; f -= 0.25){ var els = clones('#qs1 .it', '.zh2'); if (layout(els, cols[c], f, head, 2) <= 2) return true; }
+    return false;
+  }
+  function fitAns(){
+    var exPages = [].slice.call(pages.children);
+    var h2 = document.querySelector('.ans h2');
+    for (var f = 12; f >= 6; f -= 0.25){
+      var els = clones('.ans .a', '.a');
+      var keep = document.createDocumentFragment(); exPages.forEach(function(p){ keep.appendChild(p); });
+      var n = layout(els, 2, f, h2, 1);
+      var ap = pages.firstChild;
+      pages.insertBefore(keep, ap);
+      if (n <= 1) return;
+      pages.removeChild(ap);
+    }
+  }
+  function tipText(){
+    var t = document.getElementById('ptip'); if (!t) return;
+    t.textContent = over ? '这课词太多，两面也放不下，会多出一页。' : auto1 ? '两句放不下两面，已自动改成每个词 1 句。' : '';
+    t.style.display = t.textContent ? '' : 'none';
+  }
+  function fit(){
+    b.classList.add('printing'); auto1 = over = false;
+    if (!fitEx()){
+      if (!st.one){ b.classList.add('one'); auto1 = true; }
+      if (!fitEx()){ over = true; layout(clones('#qs1 .it', '.zh2'), st.mode === 'cloze' ? 3 : 2, 7.5, header(), 9); }
+    }
+    if (st.ans) fitAns();
+    tipText();
+  }
+  function clear(){ b.classList.remove('printing'); pages.innerHTML = ''; if (auto1){ auto1 = false; draw(); } }
+  window.addEventListener('beforeprint', function(){ if (!preview) fit(); });
+  window.addEventListener('afterprint', function(){ if (!preview) clear(); });
+  document.getElementById('prevBtn').addEventListener('click', function(){
+    preview = true; fit();
+    var old = document.getElementById('pbar'); if (old) old.remove();
+    var bar = document.createElement('div'); bar.className = 'noprint'; bar.id = 'pbar';
+    bar.style.cssText = 'position:fixed;top:10px;right:10px;z-index:9;display:flex;gap:6px;align-items:center';
+    bar.innerHTML = '<span id="ptip" style="font-size:12px;color:#8C7B71;background:#fff;padding:4px 8px;border-radius:8px"></span><button class="prev" type="button">退出预览</button> <button class="btn" type="button">打印 / 存成 PDF</button>';
+    bar.children[1].onclick = function(){ preview = false; clear(); bar.remove(); };
+    bar.children[2].onclick = function(){ window.print(); };
+    document.body.appendChild(bar);
+    tipText();
+    window.scrollTo(0, 0);
+  });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+  draw();
+})();
+</script></body></html>
