@@ -1139,6 +1139,61 @@
     "say": "take to walking"
    },
    {
+    "id": 45,
+    "expr": "clash",
+    "zh": "冲突、交锋、打起来",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "clash",
+      "pos": "n.",
+      "zh": "冲突；（意见、时间、颜色）相冲"
+     }
+    ],
+    "m": [
+     "clash"
+    ],
+    "note": "指两群人（或动物）发生冲突、打起来，新闻里很常见：Protesters clashed with police（抗议者与警察发生冲突）。也可以说意见相冲、时间撞车、颜色不搭：The two meetings clash（两个会时间冲突了）；That tie clashes with your shirt（领带和衬衫不搭）。",
+    "core": "clash",
+    "forms": [
+     "clash",
+     "clashes",
+     "clashed",
+     "clashing"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Protesters [[clashed]] with police outside the parliament.",
+      "zh": "抗议者在议会外与警察发生冲突。"
+     },
+     {
+      "en": "Fans of the two teams [[clashed]] after the match.",
+      "zh": "两队的球迷赛后打了起来。"
+     },
+     {
+      "en": "The concert [[clashes]] with my sister's wedding, so I can't go.",
+      "zh": "音乐会和我姐姐的婚礼撞期了，所以我去不了。"
+     }
+    ],
+    "def": "to fight or argue with another group; also, to happen at the same time as something else",
+    "cf": [
+     {
+      "rel": "syn",
+      "w": "fight",
+      "zh": "打架",
+      "diff": "fight 是最普通的“打架、打仗”；clash 多用于两群人（或两种意见）之间突然的、短暂的冲突，新闻语气，常说 clash with sb。",
+      "ex": [
+       {
+        "en": "The two boys had a [[fight]] in the playground.",
+        "zh": "两个男孩在操场上打了一架。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/klæʃ/"
+   },
+   {
     "id": 24,
     "expr": "scurry",
     "zh": "急匆匆地跑、小步快跑",
@@ -1167,6 +1222,48 @@
     ],
     "def": "to move quickly with short steps",
     "ipa": "/ˈskʌrɪ/"
+   },
+   {
+    "id": 46,
+    "expr": "send sb doing sth",
+    "zh": "使某人（突然）做某事",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "sent",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
+    "m": [
+     "sending passers-by"
+    ],
+    "note": "表示某件事一下子让人（或东西）做出某个动作，多半是被吓到或被冲击后的反应：send people running（吓得人们四处跑）、send prices soaring（让价格飙升）。文中 sending passers-by scurrying for cover = 吓得路人四处奔逃找地方躲。",
+    "core": "send",
+    "forms": [
+     "send",
+     "sends",
+     "sent",
+     "sending"
+    ],
+    "syn": [],
+    "say": "send people running",
+    "ex": [
+     {
+      "en": "The loud bang [[sent]] the birds flying into the air.",
+      "zh": "一声巨响吓得鸟儿纷纷飞上天。"
+     },
+     {
+      "en": "His joke [[sent]] everyone rolling on the floor with laughter.",
+      "zh": "他的笑话让所有人笑得在地上打滚。"
+     },
+     {
+      "en": "The news [[sent]] oil prices soaring.",
+      "zh": "这条消息让油价一路飙升。"
+     }
+    ],
+    "def": "to make someone or something suddenly start doing something",
+    "ipa": "/send/"
    },
    {
     "id": 25,
@@ -2164,6 +2261,18 @@
     "i": 22,
     "ans": "which",
     "hint": "介词 + ___（the speed with ___ they strip）"
+   },
+   {
+    "id": 45,
+    "i": 13,
+    "ans": "clash",
+    "hint": "冲突、开战"
+   },
+   {
+    "id": 46,
+    "i": 13,
+    "ans": "sending",
+    "hint": "使（路人）……（send 的 -ing 形）"
    }
   ],
   "breakdown": {
