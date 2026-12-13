@@ -276,6 +276,19 @@
     "id": 1,
     "expr": "catch (n.)",
     "zh": "捕获物、渔获；隐藏的问题",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "catch",
+      "pos": "v.",
+      "zh": "抓住"
+     },
+     {
+      "w": "caught",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "catch"
     ],
@@ -303,6 +316,14 @@
     "id": 2,
     "expr": "haul",
     "zh": "（用力）拖、拉",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "haul",
+      "pos": "n.",
+      "zh": "一次捕获量；拖运"
+     }
+    ],
     "m": [
      "hauls"
     ],
@@ -347,6 +368,7 @@
     "id": 3,
     "expr": "waterway",
     "zh": "水道、航道",
+    "pos": "n.",
     "m": [
      "waterways"
     ],
@@ -374,6 +396,14 @@
     "id": 4,
     "expr": "outnumber",
     "zh": "在数量上超过",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "number",
+      "pos": "n.",
+      "zh": "数量"
+     }
+    ],
     "m": [
      "outnumber"
     ],
@@ -403,6 +433,14 @@
     "id": 5,
     "expr": "glide",
     "zh": "滑行、滑翔",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "glider",
+      "pos": "n.",
+      "zh": "滑翔机"
+     }
+    ],
     "m": [
      "glides"
     ],
@@ -446,6 +484,14 @@
     "id": 6,
     "expr": "dip",
     "zh": "浸、蘸；探入",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "dip",
+      "pos": "n.",
+      "zh": "浸一下；下降"
+     }
+    ],
     "m": [
      "dipping"
     ],
@@ -475,6 +521,14 @@
     "id": 7,
     "expr": "murky",
     "zh": "浑浊的；不清不楚的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "murk",
+      "pos": "n.",
+      "zh": "昏暗"
+     }
+    ],
     "m": [
      "murky"
     ],
@@ -515,6 +569,19 @@
     "id": 8,
     "expr": "tangle",
     "zh": "缠结的一团；纠缠",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "tangle",
+      "pos": "v.",
+      "zh": "缠结"
+     },
+     {
+      "w": "tangled",
+      "pos": "adj.",
+      "zh": "缠在一起的"
+     }
+    ],
     "m": [
      "tangle"
     ],
@@ -543,6 +610,14 @@
     "id": 9,
     "expr": "dripping",
     "zh": "滴着水的、湿淋淋的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "drip",
+      "pos": "v.·n.",
+      "zh": "滴；水滴"
+     }
+    ],
     "m": [
      "dripping"
     ],
@@ -572,6 +647,19 @@
     "id": 10,
     "expr": "fasten",
     "zh": "系牢、扣紧、锁上",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "fastener",
+      "pos": "n.",
+      "zh": "扣件"
+     },
+     {
+      "w": "unfasten",
+      "pos": "v.",
+      "zh": "解开"
+     }
+    ],
     "m": [
      "fastened"
     ],
@@ -615,6 +703,14 @@
     "id": 11,
     "expr": "wreckage",
     "zh": "残骸、碎片",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "wreck",
+      "pos": "n.·v.",
+      "zh": "残骸；毁坏"
+     }
+    ],
     "m": [
      "wreckage"
     ],
@@ -641,6 +737,14 @@
     "id": 12,
     "expr": "pile",
     "zh": "堆放；一堆",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "pile",
+      "pos": "n.",
+      "zh": "一堆"
+     }
+    ],
     "m": [
      "pile"
     ],
@@ -670,6 +774,7 @@
     "id": 13,
     "expr": "move on",
     "zh": "继续前进；转到（下一件事）",
+    "pos": "短语动词",
     "m": [
      "move on"
     ],
@@ -699,6 +804,7 @@
     "id": 14,
     "expr": "end up",
     "zh": "最终（到某处、处于某种状态）",
+    "pos": "短语动词",
     "m": [
      "end up"
     ],
@@ -742,6 +848,14 @@
     "id": 15,
     "expr": "a matter of debate",
     "zh": "有争议的问题",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "debate",
+      "pos": "v.",
+      "zh": "辩论"
+     }
+    ],
     "m": [
      "a matter of some debate"
     ],
@@ -769,6 +883,14 @@
     "id": 16,
     "expr": "dump",
     "zh": "倾倒、随意丢弃；甩掉（恋人）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "dump",
+      "pos": "n.",
+      "zh": "垃圾场"
+     }
+    ],
     "m": [
      "dumped"
     ],
@@ -812,6 +934,14 @@
     "id": 17,
     "expr": "prankster",
     "zh": "爱恶作剧的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "prank",
+      "pos": "n.",
+      "zh": "恶作剧"
+     }
+    ],
     "m": [
      "pranksters"
     ],
@@ -841,6 +971,7 @@
     "id": 18,
     "expr": "a night out",
     "zh": "晚上出去玩（吃饭、喝酒、聚会）",
+    "pos": "短语",
     "m": [
      "a night out"
     ],
@@ -868,6 +999,19 @@
     "id": 19,
     "expr": "wreck",
     "zh": "残骸；破旧不堪的东西（或人）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "wreck",
+      "pos": "v.",
+      "zh": "毁坏"
+     },
+     {
+      "w": "wreckage",
+      "pos": "n.",
+      "zh": "残骸"
+     }
+    ],
     "m": [
      "wreck"
     ],
@@ -904,6 +1048,14 @@
     "id": 20,
     "expr": "layer",
     "zh": "层、层次",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "layer",
+      "pos": "v.",
+      "zh": "分层铺"
+     }
+    ],
     "m": [
      "layers"
     ],
@@ -931,6 +1083,14 @@
     "id": 21,
     "expr": "scale",
     "zh": "规模、程度；比例",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "large-scale",
+      "pos": "adj.",
+      "zh": "大规模的"
+     }
+    ],
     "m": [
      "scale"
     ],
@@ -957,6 +1117,14 @@
     "id": 22,
     "expr": "battered",
     "zh": "破旧的、饱经磨损的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "batter",
+      "pos": "v.",
+      "zh": "连续猛击"
+     }
+    ],
     "m": [
      "battered"
     ],
@@ -983,6 +1151,19 @@
     "id": 23,
     "expr": "precisely",
     "zh": "恰恰、正是；精确地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "precise",
+      "pos": "adj.",
+      "zh": "精确的"
+     },
+     {
+      "w": "precision",
+      "pos": "n.",
+      "zh": "精确"
+     }
+    ],
     "m": [
      "precisely"
     ],
@@ -1023,6 +1204,14 @@
     "id": 24,
     "expr": "target (n.)",
     "zh": "目标；对象",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "target",
+      "pos": "v.",
+      "zh": "以……为目标"
+     }
+    ],
     "m": [
      "target"
     ],
@@ -1050,6 +1239,7 @@
     "id": 25,
     "expr": "headache",
     "zh": "头疼；令人头疼的事",
+    "pos": "n.",
     "m": [
      "headache"
     ],
@@ -1077,6 +1267,14 @@
     "id": 26,
     "expr": "multi-storey",
     "zh": "多层的（楼房、停车场）",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "storey",
+      "pos": "n.",
+      "zh": "（楼的）层"
+     }
+    ],
     "m": [
      "multi-storey"
     ],
@@ -1104,6 +1302,19 @@
     "id": 27,
     "expr": "reputedly",
     "zh": "据说、普遍认为",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "reputed",
+      "pos": "adj.",
+      "zh": "据说的"
+     },
+     {
+      "w": "reputation",
+      "pos": "n.",
+      "zh": "名声"
+     }
+    ],
     "m": [
      "reputedly"
     ],
@@ -1130,6 +1341,7 @@
     "id": 28,
     "expr": "depot",
     "zh": "仓库；车库、停车场",
+    "pos": "n.",
     "m": [
      "depot"
     ],
@@ -1157,6 +1369,14 @@
     "id": 29,
     "expr": "trace back to",
     "zh": "追溯到、追查到",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "trace",
+      "pos": "n.",
+      "zh": "痕迹"
+     }
+    ],
     "m": [
      "traced back to"
     ],
@@ -1186,6 +1406,14 @@
     "id": 30,
     "expr": "scrap (verb)",
     "zh": "报废、当废品处理；取消",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "scrap",
+      "pos": "n.",
+      "zh": "废料；碎片"
+     }
+    ],
     "m": [
      "scrapped"
     ],
@@ -1215,6 +1443,19 @@
     "id": 31,
     "expr": "recycle",
     "zh": "回收利用",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "recycling",
+      "pos": "n.",
+      "zh": "回收利用"
+     },
+     {
+      "w": "recyclable",
+      "pos": "adj.",
+      "zh": "可回收的"
+     }
+    ],
     "m": [
      "recycled"
     ],
@@ -1306,6 +1547,19 @@
     "id": 33,
     "expr": "delighted",
     "zh": "非常高兴的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "delight",
+      "pos": "n.·v.",
+      "zh": "高兴；使高兴"
+     },
+     {
+      "w": "delightful",
+      "pos": "adj.",
+      "zh": "令人愉快的"
+     }
+    ],
     "m": [
      "delighted"
     ],
@@ -1346,6 +1600,19 @@
     "id": 34,
     "expr": "spectacle",
     "zh": "景象、奇观；（引人注目的）场面",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "spectacular",
+      "pos": "adj.",
+      "zh": "壮观的"
+     },
+     {
+      "w": "spectator",
+      "pos": "n.",
+      "zh": "观众"
+     }
+    ],
     "m": [
      "spectacle"
     ],
@@ -1381,6 +1648,14 @@
     "id": 35,
     "expr": "routine",
     "zh": "例行公事、惯例；日常的",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "routinely",
+      "pos": "adv.",
+      "zh": "例行地"
+     }
+    ],
     "m": [
      "routine"
     ],
@@ -1408,6 +1683,19 @@
     "id": 36,
     "expr": "unremarkable",
     "zh": "平淡无奇的、不起眼的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "remarkable",
+      "pos": "adj.",
+      "zh": "非凡的"
+     },
+     {
+      "w": "remark",
+      "pos": "n.",
+      "zh": "评论"
+     }
+    ],
     "m": [
      "unremarkable"
     ],
@@ -1448,6 +1736,19 @@
     "id": 37,
     "expr": "unsentimental",
     "zh": "不感情用事的、务实的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "sentimental",
+      "pos": "adj.",
+      "zh": "感情用事的"
+     },
+     {
+      "w": "sentiment",
+      "pos": "n.",
+      "zh": "情感"
+     }
+    ],
     "m": [
      "unsentimental"
     ],
@@ -1474,6 +1775,7 @@
     "id": 38,
     "expr": "a matter of time",
     "zh": "时间问题、迟早的事",
+    "pos": "短语",
     "m": [
      "a matter of time"
     ],

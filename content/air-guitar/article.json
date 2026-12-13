@@ -287,6 +287,14 @@
     "id": 1,
     "expr": "strum",
     "zh": "（用手指）扫弦、弹拨",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "strum",
+      "pos": "n.",
+      "zh": "扫弦（声）"
+     }
+    ],
     "m": [
      "Strumming"
     ],
@@ -316,6 +324,7 @@
     "id": 2,
     "expr": "thin air",
     "zh": "稀薄的空气；空无一物",
+    "pos": "短语",
     "m": [
      "thin air"
     ],
@@ -342,6 +351,19 @@
     "id": 3,
     "expr": "host (verb)",
     "zh": "主办、举办",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "host",
+      "pos": "n.",
+      "zh": "主人；主持人"
+     },
+     {
+      "w": "hostess",
+      "pos": "n.",
+      "zh": "女主人"
+     }
+    ],
     "m": [
      "hosts"
     ],
@@ -385,6 +407,14 @@
     "id": 4,
     "expr": "by design",
     "zh": "故意地、有意为之",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "design",
+      "pos": "n.·v.",
+      "zh": "设计"
+     }
+    ],
     "m": [
      "by design"
     ],
@@ -425,6 +455,19 @@
     "id": 5,
     "expr": "stakes",
     "zh": "（成败的）利害、赌注",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "stake",
+      "pos": "n.",
+      "zh": "赌注；股份"
+     },
+     {
+      "w": "at stake",
+      "pos": "短语",
+      "zh": "利害攸关、处于危险中"
+     }
+    ],
     "m": [
      "stakes"
     ],
@@ -452,6 +495,19 @@
     "id": 6,
     "expr": "charm",
     "zh": "魅力、吸引力",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "charming",
+      "pos": "adj.",
+      "zh": "迷人的"
+     },
+     {
+      "w": "charm",
+      "pos": "v.",
+      "zh": "迷住"
+     }
+    ],
     "m": [
      "charm"
     ],
@@ -479,6 +535,14 @@
     "id": 7,
     "expr": "roaring",
     "zh": "轰鸣的、喧闹的；（生意）兴隆的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "roar",
+      "pos": "v.·n.",
+      "zh": "吼叫；轰鸣"
+     }
+    ],
     "m": [
      "roaring"
     ],
@@ -508,6 +572,19 @@
     "id": 8,
     "expr": "leap",
     "zh": "跳、跃",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "leapt, leaped",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "leap",
+      "pos": "n.",
+      "zh": "跳跃"
+     }
+    ],
     "m": [
      "leaps"
     ],
@@ -538,6 +615,7 @@
     "id": 9,
     "expr": "pull faces",
     "zh": "做鬼脸",
+    "pos": "短语",
     "m": [
      "pulls faces"
     ],
@@ -616,6 +694,14 @@
     "id": 11,
     "expr": "fixture",
     "zh": "固定节目、常设活动；固定装置",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "fix",
+      "pos": "v.",
+      "zh": "固定"
+     }
+    ],
     "m": [
      "fixture"
     ],
@@ -643,6 +729,24 @@
     "id": 12,
     "expr": "compete for",
     "zh": "争夺、为……而竞争",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "competition",
+      "pos": "n.",
+      "zh": "比赛；竞争"
+     },
+     {
+      "w": "competitor",
+      "pos": "n.",
+      "zh": "竞争者"
+     },
+     {
+      "w": "competitive",
+      "pos": "adj.",
+      "zh": "竞争激烈的"
+     }
+    ],
     "m": [
      "competing for"
     ],
@@ -719,6 +823,19 @@
     "id": 14,
     "expr": "rely on",
     "zh": "依靠、依赖",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "reliance",
+      "pos": "n.",
+      "zh": "依赖"
+     },
+     {
+      "w": "reliable",
+      "pos": "adj.",
+      "zh": "可靠的"
+     }
+    ],
     "m": [
      "rely on"
     ],
@@ -762,6 +879,24 @@
     "id": 15,
     "expr": "imaginary",
     "zh": "想象中的、虚构的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "imagine",
+      "pos": "v.",
+      "zh": "想象"
+     },
+     {
+      "w": "imagination",
+      "pos": "n.",
+      "zh": "想象力"
+     },
+     {
+      "w": "imaginative",
+      "pos": "adj.",
+      "zh": "富有想象力的"
+     }
+    ],
     "m": [
      "imaginary"
     ],
@@ -802,6 +937,7 @@
     "id": 16,
     "expr": "stage presence",
     "zh": "台风、舞台魅力",
+    "pos": "n.",
     "m": [
      "stage presence"
     ],
@@ -829,6 +965,7 @@
     "id": 17,
     "expr": "in other words",
     "zh": "换句话说、也就是说",
+    "pos": "短语",
     "m": [
      "in other words"
     ],
@@ -855,6 +992,24 @@
     "id": 18,
     "expr": "convince",
     "zh": "使相信、说服",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "convinced",
+      "pos": "adj.",
+      "zh": "确信的"
+     },
+     {
+      "w": "convincing",
+      "pos": "adj.",
+      "zh": "令人信服的"
+     },
+     {
+      "w": "conviction",
+      "pos": "n.",
+      "zh": "坚定的信念"
+     }
+    ],
     "m": [
      "convince"
     ],
@@ -898,6 +1053,19 @@
     "id": 19,
     "expr": "with conviction",
     "zh": "满怀信念地、坚定地",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "conviction",
+      "pos": "n.",
+      "zh": "坚定的信念"
+     },
+     {
+      "w": "convinced",
+      "pos": "adj.",
+      "zh": "确信的"
+     }
+    ],
     "m": [
      "with conviction"
     ],
@@ -924,6 +1092,19 @@
     "id": 20,
     "expr": "elaborate (adj.)",
     "zh": "精心制作的、复杂的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "elaborate",
+      "pos": "v.",
+      "zh": "详细说明（读 /ɪˈlæbəreɪt/）"
+     },
+     {
+      "w": "elaborately",
+      "pos": "adv.",
+      "zh": "精心地"
+     }
+    ],
     "m": [
      "elaborate"
     ],
@@ -950,6 +1131,7 @@
     "id": 21,
     "expr": "dress up",
     "zh": "打扮、盛装；乔装",
+    "pos": "短语动词",
     "m": [
      "dress up"
     ],
@@ -979,6 +1161,19 @@
     "id": 22,
     "expr": "show off",
     "zh": "炫耀、卖弄",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "show-off",
+      "pos": "n.",
+      "zh": "爱炫耀的人"
+     },
+     {
+      "w": "showed, shown",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "show off"
     ],
@@ -1017,6 +1212,7 @@
     "id": 23,
     "expr": "beg to differ",
     "zh": "恕难苟同、我不这么认为",
+    "pos": "习语",
     "m": [
      "beg to differ"
     ],
@@ -1045,6 +1241,7 @@
     "id": 24,
     "expr": "frame by frame",
     "zh": "一帧一帧地；逐步细致地",
+    "pos": "短语",
     "m": [
      "frame by frame"
     ],
@@ -1071,6 +1268,19 @@
     "id": 25,
     "expr": "insist",
     "zh": "坚持（说）、坚决要求",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "insistence",
+      "pos": "n.",
+      "zh": "坚持"
+     },
+     {
+      "w": "insistent",
+      "pos": "adj.",
+      "zh": "坚持的"
+     }
+    ],
     "m": [
      "insist"
     ],
@@ -1114,6 +1324,7 @@
     "id": 26,
     "expr": "stamina",
     "zh": "耐力、体力",
+    "pos": "n.",
     "m": [
      "stamina"
     ],
@@ -1140,6 +1351,19 @@
     "id": 27,
     "expr": "out of breath",
     "zh": "上气不接下气、气喘吁吁",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "breathe",
+      "pos": "v.",
+      "zh": "呼吸"
+     },
+     {
+      "w": "breathless",
+      "pos": "adj.",
+      "zh": "气喘吁吁的"
+     }
+    ],
     "m": [
      "out of breath"
     ],
@@ -1166,6 +1390,14 @@
     "id": 28,
     "expr": "wear sth on one's sleeve",
     "zh": "毫不掩饰（情感、立场）",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "wore, worn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "on its sleeve"
     ],
@@ -1198,6 +1430,14 @@
     "id": 29,
     "expr": "take up",
     "zh": "开始从事（爱好、运动）；占用",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "took, taken",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "took it up"
     ],
@@ -1230,6 +1470,19 @@
     "id": 30,
     "expr": "capture",
     "zh": "捕捉、抓住（精髓、注意力）；俘获",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "capture",
+      "pos": "n.",
+      "zh": "捕获"
+     },
+     {
+      "w": "captive",
+      "pos": "n.·adj.",
+      "zh": "俘虏；被俘的"
+     }
+    ],
     "m": [
      "captures"
     ],
@@ -1259,6 +1512,19 @@
     "id": 31,
     "expr": "harmless",
     "zh": "无害的、无恶意的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "harm",
+      "pos": "n.·v.",
+      "zh": "伤害"
+     },
+     {
+      "w": "harmful",
+      "pos": "adj.",
+      "zh": "有害的"
+     }
+    ],
     "m": [
      "harmless"
     ],
@@ -1299,6 +1565,19 @@
     "id": 32,
     "expr": "absurd",
     "zh": "荒唐的、荒谬可笑的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "absurdity",
+      "pos": "n.",
+      "zh": "荒谬"
+     },
+     {
+      "w": "absurdly",
+      "pos": "adv.",
+      "zh": "荒唐地"
+     }
+    ],
     "m": [
      "absurd"
     ],
@@ -1339,6 +1618,19 @@
     "id": 33,
     "expr": "refreshing",
     "zh": "令人耳目一新的；提神的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "refresh",
+      "pos": "v.",
+      "zh": "使恢复精神；刷新"
+     },
+     {
+      "w": "refreshments",
+      "pos": "n.",
+      "zh": "茶点"
+     }
+    ],
     "m": [
      "refreshing"
     ],
@@ -1365,6 +1657,19 @@
     "id": 34,
     "expr": "be accused of",
     "zh": "被指责、被指控（做了……）",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "accuse",
+      "pos": "v.",
+      "zh": "指控"
+     },
+     {
+      "w": "accusation",
+      "pos": "n.",
+      "zh": "指控"
+     }
+    ],
     "m": [
      "accused of"
     ],
@@ -1408,6 +1713,19 @@
     "id": 35,
     "expr": "unfair advantage",
     "zh": "不公平的优势",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "advantageous",
+      "pos": "adj.",
+      "zh": "有利的"
+     },
+     {
+      "w": "disadvantage",
+      "pos": "n.",
+      "zh": "劣势"
+     }
+    ],
     "m": [
      "unfair advantage"
     ],
@@ -1434,6 +1752,19 @@
     "id": 36,
     "expr": "nerve",
     "zh": "胆量、勇气；神经",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "nervous",
+      "pos": "adj.",
+      "zh": "紧张的"
+     },
+     {
+      "w": "nerves",
+      "pos": "n.",
+      "zh": "紧张情绪"
+     }
+    ],
     "m": [
      "nerve"
     ],
@@ -1461,6 +1792,14 @@
     "id": 37,
     "expr": "in principle",
     "zh": "理论上、原则上",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "principled",
+      "pos": "adj.",
+      "zh": "有原则的"
+     }
+    ],
     "m": [
      "in principle"
     ],
@@ -1501,6 +1840,7 @@
     "id": 38,
     "expr": "in an age when",
     "zh": "在……的时代",
+    "pos": "短语",
     "m": [
      "In an age when"
     ],
@@ -1528,6 +1868,24 @@
     "id": 39,
     "expr": "rebellion",
     "zh": "反叛、叛逆；起义",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "rebel",
+      "pos": "n.",
+      "zh": "叛逆者（读 /ˈrebl/）"
+     },
+     {
+      "w": "rebel",
+      "pos": "v.",
+      "zh": "反叛（读 /rɪˈbel/）"
+     },
+     {
+      "w": "rebellious",
+      "pos": "adj.",
+      "zh": "叛逆的"
+     }
+    ],
     "m": [
      "rebellion"
     ],
@@ -1555,6 +1913,14 @@
     "id": 40,
     "expr": "sore",
     "zh": "疼痛的、酸痛的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "soreness",
+      "pos": "n.",
+      "zh": "酸痛"
+     }
+    ],
     "m": [
      "sore"
     ],
@@ -1596,6 +1962,19 @@
     "id": 41,
     "expr": "judging by",
     "zh": "从……来看、根据……判断",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "judge",
+      "pos": "v.",
+      "zh": "判断"
+     },
+     {
+      "w": "judgement",
+      "pos": "n.",
+      "zh": "判断"
+     }
+    ],
     "m": [
      "judging by"
     ],
@@ -1623,6 +2002,7 @@
     "id": 42,
     "expr": "anything but",
     "zh": "绝不、根本不",
+    "pos": "短语",
     "m": [
      "anything but"
     ],

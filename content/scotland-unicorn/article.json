@@ -288,6 +288,7 @@
     "id": 1,
     "expr": "horn of plenty",
     "zh": "丰饶之角（象征富足）",
+    "pos": "习语",
     "m": [
      "Horn of plenty"
     ],
@@ -314,6 +315,14 @@
     "id": 2,
     "expr": "emblem",
     "zh": "象征、标志",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "emblematic",
+      "pos": "adj.",
+      "zh": "象征性的"
+     }
+    ],
     "m": [
      "emblem"
     ],
@@ -355,6 +364,7 @@
     "id": 3,
     "expr": "settle on",
     "zh": "（考虑后）选定、决定",
+    "pos": "短语动词",
     "m": [
      "settled on"
     ],
@@ -384,6 +394,19 @@
     "id": 4,
     "expr": "inclination",
     "zh": "意愿、倾向",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "incline",
+      "pos": "v.",
+      "zh": "倾向于"
+     },
+     {
+      "w": "inclined",
+      "pos": "adj.",
+      "zh": "倾向于……的"
+     }
+    ],
     "m": [
      "inclination"
     ],
@@ -411,6 +434,14 @@
     "id": 5,
     "expr": "trade in",
     "zh": "以旧换新、用……换",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "trade-in",
+      "pos": "n.",
+      "zh": "以旧换新"
+     }
+    ],
     "m": [
      "trade it in"
     ],
@@ -442,6 +473,19 @@
     "id": 6,
     "expr": "plausible",
     "zh": "可信的、说得通的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "implausible",
+      "pos": "adj.",
+      "zh": "难以置信的"
+     },
+     {
+      "w": "plausibility",
+      "pos": "n.",
+      "zh": "可信性"
+     }
+    ],
     "m": [
      "plausible"
     ],
@@ -482,6 +526,7 @@
     "id": 7,
     "expr": "teem with",
     "zh": "充满、到处都是",
+    "pos": "短语动词",
     "m": [
      "teeming with"
     ],
@@ -525,6 +570,7 @@
     "id": 8,
     "expr": "rear up",
     "zh": "（马等）用后腿直立",
+    "pos": "短语动词",
     "m": [
      "rear up"
     ],
@@ -554,6 +600,14 @@
     "id": 9,
     "expr": "perch",
     "zh": "栖息、高高地坐在",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "perch",
+      "pos": "n.",
+      "zh": "栖木"
+     }
+    ],
     "m": [
      "perch"
     ],
@@ -583,6 +637,14 @@
     "id": 10,
     "expr": "crammed with",
     "zh": "塞满了",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "cram",
+      "pos": "v.",
+      "zh": "塞满"
+     }
+    ],
     "m": [
      "crammed with"
     ],
@@ -610,6 +672,14 @@
     "id": 11,
     "expr": "plush",
     "zh": "毛绒的；豪华的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "plush",
+      "pos": "n.",
+      "zh": "长毛绒"
+     }
+    ],
     "m": [
      "plush"
     ],
@@ -636,6 +706,14 @@
     "id": 12,
     "expr": "sport",
     "zh": "（得意地）穿戴、顶着",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "sport",
+      "pos": "n.",
+      "zh": "运动"
+     }
+    ],
     "m": [
      "sporting"
     ],
@@ -665,6 +743,7 @@
     "id": 13,
     "expr": "mane",
     "zh": "鬃毛",
+    "pos": "n.",
     "m": [
      "manes"
     ],
@@ -706,6 +785,14 @@
     "id": 14,
     "expr": "whimsical",
     "zh": "异想天开的、古怪有趣的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "whim",
+      "pos": "n.",
+      "zh": "一时的念头"
+     }
+    ],
     "m": [
      "whimsical"
     ],
@@ -732,6 +819,7 @@
     "id": 15,
     "expr": "ploy",
     "zh": "花招、计策",
+    "pos": "n.",
     "m": [
      "ploy"
     ],
@@ -774,6 +862,14 @@
     "id": 16,
     "expr": "bestiary",
     "zh": "（中世纪的）动物寓言集",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "bestiaries",
+      "pos": "复数",
+      "zh": ""
+     }
+    ],
     "m": [
      "Bestiaries"
     ],
@@ -802,6 +898,7 @@
     "id": 17,
     "expr": "all but",
     "zh": "几乎",
+    "pos": "短语",
     "m": [
      "all but"
     ],
@@ -828,6 +925,14 @@
     "id": 18,
     "expr": "apt",
     "zh": "恰当的、贴切的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "aptly",
+      "pos": "adv.",
+      "zh": "恰当地"
+     }
+    ],
     "m": [
      "apt"
     ],
@@ -854,6 +959,14 @@
     "id": 19,
     "expr": "neutralise",
     "zh": "使失效、中和",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "neutral",
+      "pos": "adj.",
+      "zh": "中立的；中性的"
+     }
+    ],
     "m": [
      "neutralise"
     ],
@@ -883,6 +996,7 @@
     "id": 20,
     "expr": "fetch",
     "zh": "卖得（价钱）",
+    "pos": "v.",
     "m": [
      "fetched"
     ],
@@ -912,6 +1026,7 @@
     "id": 21,
     "expr": "narwhal",
     "zh": "一角鲸",
+    "pos": "n.",
     "m": [
      "narwhal"
     ],
@@ -939,6 +1054,7 @@
     "id": 22,
     "expr": "tusk",
     "zh": "（象、野猪等的）长牙",
+    "pos": "n.",
     "m": [
      "tusks"
     ],
@@ -980,6 +1096,19 @@
     "id": 23,
     "expr": "hawk",
     "zh": "兜售、沿街叫卖",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "hawker",
+      "pos": "n.",
+      "zh": "小贩"
+     },
+     {
+      "w": "hawk",
+      "pos": "n.",
+      "zh": "鹰"
+     }
+    ],
     "m": [
      "hawked"
     ],
@@ -1009,6 +1138,14 @@
     "id": 24,
     "expr": "enterprising",
     "zh": "有进取心的、会动脑筋做生意的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "enterprise",
+      "pos": "n.",
+      "zh": "企业；进取心"
+     }
+    ],
     "m": [
      "enterprising"
     ],
@@ -1035,6 +1172,14 @@
     "id": 25,
     "expr": "mint",
     "zh": "铸造（硬币）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "mint",
+      "pos": "n.",
+      "zh": "造币厂；薄荷"
+     }
+    ],
     "m": [
      "minting"
     ],
@@ -1064,6 +1209,7 @@
     "id": 26,
     "expr": "coat of arms",
     "zh": "纹章",
+    "pos": "n.",
     "m": [
      "coat of arms"
     ],
@@ -1091,6 +1237,14 @@
     "id": 27,
     "expr": "accommodate",
     "zh": "容纳；照顾到",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "accommodation",
+      "pos": "n.",
+      "zh": "住处"
+     }
+    ],
     "m": [
      "accommodate"
     ],
@@ -1119,6 +1273,14 @@
     "id": 28,
     "expr": "duly",
     "zh": "适时地、如预期地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "due",
+      "pos": "adj.",
+      "zh": "应得的；预期的"
+     }
+    ],
     "m": [
      "duly"
     ],
@@ -1159,6 +1321,7 @@
     "id": 29,
     "expr": "north of the border",
     "zh": "边界以北（英国人指苏格兰）",
+    "pos": "短语",
     "m": [
      "north of the border"
     ],
@@ -1185,6 +1348,7 @@
     "id": 30,
     "expr": "pride of place",
     "zh": "最显要的位置",
+    "pos": "习语",
     "m": [
      "pride of place"
     ],
@@ -1211,6 +1375,19 @@
     "id": 31,
     "expr": "divided over",
     "zh": "在……上意见分歧",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "divide",
+      "pos": "v.",
+      "zh": "分开"
+     },
+     {
+      "w": "division",
+      "pos": "n.",
+      "zh": "分歧"
+     }
+    ],
     "m": [
      "divided over"
     ],
@@ -1238,6 +1415,14 @@
     "id": 32,
     "expr": "might",
     "zh": "力量、威力",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "mighty",
+      "pos": "adj.",
+      "zh": "强大的"
+     }
+    ],
     "m": [
      "might"
     ],
@@ -1264,6 +1449,14 @@
     "id": 33,
     "expr": "wry",
     "zh": "带讽刺幽默的、苦笑的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "wryly",
+      "pos": "adv.",
+      "zh": "挖苦地"
+     }
+    ],
     "m": [
      "wry"
     ],
@@ -1304,6 +1497,14 @@
     "id": 34,
     "expr": "nod",
     "zh": "暗指、致意",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "nod",
+      "pos": "v.",
+      "zh": "点头"
+     }
+    ],
     "m": [
      "nod to"
     ],
@@ -1332,6 +1533,14 @@
     "id": 35,
     "expr": "unchecked",
     "zh": "不受约束的、未加控制的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "check",
+      "pos": "v.",
+      "zh": "检查；遏制"
+     }
+    ],
     "m": [
      "unchecked"
     ],
@@ -1358,6 +1567,7 @@
     "id": 36,
     "expr": "nursery rhyme",
     "zh": "童谣、儿歌",
+    "pos": "n.",
     "m": [
      "nursery rhyme"
     ],
@@ -1385,6 +1595,14 @@
     "id": 37,
     "expr": "brawl",
     "zh": "打架、斗殴",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "brawl",
+      "pos": "n.",
+      "zh": "斗殴"
+     }
+    ],
     "m": [
      "brawl"
     ],
@@ -1428,6 +1646,7 @@
     "id": 38,
     "expr": "subside",
     "zh": "平息、减退",
+    "pos": "v.",
     "m": [
      "subsided"
     ],
@@ -1470,6 +1689,7 @@
     "id": 39,
     "expr": "co-opt",
     "zh": "把……拿来为己所用",
+    "pos": "v.",
     "m": [
      "co-opted"
     ],
@@ -1498,6 +1718,14 @@
     "id": 40,
     "expr": "craze",
     "zh": "一时的狂热、热潮",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "crazy",
+      "pos": "adj.",
+      "zh": "疯狂的"
+     }
+    ],
     "m": [
      "craze"
     ],
@@ -1539,6 +1767,14 @@
     "id": 41,
     "expr": "belligerent",
     "zh": "好斗的、挑衅的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "belligerence",
+      "pos": "n.",
+      "zh": "好战"
+     }
+    ],
     "m": [
      "belligerent"
     ],
@@ -1579,6 +1815,7 @@
     "id": 42,
     "expr": "lance",
     "zh": "（骑士用的）长矛",
+    "pos": "n.",
     "m": [
      "lance"
     ],
@@ -1606,6 +1843,14 @@
     "id": 43,
     "expr": "champion",
     "zh": "拥护、捍卫",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "champion",
+      "pos": "n.",
+      "zh": "冠军；拥护者"
+     }
+    ],
     "m": [
      "championing"
     ],
@@ -1635,6 +1880,14 @@
     "id": 44,
     "expr": "go extinct",
     "zh": "灭绝",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "extinction",
+      "pos": "n.",
+      "zh": "灭绝"
+     }
+    ],
     "m": [
      "go extinct"
     ],

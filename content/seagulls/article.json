@@ -314,6 +314,7 @@
     "id": 1,
     "expr": "seaside",
     "zh": "海边、海滨（多指度假地）",
+    "pos": "n.",
     "m": [
      "seaside"
     ],
@@ -340,6 +341,19 @@
     "id": 2,
     "expr": "bold",
     "zh": "大胆的；放肆的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "boldly",
+      "pos": "adv.",
+      "zh": "大胆地"
+     },
+     {
+      "w": "boldness",
+      "pos": "n.",
+      "zh": "大胆"
+     }
+    ],
     "m": [
      "bold"
     ],
@@ -394,6 +408,19 @@
     "id": 3,
     "expr": "defence",
     "zh": "防御、防护（英式拼写）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "defend",
+      "pos": "v.",
+      "zh": "保护"
+     },
+     {
+      "w": "defensive",
+      "pos": "adj.",
+      "zh": "防御的"
+     }
+    ],
     "m": [
      "defence"
     ],
@@ -422,6 +449,14 @@
     "id": 4,
     "expr": "in a flash",
     "zh": "一瞬间、转眼之间",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "flash",
+      "pos": "n.",
+      "zh": "闪光"
+     }
+    ],
     "m": [
      "in a flash"
     ],
@@ -448,6 +483,14 @@
     "id": 5,
     "expr": "unwrap",
     "zh": "拆开（包装）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "wrap",
+      "pos": "v.",
+      "zh": "包裹"
+     }
+    ],
     "m": [
      "unwraps"
     ],
@@ -477,6 +520,14 @@
     "id": 6,
     "expr": "swoop down",
     "zh": "（鸟）俯冲下来",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "swoop",
+      "pos": "n.",
+      "zh": "俯冲"
+     }
+    ],
     "m": [
      "swoops down"
     ],
@@ -506,6 +557,14 @@
     "id": 7,
     "expr": "make off with",
     "zh": "拿了……就跑、偷走",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "made",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "makes off with"
     ],
@@ -535,6 +594,14 @@
     "id": 8,
     "expr": "shriek",
     "zh": "尖叫",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "shriek",
+      "pos": "n.",
+      "zh": "尖叫声"
+     }
+    ],
     "m": [
      "shriek"
     ],
@@ -578,6 +645,14 @@
     "id": 9,
     "expr": "retreat",
     "zh": "撤退、退到（安全处）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "retreat",
+      "pos": "n.",
+      "zh": "撤退；静修处"
+     }
+    ],
     "m": [
      "retreats"
     ],
@@ -607,6 +682,7 @@
     "id": 10,
     "expr": "play out",
     "zh": "（事情）发生、上演",
+    "pos": "短语动词",
     "m": [
      "play out"
     ],
@@ -636,6 +712,14 @@
     "id": 11,
     "expr": "cheeky",
     "zh": "厚脸皮的、调皮放肆的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "cheek",
+      "pos": "n.",
+      "zh": "脸颊；厚脸皮"
+     }
+    ],
     "m": [
      "cheeky"
     ],
@@ -664,6 +748,14 @@
     "id": 12,
     "expr": "scavenge",
     "zh": "捡食、翻找（剩余物）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "scavenger",
+      "pos": "n.",
+      "zh": "食腐动物；拾荒者"
+     }
+    ],
     "m": [
      "scavenging"
     ],
@@ -693,6 +785,7 @@
     "id": 13,
     "expr": "pick through",
     "zh": "在……里翻找",
+    "pos": "短语动词",
     "m": [
      "picking through"
     ],
@@ -722,6 +815,14 @@
     "id": 14,
     "expr": "dwindle",
     "zh": "逐渐减少",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "dwindling",
+      "pos": "adj.",
+      "zh": "日益减少的"
+     }
+    ],
     "m": [
      "dwindled"
     ],
@@ -765,6 +866,7 @@
     "id": 15,
     "expr": "fill up with",
     "zh": "被……填满",
+    "pos": "短语动词",
     "m": [
      "filled up with"
     ],
@@ -794,6 +896,14 @@
     "id": 16,
     "expr": "inland",
     "zh": "在内陆、往内陆",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "inland",
+      "pos": "adj.",
+      "zh": "内陆的"
+     }
+    ],
     "m": [
      "inland"
     ],
@@ -820,6 +930,19 @@
     "id": 17,
     "expr": "adapt",
     "zh": "适应",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "adaptation",
+      "pos": "n.",
+      "zh": "适应"
+     },
+     {
+      "w": "adaptable",
+      "pos": "adj.",
+      "zh": "适应力强的"
+     }
+    ],
     "m": [
      "adapted"
     ],
@@ -863,6 +986,7 @@
     "id": 18,
     "expr": "easy to come by",
     "zh": "容易弄到",
+    "pos": "短语",
     "m": [
      "easy to come by"
     ],
@@ -891,6 +1015,14 @@
     "id": 19,
     "expr": "get away with",
     "zh": "做了（坏事）而没受惩罚",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "got",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "get away with"
     ],
@@ -934,6 +1066,14 @@
     "id": 20,
     "expr": "at one's wits' end",
     "zh": "束手无策、急得没办法",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "wit",
+      "pos": "n.",
+      "zh": "机智"
+     }
+    ],
     "m": [
      "at their wits' end"
     ],
@@ -965,6 +1105,7 @@
     "id": 21,
     "expr": "everything from A to B",
     "zh": "从 A 到 B 什么都……",
+    "pos": "短语",
     "m": [
      "everything from"
     ],
@@ -991,6 +1132,14 @@
     "id": 22,
     "expr": "fine (noun)",
     "zh": "罚款",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "fine",
+      "pos": "v.",
+      "zh": "罚款"
+     }
+    ],
     "m": [
      "fines"
     ],
@@ -1019,6 +1168,14 @@
     "id": 23,
     "expr": "scare off",
     "zh": "把……吓跑",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "scary",
+      "pos": "adj.",
+      "zh": "吓人的"
+     }
+    ],
     "m": [
      "scare gulls off"
     ],
@@ -1049,6 +1206,14 @@
     "id": 24,
     "expr": "catch on",
     "zh": "明白过来；流行起来",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "caught",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "catch on"
     ],
@@ -1092,6 +1257,14 @@
     "id": 25,
     "expr": "come up with",
     "zh": "想出（主意、办法）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "came, come",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "come up with"
     ],
@@ -1121,6 +1294,7 @@
     "id": 26,
     "expr": "stare sb down",
     "zh": "瞪到对方退缩",
+    "pos": "短语",
     "m": [
      "stare them down"
     ],
@@ -1151,6 +1325,14 @@
     "id": 27,
     "expr": "approach (verb)",
     "zh": "靠近、接近",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "approach",
+      "pos": "n.",
+      "zh": "方法；接近"
+     }
+    ],
     "m": [
      "approach"
     ],
@@ -1194,6 +1376,19 @@
     "id": 28,
     "expr": "hesitate",
     "zh": "犹豫",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "hesitation",
+      "pos": "n.",
+      "zh": "犹豫"
+     },
+     {
+      "w": "hesitant",
+      "pos": "adj.",
+      "zh": "犹豫的"
+     }
+    ],
     "m": [
      "hesitated"
     ],
@@ -1223,6 +1418,14 @@
     "id": 29,
     "expr": "give up",
     "zh": "放弃",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "gave, given",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "gave up"
     ],
@@ -1253,6 +1456,7 @@
     "id": 30,
     "expr": "altogether",
     "zh": "完全、彻底",
+    "pos": "adv.",
     "m": [
      "altogether"
     ],
@@ -1293,6 +1497,19 @@
     "id": 31,
     "expr": "be wary of",
     "zh": "对……有戒心、提防",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "warily",
+      "pos": "adv.",
+      "zh": "警惕地"
+     },
+     {
+      "w": "wariness",
+      "pos": "n.",
+      "zh": "谨慎"
+     }
+    ],
     "m": [
      "wary of"
     ],
@@ -1321,6 +1538,14 @@
     "id": 32,
     "expr": "fight back",
     "zh": "还击、反抗",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "fought",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "fight back"
     ],
@@ -1350,6 +1575,7 @@
     "id": 33,
     "expr": "there is a catch",
     "zh": "有个隐藏的问题、有个“但是”",
+    "pos": "短语",
     "m": [
      "There is a catch"
     ],
@@ -1379,6 +1605,19 @@
     "id": 34,
     "expr": "a minority of",
     "zh": "……中的少数",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "minor",
+      "pos": "adj.",
+      "zh": "次要的"
+     },
+     {
+      "w": "majority",
+      "pos": "n.",
+      "zh": "大多数"
+     }
+    ],
     "m": [
      "a minority of"
     ],
@@ -1406,6 +1645,14 @@
     "id": 35,
     "expr": "dare (to) do sth",
     "zh": "敢于做某事",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "daring",
+      "pos": "adj.",
+      "zh": "大胆的"
+     }
+    ],
     "m": [
      "dared to"
     ],
@@ -1436,6 +1683,14 @@
     "id": 36,
     "expr": "barely",
     "zh": "几乎没有、勉强",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "bare",
+      "pos": "adj.",
+      "zh": "赤裸的；仅有的"
+     }
+    ],
     "m": [
      "barely"
     ],
@@ -1476,6 +1731,14 @@
     "id": 37,
     "expr": "keep an eye on",
     "zh": "看着、留意",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "kept",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "keep an eye on"
     ],
@@ -1505,6 +1768,14 @@
     "id": 38,
     "expr": "keep track of",
     "zh": "掌握……的情况、记着",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "kept",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "keeping track of"
     ],
@@ -1550,6 +1821,14 @@
     "id": 39,
     "expr": "hint at",
     "zh": "暗示、透露出",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "hint",
+      "pos": "n.",
+      "zh": "暗示"
+     }
+    ],
     "m": [
      "hints at"
     ],
@@ -1579,6 +1858,19 @@
     "id": 40,
     "expr": "opportunist",
     "zh": "投机者、善于抓机会的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "opportunity",
+      "pos": "n.",
+      "zh": "机会"
+     },
+     {
+      "w": "opportunistic",
+      "pos": "adj.",
+      "zh": "投机的"
+     }
+    ],
     "m": [
      "opportunists"
     ],
@@ -1606,6 +1898,14 @@
     "id": 41,
     "expr": "lie around",
     "zh": "被随手乱放",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "lay, lain",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "lying around"
     ],
@@ -1635,6 +1935,14 @@
     "id": 42,
     "expr": "in decline",
     "zh": "在衰退、在减少",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "decline",
+      "pos": "v.",
+      "zh": "下降；拒绝"
+     }
+    ],
     "m": [
      "in decline"
     ],
@@ -1663,6 +1971,7 @@
     "id": 43,
     "expr": "even as",
     "zh": "正当……的时候（表对比）",
+    "pos": "短语",
     "m": [
      "even as"
     ],
@@ -1689,6 +1998,14 @@
     "id": 44,
     "expr": "thrive",
     "zh": "兴旺、长得好",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "thriving",
+      "pos": "adj.",
+      "zh": "兴旺的"
+     }
+    ],
     "m": [
      "thrive"
     ],
@@ -1744,6 +2061,19 @@
     "id": 45,
     "expr": "hard to justify",
     "zh": "很难说得过去、很难找到理由",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "justification",
+      "pos": "n.",
+      "zh": "理由"
+     },
+     {
+      "w": "justifiable",
+      "pos": "adj.",
+      "zh": "有理由的"
+     }
+    ],
     "m": [
      "hard to justify"
     ],
@@ -1773,6 +2103,7 @@
     "id": 46,
     "expr": "when all else fails",
     "zh": "其他办法都不管用时",
+    "pos": "短语",
     "m": [
      "when all else fails"
     ],
@@ -1800,6 +2131,7 @@
     "id": 47,
     "expr": "look sb in the eye",
     "zh": "直视某人的眼睛",
+    "pos": "习语",
     "m": [
      "look the bird in the eye"
     ],

@@ -286,6 +286,7 @@
     "id": 1,
     "expr": "turn A into B",
     "zh": "把 A 变成 B",
+    "pos": "短语",
     "m": [
      "turned"
     ],
@@ -316,6 +317,19 @@
     "id": 2,
     "expr": "boredom",
     "zh": "无聊、厌倦",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "bored",
+      "pos": "adj.",
+      "zh": "感到无聊的"
+     },
+     {
+      "w": "boring",
+      "pos": "adj.",
+      "zh": "无聊的"
+     }
+    ],
     "m": [
      "boredom"
     ],
@@ -356,6 +370,19 @@
     "id": 3,
     "expr": "draw (an audience)",
     "zh": "吸引（观众、人群）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "drew, drawn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "draw",
+      "pos": "n.",
+      "zh": "吸引人的东西"
+     }
+    ],
     "m": [
      "drawn"
     ],
@@ -386,6 +413,14 @@
     "id": 4,
     "expr": "plot",
     "zh": "（故事的）情节",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "plot",
+      "pos": "v.",
+      "zh": "密谋"
+     }
+    ],
     "m": [
      "plot"
     ],
@@ -413,6 +448,7 @@
     "id": 5,
     "expr": "whatsoever",
     "zh": "（用于否定）丝毫、一点也",
+    "pos": "adv.",
     "m": [
      "whatsoever"
     ],
@@ -439,6 +475,14 @@
     "id": 6,
     "expr": "hungry for",
     "zh": "渴望、渴求",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "hunger",
+      "pos": "n.",
+      "zh": "饥饿；渴望"
+     }
+    ],
     "m": [
      "hungrier for"
     ],
@@ -466,6 +510,14 @@
     "id": 7,
     "expr": "assume",
     "zh": "假定、以为",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "assumption",
+      "pos": "n.",
+      "zh": "假设"
+     }
+    ],
     "m": [
      "assumed"
     ],
@@ -509,6 +561,14 @@
     "id": 8,
     "expr": "broadcaster",
     "zh": "广播电视机构；播音员",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "broadcast",
+      "pos": "v.·n.",
+      "zh": "广播"
+     }
+    ],
     "m": [
      "broadcaster"
     ],
@@ -536,6 +596,7 @@
     "id": 9,
     "expr": "in full",
     "zh": "完整地、全部地",
+    "pos": "短语",
     "m": [
      "in full"
     ],
@@ -562,6 +623,7 @@
     "id": 10,
     "expr": "to speak of",
     "zh": "值得一提的",
+    "pos": "短语",
     "m": [
      "to speak of"
     ],
@@ -588,6 +650,7 @@
     "id": 11,
     "expr": "tune in",
     "zh": "收看、收听（节目）",
+    "pos": "短语动词",
     "m": [
      "tuned in"
     ],
@@ -617,6 +680,7 @@
     "id": 12,
     "expr": "at some point",
     "zh": "在某个时候",
+    "pos": "短语",
     "m": [
      "at some point"
     ],
@@ -643,6 +707,7 @@
     "id": 13,
     "expr": "without a break",
     "zh": "不间断地、不休息地",
+    "pos": "短语",
     "m": [
      "without a break"
     ],
@@ -669,6 +734,7 @@
     "id": 14,
     "expr": "jagged",
     "zh": "参差不齐的、锯齿状的",
+    "pos": "adj.",
     "m": [
      "jagged"
     ],
@@ -695,6 +761,14 @@
     "id": 15,
     "expr": "gather",
     "zh": "聚集、集合；收集",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "gathering",
+      "pos": "n.",
+      "zh": "聚会"
+     }
+    ],
     "m": [
      "gathered"
     ],
@@ -773,6 +847,7 @@
     "id": 17,
     "expr": "hearth",
     "zh": "壁炉炉床；家",
+    "pos": "n.",
     "m": [
      "hearth"
     ],
@@ -799,6 +874,14 @@
     "id": 18,
     "expr": "half-seriously",
     "zh": "半开玩笑地、半认真地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "serious",
+      "pos": "adj.",
+      "zh": "认真的"
+     }
+    ],
     "m": [
      "half-seriously"
     ],
@@ -826,6 +909,14 @@
     "id": 19,
     "expr": "stack",
     "zh": "堆放、码放；一摞",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "stack",
+      "pos": "n.",
+      "zh": "一摞"
+     }
+    ],
     "m": [
      "stacked"
     ],
@@ -855,6 +946,14 @@
     "id": 20,
     "expr": "wear thin",
     "zh": "（新鲜感、耐心）渐渐消失；让人腻",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "wore, worn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "wear thin"
     ],
@@ -884,6 +983,19 @@
     "id": 21,
     "expr": "be proved wrong",
     "zh": "被证明是错的",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "proof",
+      "pos": "n.",
+      "zh": "证据"
+     },
+     {
+      "w": "proven",
+      "pos": "adj.",
+      "zh": "已证实的"
+     }
+    ],
     "m": [
      "proved wrong"
     ],
@@ -913,6 +1025,7 @@
     "id": 22,
     "expr": "come to be known as",
     "zh": "后来被称为",
+    "pos": "短语",
     "m": [
      "came to be known"
     ],
@@ -941,6 +1054,19 @@
     "id": 23,
     "expr": "appeal (n.)",
     "zh": "吸引力、魅力",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "appeal",
+      "pos": "v.",
+      "zh": "吸引；呼吁"
+     },
+     {
+      "w": "appealing",
+      "pos": "adj.",
+      "zh": "吸引人的"
+     }
+    ],
     "m": [
      "appeal"
     ],
@@ -982,6 +1108,14 @@
     "id": 24,
     "expr": "glance at",
     "zh": "瞥一眼、扫一眼",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "glance",
+      "pos": "n.",
+      "zh": "一瞥"
+     }
+    ],
     "m": [
      "glance at"
     ],
@@ -1037,6 +1171,14 @@
     "id": 25,
     "expr": "permission",
     "zh": "许可、准许",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "permit",
+      "pos": "v.",
+      "zh": "允许"
+     }
+    ],
     "m": [
      "permission"
     ],
@@ -1077,6 +1219,14 @@
     "id": 26,
     "expr": "slow down",
     "zh": "放慢、慢下来",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "slowdown",
+      "pos": "n.",
+      "zh": "放缓"
+     }
+    ],
     "m": [
      "slow down"
     ],
@@ -1106,6 +1256,7 @@
     "id": 27,
     "expr": "grab attention",
     "zh": "抓住注意力、吸引眼球",
+    "pos": "短语",
     "m": [
      "grab attention"
     ],
@@ -1136,6 +1287,14 @@
     "id": 28,
     "expr": "hold on to",
     "zh": "紧紧抓住；保留",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "held",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "hold on to"
     ],
@@ -1165,6 +1324,7 @@
     "id": 29,
     "expr": "cliffhanger",
     "zh": "悬念结尾",
+    "pos": "n.",
     "m": [
      "cliffhangers"
     ],
@@ -1192,6 +1352,7 @@
     "id": 30,
     "expr": "ask nothing of",
     "zh": "对……毫无要求",
+    "pos": "短语",
     "m": [
      "asks nothing of"
     ],
@@ -1221,6 +1382,19 @@
     "id": 31,
     "expr": "reward A with B",
     "zh": "用 B 回报 A",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "reward",
+      "pos": "n.",
+      "zh": "奖励"
+     },
+     {
+      "w": "rewarding",
+      "pos": "adj.",
+      "zh": "有回报的"
+     }
+    ],
     "m": [
      "rewards"
     ],
@@ -1250,6 +1424,19 @@
     "id": 32,
     "expr": "patience",
     "zh": "耐心",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "patient",
+      "pos": "adj.",
+      "zh": "耐心的"
+     },
+     {
+      "w": "impatient",
+      "pos": "adj.",
+      "zh": "没耐心的"
+     }
+    ],
     "m": [
      "patience"
     ],
@@ -1290,6 +1477,19 @@
     "id": 33,
     "expr": "restorative",
     "zh": "能恢复体力（精神）的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "restore",
+      "pos": "v.",
+      "zh": "恢复"
+     },
+     {
+      "w": "restoration",
+      "pos": "n.",
+      "zh": "修复"
+     }
+    ],
     "m": [
      "restorative"
     ],
@@ -1316,6 +1516,7 @@
     "id": 34,
     "expr": "much like",
     "zh": "很像、和……差不多",
+    "pos": "短语",
     "m": [
      "much like"
     ],
@@ -1342,6 +1543,7 @@
     "id": 35,
     "expr": "at work",
     "zh": "在起作用；在工作",
+    "pos": "短语",
     "m": [
      "at work"
     ],
@@ -1368,6 +1570,19 @@
     "id": 36,
     "expr": "admire",
     "zh": "欣赏；钦佩",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "admiration",
+      "pos": "n.",
+      "zh": "钦佩"
+     },
+     {
+      "w": "admirable",
+      "pos": "adj.",
+      "zh": "令人钦佩的"
+     }
+    ],
     "m": [
      "admire"
     ],
@@ -1411,6 +1626,19 @@
     "id": 37,
     "expr": "hard to fathom",
     "zh": "难以理解",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "fathom",
+      "pos": "v.",
+      "zh": "彻底理解"
+     },
+     {
+      "w": "unfathomable",
+      "pos": "adj.",
+      "zh": "深不可测的"
+     }
+    ],
     "m": [
      "hard to fathom"
     ],
@@ -1438,6 +1666,7 @@
     "id": 38,
     "expr": "speak for itself / themselves",
     "zh": "不言自明、说明一切",
+    "pos": "习语",
     "m": [
      "speak for themselves"
     ],
@@ -1466,6 +1695,14 @@
     "id": 39,
     "expr": "oddly",
     "zh": "奇怪地、出奇地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "odd",
+      "pos": "adj.",
+      "zh": "奇怪的"
+     }
+    ],
     "m": [
      "oddly"
     ],
@@ -1506,6 +1743,14 @@
     "id": 40,
     "expr": "gripping",
     "zh": "扣人心弦的、引人入胜的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "grip",
+      "pos": "v.",
+      "zh": "紧握；吸引"
+     }
+    ],
     "m": [
      "gripping"
     ],

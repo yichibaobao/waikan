@@ -280,6 +280,14 @@
     "id": 1,
     "expr": "outgunned",
     "zh": "火力不如对方；被比下去",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "outgun",
+      "pos": "v.",
+      "zh": "火力胜过"
+     }
+    ],
     "m": [
      "Outgunned"
     ],
@@ -307,6 +315,14 @@
     "id": 2,
     "expr": "flightless",
     "zh": "不会飞的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "flight",
+      "pos": "n.",
+      "zh": "飞行"
+     }
+    ],
     "m": [
      "flightless"
     ],
@@ -333,6 +349,7 @@
     "id": 3,
     "expr": "set out to",
     "zh": "着手、开始（做某事）；出发去",
+    "pos": "短语",
     "m": [
      "set out to"
     ],
@@ -361,6 +378,19 @@
     "id": 4,
     "expr": "rid A of B",
     "zh": "使 A 摆脱 B、清除",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "get rid of",
+      "pos": "短语",
+      "zh": "摆脱、扔掉"
+     },
+     {
+      "w": "rid",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "rid"
     ],
@@ -390,6 +420,7 @@
     "id": 5,
     "expr": "it turned out (that)",
     "zh": "结果（发现）……",
+    "pos": "短语",
     "m": [
      "it turned out"
     ],
@@ -418,6 +449,7 @@
     "id": 6,
     "expr": "have other plans",
     "zh": "另有打算",
+    "pos": "短语",
     "m": [
      "had other plans"
     ],
@@ -446,6 +478,19 @@
     "id": 7,
     "expr": "former",
     "zh": "以前的、前任的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "formerly",
+      "pos": "adv.",
+      "zh": "以前"
+     },
+     {
+      "w": "the former",
+      "pos": "n.",
+      "zh": "前者"
+     }
+    ],
     "m": [
      "former"
     ],
@@ -498,6 +543,14 @@
     "id": 8,
     "expr": "subsidy",
     "zh": "补贴、补助金",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "subsidise",
+      "pos": "v.",
+      "zh": "补贴"
+     }
+    ],
     "m": [
      "subsidies"
     ],
@@ -525,6 +578,14 @@
     "id": 9,
     "expr": "materialise",
     "zh": "实现、成为现实；出现",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "material",
+      "pos": "n.",
+      "zh": "材料"
+     }
+    ],
     "m": [
      "materialised"
     ],
@@ -555,6 +616,19 @@
     "id": 10,
     "expr": "migrate",
     "zh": "迁徙、移居",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "migration",
+      "pos": "n.",
+      "zh": "迁徙"
+     },
+     {
+      "w": "migrant",
+      "pos": "n.",
+      "zh": "移民；候鸟"
+     }
+    ],
     "m": [
      "migrating"
     ],
@@ -598,6 +672,19 @@
     "id": 11,
     "expr": "irresistible",
     "zh": "无法抗拒的、极有诱惑力的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "resist",
+      "pos": "v.",
+      "zh": "抵抗"
+     },
+     {
+      "w": "resistance",
+      "pos": "n.",
+      "zh": "抵抗"
+     }
+    ],
     "m": [
      "irresistible"
     ],
@@ -624,6 +711,7 @@
     "id": 12,
     "expr": "trample",
     "zh": "践踏、踩坏",
+    "pos": "v.",
     "m": [
      "trampled"
     ],
@@ -653,6 +741,7 @@
     "id": 13,
     "expr": "let in",
     "zh": "让……进来",
+    "pos": "短语动词",
     "m": [
      "let rabbits in"
     ],
@@ -682,6 +771,7 @@
     "id": 14,
     "expr": "devour",
     "zh": "狼吞虎咽地吃光；如饥似渴地读",
+    "pos": "v.",
     "m": [
      "devoured"
     ],
@@ -725,6 +815,14 @@
     "id": 15,
     "expr": "dispatch",
     "zh": "派遣；发送",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "dispatch",
+      "pos": "n.",
+      "zh": "派遣；发送"
+     }
+    ],
     "m": [
      "dispatched"
     ],
@@ -754,6 +852,7 @@
     "id": 16,
     "expr": "ammunition",
     "zh": "弹药；（辩论的）论据",
+    "pos": "n.",
     "m": [
      "ammunition"
     ],
@@ -780,6 +879,7 @@
     "id": 17,
     "expr": "on paper",
     "zh": "从纸面上看、理论上",
+    "pos": "短语",
     "m": [
      "On paper"
     ],
@@ -806,6 +906,19 @@
     "id": 18,
     "expr": "mismatch",
     "zh": "不相配；实力悬殊的比赛",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "mismatched",
+      "pos": "adj.",
+      "zh": "不相配的"
+     },
+     {
+      "w": "match",
+      "pos": "n.",
+      "zh": "比赛；相配的人或物"
+     }
+    ],
     "m": [
      "mismatch"
     ],
@@ -833,6 +946,14 @@
     "id": 19,
     "expr": "scatter",
     "zh": "（使）四散、撒",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "scattered",
+      "pos": "adj.",
+      "zh": "分散的"
+     }
+    ],
     "m": [
      "scattered"
     ],
@@ -876,6 +997,7 @@
     "id": 20,
     "expr": "the moment (that) ...",
     "zh": "一……就……",
+    "pos": "短语",
     "m": [
      "the moment"
     ],
@@ -903,6 +1025,7 @@
     "id": 21,
     "expr": "open fire",
     "zh": "开火",
+    "pos": "短语",
     "m": [
      "opened fire"
     ],
@@ -932,6 +1055,19 @@
     "id": 22,
     "expr": "maddeningly",
     "zh": "令人恼火地、让人抓狂地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "madden",
+      "pos": "v.",
+      "zh": "激怒"
+     },
+     {
+      "w": "maddening",
+      "pos": "adj.",
+      "zh": "令人恼火的"
+     }
+    ],
     "m": [
      "maddeningly"
     ],
@@ -958,6 +1094,14 @@
     "id": 23,
     "expr": "ambush",
     "zh": "伏击、埋伏",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "ambush",
+      "pos": "v.",
+      "zh": "伏击"
+     }
+    ],
     "m": [
      "ambush"
     ],
@@ -994,6 +1138,19 @@
     "id": 24,
     "expr": "jam",
     "zh": "（机器）卡住；堵塞",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "jam",
+      "pos": "n.",
+      "zh": "堵塞；果酱"
+     },
+     {
+      "w": "traffic jam",
+      "pos": "n.",
+      "zh": "交通堵塞"
+     }
+    ],
     "m": [
      "jammed"
     ],
@@ -1023,6 +1180,19 @@
     "id": 25,
     "expr": "mount",
     "zh": "安装、架设；登上",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "mount",
+      "pos": "n.",
+      "zh": "支架"
+     },
+     {
+      "w": "Mount",
+      "pos": "n.",
+      "zh": "……山（用于山名）"
+     }
+    ],
     "m": [
      "Mounting"
     ],
@@ -1052,6 +1222,14 @@
     "id": 26,
     "expr": "outrun",
     "zh": "跑得比……快；超过",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "outran, outrun",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "outran"
     ],
@@ -1081,6 +1259,14 @@
     "id": 27,
     "expr": "bumpy",
     "zh": "颠簸的、坑坑洼洼的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "bump",
+      "pos": "n.",
+      "zh": "凸起；碰撞"
+     }
+    ],
     "m": [
      "bumpy"
     ],
@@ -1107,6 +1293,19 @@
     "id": 28,
     "expr": "withdraw",
     "zh": "撤回、撤退；取（钱）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "withdrew, withdrawn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "withdrawal",
+      "pos": "n.",
+      "zh": "撤退；取款"
+     }
+    ],
     "m": [
      "withdrawn"
     ],
@@ -1157,6 +1356,14 @@
     "id": 29,
     "expr": "mockery",
     "zh": "嘲笑、嘲弄",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "mock",
+      "pos": "v.",
+      "zh": "嘲笑"
+     }
+    ],
     "m": [
      "mockery"
     ],
@@ -1183,6 +1390,19 @@
     "id": 30,
     "expr": "awkward",
     "zh": "尴尬的、令人难堪的；不灵活的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "awkwardly",
+      "pos": "adv.",
+      "zh": "尴尬地；笨拙地"
+     },
+     {
+      "w": "awkwardness",
+      "pos": "n.",
+      "zh": "尴尬"
+     }
+    ],
     "m": [
      "awkward"
     ],
@@ -1223,6 +1443,14 @@
     "id": 31,
     "expr": "at sb's request",
     "zh": "应某人的要求",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "request",
+      "pos": "v.",
+      "zh": "请求"
+     }
+    ],
     "m": [
      "request"
     ],
@@ -1251,6 +1479,14 @@
     "id": 32,
     "expr": "disputed",
     "zh": "有争议的、受到质疑的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "dispute",
+      "pos": "n.·v.",
+      "zh": "争论；对……提出异议"
+     }
+    ],
     "m": [
      "disputed"
     ],
@@ -1279,6 +1515,14 @@
     "id": 33,
     "expr": "by ... estimates",
     "zh": "按……估计",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "estimate",
+      "pos": "v.",
+      "zh": "估计（读 /ˈestɪmeɪt/）"
+     }
+    ],
     "m": [
      "generous estimates"
     ],
@@ -1307,6 +1551,14 @@
     "id": 34,
     "expr": "in charge",
     "zh": "负责、主管",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "charge",
+      "pos": "v.",
+      "zh": "收费；指控"
+     }
+    ],
     "m": [
      "in charge"
     ],
@@ -1347,6 +1599,14 @@
     "id": 35,
     "expr": "liken A to B",
     "zh": "把 A 比作 B",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "likeness",
+      "pos": "n.",
+      "zh": "相像"
+     }
+    ],
     "m": [
      "likening"
     ],
@@ -1376,6 +1636,7 @@
     "id": 36,
     "expr": "pit A against B",
     "zh": "使 A 与 B 对抗",
+    "pos": "短语",
     "m": [
      "pitting"
     ],
@@ -1405,6 +1666,14 @@
     "id": 37,
     "expr": "brute force",
     "zh": "蛮力、暴力手段",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "brutal",
+      "pos": "adj.",
+      "zh": "残忍的"
+     }
+    ],
     "m": [
      "brute force"
     ],
@@ -1431,6 +1700,14 @@
     "id": 38,
     "expr": "bounty",
     "zh": "赏金、悬赏；丰富",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "bountiful",
+      "pos": "adj.",
+      "zh": "丰富的"
+     }
+    ],
     "m": [
      "bounty"
     ],
@@ -1458,6 +1735,14 @@
     "id": 39,
     "expr": "sturdy",
     "zh": "结实的、坚固的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "sturdily",
+      "pos": "adv.",
+      "zh": "结实地"
+     }
+    ],
     "m": [
      "sturdier"
     ],
@@ -1512,6 +1797,14 @@
     "id": 40,
     "expr": "wander",
     "zh": "闲逛、漫步；走失",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "wanderer",
+      "pos": "n.",
+      "zh": "流浪者"
+     }
+    ],
     "m": [
      "wander"
     ],
@@ -1605,6 +1898,19 @@
     "id": 42,
     "expr": "characteristically",
     "zh": "一贯地、典型地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "characteristic",
+      "pos": "adj.·n.",
+      "zh": "典型的；特征"
+     },
+     {
+      "w": "character",
+      "pos": "n.",
+      "zh": "性格"
+     }
+    ],
     "m": [
      "characteristically"
     ],

@@ -313,6 +313,7 @@
     "id": 1,
     "expr": "hands (workers)",
     "zh": "人手、干活的人",
+    "pos": "n.",
     "m": [
      "hands"
     ],
@@ -340,6 +341,19 @@
     "id": 2,
     "expr": "the strain on sth",
     "zh": "……承受的压力",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "strain",
+      "pos": "v.",
+      "zh": "使紧张；拉伤"
+     },
+     {
+      "w": "strained",
+      "pos": "adj.",
+      "zh": "紧张的"
+     }
+    ],
     "m": [
      "strain on"
     ],
@@ -367,6 +381,19 @@
     "id": 3,
     "expr": "post (a parcel)",
     "zh": "邮寄（英式）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "post",
+      "pos": "n.",
+      "zh": "邮件"
+     },
+     {
+      "w": "postage",
+      "pos": "n.",
+      "zh": "邮费"
+     }
+    ],
     "m": [
      "post parcels"
     ],
@@ -396,6 +423,19 @@
     "id": 4,
     "expr": "staff (verb)",
     "zh": "为……配备人员；在……上班",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "staff",
+      "pos": "n.",
+      "zh": "全体员工"
+     },
+     {
+      "w": "understaffed",
+      "pos": "adj.",
+      "zh": "人手不足的"
+     }
+    ],
     "m": [
      "staff them"
     ],
@@ -425,6 +465,19 @@
     "id": 5,
     "expr": "grow scarce",
     "zh": "变得稀缺",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "scarcity",
+      "pos": "n.",
+      "zh": "稀缺"
+     },
+     {
+      "w": "scarcely",
+      "pos": "adv.",
+      "zh": "几乎不"
+     }
+    ],
     "m": [
      "grow scarce"
     ],
@@ -482,6 +535,14 @@
     "id": 6,
     "expr": "belong to",
     "zh": "属于",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "belongings",
+      "pos": "n.",
+      "zh": "个人物品"
+     }
+    ],
     "m": [
      "belong to"
     ],
@@ -510,6 +571,14 @@
     "id": 7,
     "expr": "restock",
     "zh": "补货、重新进货",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "stock",
+      "pos": "n.",
+      "zh": "库存"
+     }
+    ],
     "m": [
      "restocking"
     ],
@@ -539,6 +608,7 @@
     "id": 8,
     "expr": "the till",
     "zh": "收银台、收银机（英式）",
+    "pos": "n.",
     "m": [
      "the till"
     ],
@@ -566,6 +636,7 @@
     "id": 9,
     "expr": "known locally as",
     "zh": "当地叫作……",
+    "pos": "短语",
     "m": [
      "known locally as"
     ],
@@ -593,6 +664,7 @@
     "id": 10,
     "expr": "one for every N people",
     "zh": "每 N 个人就有一个",
+    "pos": "短语",
     "m": [
      "one for every"
     ],
@@ -620,6 +692,14 @@
     "id": 11,
     "expr": "grow into",
     "zh": "发展成、长成",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "grew, grown",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "grown into"
     ],
@@ -650,6 +730,7 @@
     "id": 12,
     "expr": "public utility",
     "zh": "公用事业（水电燃气等）",
+    "pos": "n.",
     "m": [
      "public utility"
     ],
@@ -678,6 +759,14 @@
     "id": 13,
     "expr": "collect (a parcel)",
     "zh": "领取（包裹等）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "collection",
+      "pos": "n.",
+      "zh": "领取；收藏"
+     }
+    ],
     "m": [
      "collect parcels"
     ],
@@ -707,6 +796,19 @@
     "id": 14,
     "expr": "withdraw cash",
     "zh": "取现金",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "withdrawal",
+      "pos": "n.",
+      "zh": "取款"
+     },
+     {
+      "w": "withdrew, withdrawn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "withdraw cash"
     ],
@@ -751,6 +853,7 @@
     "id": 15,
     "expr": "count on",
     "zh": "指望、依靠",
+    "pos": "短语动词",
     "m": [
      "count on"
     ],
@@ -794,6 +897,7 @@
     "id": 16,
     "expr": "rest on",
     "zh": "建立在……上、取决于",
+    "pos": "短语动词",
     "m": [
      "rests on"
     ],
@@ -823,6 +927,7 @@
     "id": 17,
     "expr": "room for error",
     "zh": "出错的余地",
+    "pos": "短语",
     "m": [
      "room for error"
     ],
@@ -850,6 +955,14 @@
     "id": 18,
     "expr": "franchise owner",
     "zh": "加盟店主",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "franchise",
+      "pos": "n.",
+      "zh": "特许经营（权）"
+     }
+    ],
     "m": [
      "franchise owners"
     ],
@@ -878,6 +991,14 @@
     "id": 19,
     "expr": "a hefty share of",
     "zh": "相当大的一部分",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "hefty",
+      "pos": "adj.",
+      "zh": "大量的；重的"
+     }
+    ],
     "m": [
      "hefty share"
     ],
@@ -905,6 +1026,7 @@
     "id": 20,
     "expr": "in return for",
     "zh": "作为……的交换",
+    "pos": "短语",
     "m": [
      "in return for"
     ],
@@ -932,6 +1054,14 @@
     "id": 21,
     "expr": "go to waste",
     "zh": "被浪费掉",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "wasteful",
+      "pos": "adj.",
+      "zh": "浪费的"
+     }
+    ],
     "m": [
      "go to waste"
     ],
@@ -961,6 +1091,7 @@
     "id": 22,
     "expr": "sit empty",
     "zh": "空着、闲置",
+    "pos": "短语",
     "m": [
      "sit empty"
     ],
@@ -990,6 +1121,14 @@
     "id": 23,
     "expr": "famously",
     "zh": "出了名地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "famous",
+      "pos": "adj.",
+      "zh": "著名的"
+     }
+    ],
     "m": [
      "famously"
     ],
@@ -1016,6 +1155,14 @@
     "id": 24,
     "expr": "around the clock",
     "zh": "昼夜不停、二十四小时",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "round-the-clock",
+      "pos": "adj.",
+      "zh": "全天候的"
+     }
+    ],
     "m": [
      "around the clock"
     ],
@@ -1043,6 +1190,19 @@
     "id": 25,
     "expr": "increasingly",
     "zh": "越来越",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "increase",
+      "pos": "v.·n.",
+      "zh": "增加"
+     },
+     {
+      "w": "increasing",
+      "pos": "adj.",
+      "zh": "越来越多的"
+     }
+    ],
     "m": [
      "increasingly"
     ],
@@ -1069,6 +1229,7 @@
     "id": 26,
     "expr": "working-age population",
     "zh": "劳动年龄人口",
+    "pos": "n.",
     "m": [
      "working-age population"
     ],
@@ -1096,6 +1257,7 @@
     "id": 27,
     "expr": "go unfilled",
     "zh": "（职位）一直空着、招不到人",
+    "pos": "短语",
     "m": [
      "go unfilled"
     ],
@@ -1125,6 +1287,7 @@
     "id": 28,
     "expr": "night shift",
     "zh": "夜班",
+    "pos": "n.",
     "m": [
      "night shifts"
     ],
@@ -1152,6 +1315,7 @@
     "id": 29,
     "expr": "cover the gaps",
     "zh": "填补空缺",
+    "pos": "短语",
     "m": [
      "cover the gaps"
     ],
@@ -1181,6 +1345,7 @@
     "id": 30,
     "expr": "for weeks on end",
     "zh": "一连好几周",
+    "pos": "短语",
     "m": [
      "for weeks on end"
     ],
@@ -1210,6 +1375,7 @@
     "id": 31,
     "expr": "talking point",
     "zh": "话题、热议的事",
+    "pos": "n.",
     "m": [
      "talking point"
     ],
@@ -1237,6 +1403,19 @@
     "id": 32,
     "expr": "make up",
     "zh": "构成、占（比例）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "make-up",
+      "pos": "n.",
+      "zh": "构成；化妆品"
+     },
+     {
+      "w": "made",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "make up"
     ],
@@ -1266,6 +1445,19 @@
     "id": 33,
     "expr": "experiment with",
     "zh": "尝试、试着用",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "experiment",
+      "pos": "n.",
+      "zh": "实验"
+     },
+     {
+      "w": "experimental",
+      "pos": "adj.",
+      "zh": "实验性的"
+     }
+    ],
     "m": [
      "experimented with"
     ],
@@ -1295,6 +1487,7 @@
     "id": 34,
     "expr": "chip away at",
     "zh": "一点点削弱",
+    "pos": "短语动词",
     "m": [
      "chips away at"
     ],
@@ -1324,6 +1517,14 @@
     "id": 35,
     "expr": "indispensable",
     "zh": "不可或缺的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "dispensable",
+      "pos": "adj.",
+      "zh": "可有可无的"
+     }
+    ],
     "m": [
      "indispensable"
     ],
@@ -1370,6 +1571,7 @@
     "id": 36,
     "expr": "in the first place",
     "zh": "当初、原本",
+    "pos": "短语",
     "m": [
      "in the first place"
     ],
@@ -1396,6 +1598,14 @@
     "id": 37,
     "expr": "ageing",
     "zh": "老龄化的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "age",
+      "pos": "v.",
+      "zh": "变老"
+     }
+    ],
     "m": [
      "ageing"
     ],
@@ -1423,6 +1633,14 @@
     "id": 38,
     "expr": "take sth for granted",
     "zh": "把……视为理所当然",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "grant",
+      "pos": "v.",
+      "zh": "同意给予"
+     }
+    ],
     "m": [
      "take for granted"
     ],
@@ -1467,6 +1685,14 @@
     "id": 39,
     "expr": "prop up",
     "zh": "支撑、撑住",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "prop",
+      "pos": "n.",
+      "zh": "支柱；道具"
+     }
+    ],
     "m": [
      "propped up"
     ],
@@ -1496,6 +1722,14 @@
     "id": 40,
     "expr": "shortfall",
     "zh": "短缺、缺口",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "fall short",
+      "pos": "短语",
+      "zh": "不足、达不到"
+     }
+    ],
     "m": [
      "shortfall"
     ],
@@ -1523,6 +1757,7 @@
     "id": 41,
     "expr": "show up",
     "zh": "显现、露出来",
+    "pos": "短语动词",
     "m": [
      "shows up"
     ],
@@ -1566,6 +1801,7 @@
     "id": 42,
     "expr": "sooner or later",
     "zh": "迟早",
+    "pos": "短语",
     "m": [
      "Sooner or later"
     ],
@@ -1606,6 +1842,7 @@
     "id": 43,
     "expr": "among the first to do sth",
     "zh": "最早做某事的那一批之一",
+    "pos": "短语",
     "m": [
      "among the first to"
     ],

@@ -160,6 +160,10 @@ def prepare(slug, raw):
         check(2 <= len(v.get("ex", [])) <= 5, f"{where} vocab {vid} ({v['expr']}): give 2-5 examples")
         if meta["lang"] == "en" and v.get("kind") != "grammar" and not v.get("mine"):
             check(v.get("def") and not re.search(r"[\u4e00-\u9fff]", v["def"]), f"{where} vocab {vid} ({v['expr']}): def (an English-English definition) is required")
+        if meta["lang"] == "en" and v.get("kind") != "grammar" and not v.get("mine"):
+            check(v.get("pos") in POS, f"{where} vocab {vid} ({v['expr']}): pos (part of speech) must be one of {' / '.join(POS)}")
+        for f in v.get("fam", []):
+            check(isinstance(f, dict) and f.get("w") and f.get("pos") and "zh" in f, f"{where} vocab {vid}: each fam entry needs w, pos and zh (zh may be empty)")
         for c in v.get("cf", []):
             check(isinstance(c, dict) and c.get("w") and c.get("rel") in ("syn", "ant", "cf") and c.get("diff"),
                   f"{where} vocab {vid}: each cf needs w, rel (syn / ant / cf) and diff")
@@ -289,7 +293,7 @@ def words_json(slug, meta, data):
         c = cl[v["id"]]
         words.append(dict(
             id=v["id"], expr=v["expr"], zh=v["zh"], core=v["core"], forms=v["forms"], syn=v["syn"], note=v["note"],
-            m=v["m"], ctx=v["ctx"], ex=v["ex"], **{k: v[k] for k in ("rom", "ipa", "kind", "conn", "pick", "def", "cf") if k in v},
+            m=v["m"], ctx=v["ctx"], ex=v["ex"], **{k: v[k] for k in ("rom", "ipa", "pos", "fam", "kind", "conn", "pick", "def", "cf") if k in v},
             cloze=dict(before=c["before"], ans=c["ans"], after=c["after"], hint=c["hint"], szh=c["szh"])))
     return dict(slug=slug, title=meta["title"], clips=data.get("clips"), words=words)
 
@@ -339,6 +343,8 @@ h1{margin:6px 0 2px;font-weight:800;font-size:26px;line-height:1.3} .sub{margin:
 .h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .n{min-width:1.6em;color:var(--muted);font:700 13px/1 ui-monospace,Menlo,monospace}
 .e{font-weight:800;font-size:19px;line-height:1.35} .p{color:var(--accent);font-weight:500;font-size:15px;letter-spacing:.02em} .z{font-weight:600}
+.ps{padding:0 7px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:11.5px;line-height:1.7}
+.f{margin:2px 0 0 2.2em;color:var(--muted);font-size:13.5px} .f b{color:var(--fg)} .f i{font-style:normal;color:var(--accent);font-weight:700;font-size:12px}
 .d{margin:2px 0 0 2.2em;font-style:italic;font-size:14px} .c{margin:2px 0 0 2.2em;color:var(--muted);font-size:13px} .c b{color:var(--fg)}
 .tag{padding:0 8px;border-radius:999px;background:var(--soft);color:var(--accent);font-weight:700;font-size:11px;line-height:1.7}
 ol{margin:8px 0 0;padding-left:1.6em} li{margin:4px 0} li b{color:var(--accent)} .r,.t{display:block;color:var(--muted);font-size:13.5px} .r{letter-spacing:.01em}
@@ -438,6 +444,9 @@ LIST_JS = """<script>
 </script>"""
 
 
+POS = ("n.", "v.", "adj.", "adv.", "prep.", "conj.", "int.", "pron.", "短语", "短语动词", "习语")
+
+
 def list_html(slug, meta, data, sec):
     """A plain, printable word list of one article: the word, its phonetics (IPA / romanization / reading), meaning and two examples."""
     e = htmllib.escape
@@ -451,11 +460,12 @@ def list_html(slug, meta, data, sec):
         tags = ('<span class="tag">语法</span>' if v.get("kind") == "grammar" else "") + (f'<span class="tag">出自 {e(v["from"])}</span>' if v.get("from") else "")
         exs = "".join(f'<li>{mark(x["en"])}' + (f'<span class="r">{e(x["rom"])}</span>' if x.get("rom") else "") + f'<span class="t">{e(x["zh"])}</span></li>'
                       for x in v["ex"][:2])
-        extra = (f'<div class="d">{e(v["def"])}</div>' if v.get("def") else "")
+        extra = ('<div class="f">词形：' + "；".join(f'<b>{e(f["w"])}</b> <i>{e(f["pos"])}</i> {e(f["zh"])}' for f in v["fam"]) + '</div>' if v.get("fam") else "")
+        extra += (f'<div class="d">{e(v["def"])}</div>' if v.get("def") else "")
         if v.get("cf"):
             extra += '<div class="c">辨析：' + "；".join(f'{ {"syn": "≈", "ant": "↔", "cf": "≠"}[c["rel"]]} <b>{e(c["w"])}</b> {e(c.get("zh", ""))}' for c in v["cf"]) + '</div>'
         rows.append(f'<div class="w"><div class="h"><span class="n">{n}</span><span class="e">{e(v["expr"])}</span>'
-                    + (f'<span class="p">{e(pron)}</span>' if pron else "") + f'<span class="z">{e(v["zh"])}</span>{tags}</div>{extra}<ol>{exs}</ol></div>')
+                    + (f'<span class="p">{e(pron)}</span>' if pron else "") + (f'<span class="ps">{e(v["pos"])}</span>' if v.get("pos") else "") + f'<span class="z">{e(v["zh"])}</span>{tags}</div>{extra}<ol>{exs}</ol></div>')
     label = {"en": "音标为英式（DJ）音标，由程序生成，以录音为准。", "ko": "读音为韩国官方罗马字。", "ja": "读音为假名。", "yue": "读音为粤拼，数字是声调。"}[lang]
     return (f'<!doctype html><html lang="zh-CN" data-lang="{lang}"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{e(meta["short"])} · 单词表 · {e(sec["brand"])}</title>'
@@ -934,7 +944,7 @@ def main():
         elif os.path.isfile(lj):
             os.remove(lj)
         index.append(dict(slug=slug, lang=meta["lang"], title=meta["title"], short=meta["short"], date=meta["date"], clips=bool(data.get("clips")), ls=ls,
-                          w=[[v["id"], v["expr"], v["zh"]] for v in data["vocab"] if not v.get("ref")],
+                          w=[[v["id"], v["expr"], v["zh"]] + ([v["pos"]] if v.get("pos") else []) for v in data["vocab"] if not v.get("ref")],
                           r=[v["ref"] for v in data["vocab"] if v.get("ref")]))
         metas.append(meta)
         print(f"  a/{slug}/index.html  {len(page.encode('utf-8')) // 1024} KB  ({meta['vocab']} words, {len(data['sents'])} sentences)")

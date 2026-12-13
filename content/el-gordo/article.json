@@ -275,6 +275,14 @@
     "id": 1,
     "expr": "cannot afford to",
     "zh": "承担不起（做某事的后果）；买不起",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "affordable",
+      "pos": "adj.",
+      "zh": "负担得起的"
+     }
+    ],
     "m": [
      "cannot afford to"
     ],
@@ -318,6 +326,14 @@
     "id": 2,
     "expr": "skip",
     "zh": "跳过、不参加",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "skip",
+      "pos": "n.",
+      "zh": "跳跃"
+     }
+    ],
     "m": [
      "skip"
     ],
@@ -361,6 +377,14 @@
     "id": 3,
     "expr": "buy into",
     "zh": "入股、合买；（比喻）相信、认同",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "bought",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "buy into"
     ],
@@ -390,6 +414,19 @@
     "id": 4,
     "expr": "be left out",
     "zh": "被排除在外、被冷落",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "leave out",
+      "pos": "短语动词",
+      "zh": "遗漏、排除"
+     },
+     {
+      "w": "left",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "left out"
     ],
@@ -419,6 +456,7 @@
     "id": 5,
     "expr": "date back",
     "zh": "追溯到、始于",
+    "pos": "短语动词",
     "m": [
      "dates back"
     ],
@@ -448,6 +486,24 @@
     "id": 6,
     "expr": "broadcast (verb)",
     "zh": "广播、播出",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "broadcast",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "broadcast",
+      "pos": "n.",
+      "zh": "广播节目"
+     },
+     {
+      "w": "broadcaster",
+      "pos": "n.",
+      "zh": "广播公司；播音员"
+     }
+    ],
     "m": [
      "broadcast"
     ],
@@ -477,6 +533,19 @@
     "id": 7,
     "expr": "distinctive",
     "zh": "独特的、与众不同的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "distinct",
+      "pos": "adj.",
+      "zh": "明显不同的"
+     },
+     {
+      "w": "distinction",
+      "pos": "n.",
+      "zh": "区别"
+     }
+    ],
     "m": [
      "distinctive"
     ],
@@ -503,6 +572,14 @@
     "id": 8,
     "expr": "chant",
     "zh": "反复吟唱（的口号、调子）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "chant",
+      "pos": "v.",
+      "zh": "反复吟唱"
+     }
+    ],
     "m": [
      "chant"
     ],
@@ -532,6 +609,14 @@
     "id": 9,
     "expr": "fraction",
     "zh": "一小部分；分数",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "fractional",
+      "pos": "adj.",
+      "zh": "极小的"
+     }
+    ],
     "m": [
      "fraction"
     ],
@@ -559,6 +644,7 @@
     "id": 10,
     "expr": "go further",
     "zh": "更进一步",
+    "pos": "短语",
     "m": [
      "go further"
     ],
@@ -587,6 +673,19 @@
     "id": 11,
     "expr": "split",
     "zh": "分摊；分开",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "split",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "split",
+      "pos": "n.",
+      "zh": "分裂；分摊"
+     }
+    ],
     "m": [
      "split"
     ],
@@ -629,6 +728,7 @@
     "id": 12,
     "expr": "club together",
     "zh": "凑钱、集资（一起买）",
+    "pos": "短语动词",
     "m": [
      "clubbing together"
     ],
@@ -658,6 +758,7 @@
     "id": 13,
     "expr": "the heart of",
     "zh": "……的核心、中心",
+    "pos": "短语",
     "m": [
      "the heart of"
     ],
@@ -684,6 +785,14 @@
     "id": 14,
     "expr": "come up",
     "zh": "（号码）被抽中；出现、被提到",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "came, come",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "comes up"
     ],
@@ -713,6 +822,14 @@
     "id": 15,
     "expr": "resign",
     "zh": "辞职",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "resignation",
+      "pos": "n.",
+      "zh": "辞职"
+     }
+    ],
     "m": [
      "resign"
     ],
@@ -768,6 +885,7 @@
     "id": 16,
     "expr": "chip in",
     "zh": "凑份子、出一份钱",
+    "pos": "短语动词",
     "m": [
      "chip in"
     ],
@@ -797,6 +915,19 @@
     "id": 17,
     "expr": "be reminded of",
     "zh": "被提醒（想起）",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "remind",
+      "pos": "v.",
+      "zh": "提醒"
+     },
+     {
+      "w": "reminder",
+      "pos": "n.",
+      "zh": "提醒的东西"
+     }
+    ],
     "m": [
      "reminded of"
     ],
@@ -825,6 +956,14 @@
     "id": 18,
     "expr": "fall on",
     "zh": "落在……身上；（日期）正好是",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "fell, fallen",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "fell on"
     ],
@@ -854,6 +993,7 @@
     "id": 19,
     "expr": "household",
     "zh": "一户人家、家庭",
+    "pos": "n.",
     "m": [
      "household"
     ],
@@ -881,6 +1021,19 @@
     "id": 20,
     "expr": "rueful",
     "zh": "懊悔的、带点遗憾的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "ruefully",
+      "pos": "adv.",
+      "zh": "懊悔地"
+     },
+     {
+      "w": "rue",
+      "pos": "v.",
+      "zh": "懊悔"
+     }
+    ],
     "m": [
      "rueful"
     ],
@@ -908,6 +1061,7 @@
     "id": 21,
     "expr": "the odds of",
     "zh": "……的可能性、几率",
+    "pos": "短语",
     "m": [
      "The odds of"
     ],
@@ -935,6 +1089,14 @@
     "id": 22,
     "expr": "slim",
     "zh": "（机会）小的；苗条的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "slim",
+      "pos": "v.",
+      "zh": "减肥"
+     }
+    ],
     "m": [
      "slim"
     ],
@@ -976,6 +1138,19 @@
     "id": 23,
     "expr": "pay out",
     "zh": "（大笔）支付、赔付",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "payout",
+      "pos": "n.",
+      "zh": "赔付款"
+     },
+     {
+      "w": "paid",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "paying out"
     ],
@@ -1005,6 +1180,14 @@
     "id": 24,
     "expr": "refund",
     "zh": "退款",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "refund",
+      "pos": "v.",
+      "zh": "退款"
+     }
+    ],
     "m": [
      "refund"
     ],
@@ -1047,6 +1230,14 @@
     "id": 25,
     "expr": "grumble",
     "zh": "抱怨、发牢骚",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "grumble",
+      "pos": "n.",
+      "zh": "牢骚"
+     }
+    ],
     "m": [
      "grumble"
     ],
@@ -1090,6 +1281,19 @@
     "id": 26,
     "expr": "bet (n.)",
     "zh": "赌注、打赌",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "bet",
+      "pos": "v.",
+      "zh": "打赌"
+     },
+     {
+      "w": "bet",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "bet"
     ],
@@ -1117,6 +1321,14 @@
     "id": 27,
     "expr": "ritual",
     "zh": "仪式、例行习惯",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "ritual",
+      "pos": "adj.",
+      "zh": "仪式的"
+     }
+    ],
     "m": [
      "ritual"
     ],
@@ -1192,6 +1404,14 @@
     "id": 29,
     "expr": "spray",
     "zh": "喷、喷洒",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "spray",
+      "pos": "n.",
+      "zh": "喷雾"
+     }
+    ],
     "m": [
      "spraying"
     ],
@@ -1221,6 +1441,7 @@
     "id": 30,
     "expr": "banner",
     "zh": "横幅、旗帜",
+    "pos": "n.",
     "m": [
      "banners"
     ],
@@ -1248,6 +1469,19 @@
     "id": 31,
     "expr": "boast of / about",
     "zh": "夸耀、吹嘘",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "boast",
+      "pos": "n.",
+      "zh": "自夸"
+     },
+     {
+      "w": "boastful",
+      "pos": "adj.",
+      "zh": "爱吹嘘的"
+     }
+    ],
     "m": [
      "boasting of"
     ],
@@ -1287,6 +1521,14 @@
     "id": 32,
     "expr": "superstition",
     "zh": "迷信",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "superstitious",
+      "pos": "adj.",
+      "zh": "迷信的"
+     }
+    ],
     "m": [
      "Superstition"
     ],
@@ -1314,6 +1556,7 @@
     "id": 33,
     "expr": "play one's part",
     "zh": "起作用、尽一份力",
+    "pos": "习语",
     "m": [
      "plays its part"
     ],
@@ -1345,6 +1588,7 @@
     "id": 34,
     "expr": "outlet",
     "zh": "销售点、门店；（情绪的）发泄途径",
+    "pos": "n.",
     "m": [
      "outlets"
     ],
@@ -1372,6 +1616,14 @@
     "id": 35,
     "expr": "rub",
     "zh": "擦、搓、蹭",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "rub",
+      "pos": "n.",
+      "zh": "擦"
+     }
+    ],
     "m": [
      "rub"
     ],
@@ -1401,6 +1653,7 @@
     "id": 36,
     "expr": "for all",
     "zh": "尽管（有）",
+    "pos": "短语",
     "m": [
      "For all"
     ],
@@ -1441,6 +1694,7 @@
     "id": 37,
     "expr": "jackpot",
     "zh": "头奖、巨额奖金",
+    "pos": "n.",
     "m": [
      "jackpots"
     ],
@@ -1482,6 +1736,7 @@
     "id": 38,
     "expr": "be in it together",
     "zh": "同舟共济、一起面对",
+    "pos": "习语",
     "m": [
      "in it together"
     ],
@@ -1508,6 +1763,7 @@
     "id": 39,
     "expr": "half the fun",
     "zh": "一半的乐趣、乐趣所在",
+    "pos": "短语",
     "m": [
      "half the fun"
     ],

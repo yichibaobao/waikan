@@ -258,6 +258,14 @@
     "id": 1,
     "expr": "a sticky situation",
     "zh": "棘手的局面、尴尬的处境",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "stick",
+      "pos": "v.",
+      "zh": "粘住"
+     }
+    ],
     "m": [
      "sticky situation"
     ],
@@ -285,6 +293,7 @@
     "id": 2,
     "expr": "city-state",
     "zh": "城市国家",
+    "pos": "n.",
     "m": [
      "city-state"
     ],
@@ -312,6 +321,7 @@
     "id": 3,
     "expr": "show little sign of",
     "zh": "几乎没有……的迹象",
+    "pos": "短语",
     "m": [
      "shows little sign of"
     ],
@@ -342,6 +352,14 @@
     "id": 4,
     "expr": "relent",
     "zh": "让步、松口；（风雨）减弱",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "relentless",
+      "pos": "adj.",
+      "zh": "不停的、无情的"
+     }
+    ],
     "m": [
      "relenting"
     ],
@@ -379,6 +397,19 @@
     "id": 5,
     "expr": "baffling",
     "zh": "令人费解的、莫名其妙的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "baffle",
+      "pos": "v.",
+      "zh": "使困惑"
+     },
+     {
+      "w": "baffled",
+      "pos": "adj.",
+      "zh": "困惑的"
+     }
+    ],
     "m": [
      "baffling"
     ],
@@ -421,6 +452,14 @@
     "id": 6,
     "expr": "raise eyebrows",
     "zh": "引人侧目、令人惊讶",
+    "pos": "习语",
+    "fam": [
+     {
+      "w": "eyebrow-raising",
+      "pos": "adj.",
+      "zh": "令人惊讶的"
+     }
+    ],
     "m": [
      "raises eyebrows"
     ],
@@ -450,6 +489,19 @@
     "id": 7,
     "expr": "reasoning",
     "zh": "推理、理由",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "reason",
+      "pos": "v.",
+      "zh": "推理"
+     },
+     {
+      "w": "reasonable",
+      "pos": "adj.",
+      "zh": "合理的"
+     }
+    ],
     "m": [
      "reasoning"
     ],
@@ -476,6 +528,19 @@
     "id": 8,
     "expr": "spend a fortune",
     "zh": "花一大笔钱",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "fortunate",
+      "pos": "adj.",
+      "zh": "幸运的"
+     },
+     {
+      "w": "spent",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "spending a fortune"
     ],
@@ -505,6 +570,14 @@
     "id": 9,
     "expr": "scrape off",
     "zh": "刮掉",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "scrape",
+      "pos": "n.",
+      "zh": "刮擦"
+     }
+    ],
     "m": [
      "scraping gum off"
     ],
@@ -535,6 +608,7 @@
     "id": 10,
     "expr": "stairwell",
     "zh": "楼梯井、楼梯间",
+    "pos": "n.",
     "m": [
      "stairwells"
     ],
@@ -562,6 +636,7 @@
     "id": 11,
     "expr": "the last straw",
     "zh": "压垮骆驼的最后一根稻草、忍无可忍",
+    "pos": "习语",
     "m": [
      "The last straw"
     ],
@@ -588,6 +663,14 @@
     "id": 12,
     "expr": "according to most accounts",
     "zh": "据大多数说法",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "account",
+      "pos": "n.",
+      "zh": "说法；账户"
+     }
+    ],
     "m": [
      "according to most accounts"
     ],
@@ -615,6 +698,19 @@
     "id": 13,
     "expr": "vandal",
     "zh": "故意破坏公物的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "vandalism",
+      "pos": "n.",
+      "zh": "故意破坏公物"
+     },
+     {
+      "w": "vandalise",
+      "pos": "v.",
+      "zh": "故意破坏"
+     }
+    ],
     "m": [
      "vandals"
     ],
@@ -642,6 +738,14 @@
     "id": 14,
     "expr": "stall",
     "zh": "停顿、熄火；拖延",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "stall",
+      "pos": "n.",
+      "zh": "货摊"
+     }
+    ],
     "m": [
      "stall"
     ],
@@ -713,6 +817,14 @@
     "id": 16,
     "expr": "pride oneself on",
     "zh": "以……为荣、为……而自豪",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "proud",
+      "pos": "adj.",
+      "zh": "自豪的"
+     }
+    ],
     "m": [
      "prided itself on"
     ],
@@ -757,6 +869,14 @@
     "id": 17,
     "expr": "orderly",
     "zh": "整齐的、有秩序的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "order",
+      "pos": "n.",
+      "zh": "秩序"
+     }
+    ],
     "m": [
      "orderly"
     ],
@@ -783,6 +903,19 @@
     "id": 18,
     "expr": "regulate",
     "zh": "管理、规范、调节",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "regulation",
+      "pos": "n.",
+      "zh": "规定"
+     },
+     {
+      "w": "regulator",
+      "pos": "n.",
+      "zh": "监管机构"
+     }
+    ],
     "m": [
      "regulating"
     ],
@@ -812,6 +945,7 @@
     "id": 22,
     "expr": "part of the deal",
     "zh": "（不得不接受的）一部分条件",
+    "pos": "短语",
     "m": [
      "part of the deal"
     ],
@@ -838,6 +972,7 @@
     "id": 23,
     "expr": "nanny state",
     "zh": "保姆式国家（管得太多的政府）",
+    "pos": "n.",
     "m": [
      "nanny state"
     ],
@@ -864,6 +999,14 @@
     "id": 24,
     "expr": "fussy",
     "zh": "挑剔的、过分讲究的；琐碎的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "fuss",
+      "pos": "n.",
+      "zh": "大惊小怪"
+     }
+    ],
     "m": [
      "fussy"
     ],
@@ -904,6 +1047,14 @@
     "id": 25,
     "expr": "unbothered",
     "zh": "不在意的、无所谓的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "bother",
+      "pos": "v.",
+      "zh": "打扰；操心"
+     }
+    ],
     "m": [
      "unbothered"
     ],
@@ -930,6 +1081,14 @@
     "id": 27,
     "expr": "spotless",
     "zh": "一尘不染的、非常干净的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "spot",
+      "pos": "n.",
+      "zh": "污点"
+     }
+    ],
     "m": [
      "spotless"
     ],
@@ -964,6 +1123,19 @@
     "id": 31,
     "expr": "persistent",
     "zh": "持续的、顽固的；坚持不懈的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "persist",
+      "pos": "v.",
+      "zh": "坚持；持续"
+     },
+     {
+      "w": "persistence",
+      "pos": "n.",
+      "zh": "坚持"
+     }
+    ],
     "m": [
      "persistent"
     ],
@@ -1004,6 +1176,19 @@
     "id": 32,
     "expr": "myth",
     "zh": "神话；（错误的）说法",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "mythical",
+      "pos": "adj.",
+      "zh": "神话的"
+     },
+     {
+      "w": "mythology",
+      "pos": "n.",
+      "zh": "神话（总称）"
+     }
+    ],
     "m": [
      "myth"
     ],
@@ -1031,6 +1216,14 @@
     "id": 39,
     "expr": "cane (caned)",
     "zh": "用藤条打（一种体罚）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "cane",
+      "pos": "n.",
+      "zh": "藤条；手杖"
+     }
+    ],
     "m": [
      "caned"
     ],
@@ -1081,6 +1274,19 @@
     "id": 40,
     "expr": "vandalise (vandalising)",
     "zh": "故意破坏（公物、他人财物）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "vandal",
+      "pos": "n.",
+      "zh": "破坏公物者"
+     },
+     {
+      "w": "vandalism",
+      "pos": "n.",
+      "zh": "故意破坏行为"
+     }
+    ],
     "m": [
      "vandalising"
     ],
@@ -1129,6 +1335,7 @@
     "id": 34,
     "expr": "for one's part",
     "zh": "就某人而言",
+    "pos": "短语",
     "m": [
      "for their part"
     ],
@@ -1160,6 +1367,14 @@
     "id": 35,
     "expr": "indifference",
     "zh": "漠不关心、冷淡",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "indifferent",
+      "pos": "adj.",
+      "zh": "漠不关心的"
+     }
+    ],
     "m": [
      "indifference"
     ],
@@ -1201,6 +1416,19 @@
     "id": 36,
     "expr": "lose the habit",
     "zh": "不再有这个习惯",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "habitual",
+      "pos": "adj.",
+      "zh": "习惯性的"
+     },
+     {
+      "w": "lost",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "lost the habit"
     ],
@@ -1230,6 +1458,7 @@
     "id": 41,
     "expr": "Either way",
     "zh": "不管怎样（两种情况都一样）；无论哪种",
+    "pos": "短语",
     "m": [
      "Either way"
     ],
@@ -1278,6 +1507,7 @@
     "id": 38,
     "expr": "chew on",
     "zh": "嚼；（比喻）仔细琢磨",
+    "pos": "短语动词",
     "m": [
      "chew on"
     ],

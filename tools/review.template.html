@@ -50,6 +50,7 @@
 .wrow:hover{box-shadow:0 0 0 2px var(--accent-soft),var(--shadow)}
 .wrow b{font:800 16.5px/1.4 var(--font-ui)}
 .wrow .z{font-size:14px}
+.wpos{display:inline-block;margin-right:6px;padding:0 7px;border-radius:999px;background:var(--accent);color:#fff;font:700 11px/1.7 var(--font-ui);vertical-align:1px}
 .wrow .m{margin-top:3px;font-size:12px;line-height:1.6;color:var(--muted)}
 .wrow .m span{display:block}
 .wrow .m .d.due{color:var(--warn);font-weight:500}
@@ -107,7 +108,7 @@ const AMAP = {}, ALL = [], BYKEY = {};
 ARTS.forEach(function(a){
   AMAP[a.slug] = a;
   a.w.forEach(function(w){
-    const x = {key:a.slug + ':' + w[0], slug:a.slug, id:w[0], expr:w[1], zh:w[2]};
+    const x = {key:a.slug + ':' + w[0], slug:a.slug, id:w[0], expr:w[1], zh:w[2], pos:w[3] || ''};
     ALL.push(x); BYKEY[x.key] = x;
   });
   /* words the learner added in that article (see "my words" in srs.js) */
@@ -698,7 +699,7 @@ function renderWords(){
   rows.slice(0, wLimit).forEach(function(w){
     const e = s.w[w.key];
     list.append(h('a', {class:'wrow', href:'../a/' + w.slug + '/#words'},
-      h('b', null, w.expr), ' ', h('span', {class:'z'}, w.zh), w.mine ? h('span', {class:'uw-tag'}, '我加的') : null,
+      h('b', null, w.expr), ' ', w.pos ? h('span', {class:'wpos'}, w.pos) : null, h('span', {class:'z'}, w.zh), w.mine ? h('span', {class:'uw-tag'}, '我加的') : null,
       h('div', {class:'m'}, h('span', null, dateLabel(AMAP[w.slug].date) + ' · ' + AMAP[w.slug].short),
         h('span', {class:'d' + (e && !e.m && e.t <= t ? ' due' : '')}, e ? srsStageText(e, t) : '未开始'),
         e && e.m ? h('button', {type:'button', class:'btn sm', onclick:function(ev){ ev.preventDefault(); srsRetire(w.key, false); renderWords(); }}, '放回复习') : null)));

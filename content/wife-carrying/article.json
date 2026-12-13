@@ -293,6 +293,7 @@
     "id": 1,
     "expr": "for better or for worse",
     "zh": "无论好坏、不管怎样",
+    "pos": "习语",
     "m": [
      "For better or for worse"
     ],
@@ -320,6 +321,14 @@
     "id": 2,
     "expr": "sleepy",
     "zh": "（地方）冷清的、安静的；困倦的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "sleep",
+      "pos": "v.",
+      "zh": "睡觉"
+     }
+    ],
     "m": [
      "sleepy"
     ],
@@ -347,6 +356,14 @@
     "id": 3,
     "expr": "stage",
     "zh": "举办、组织（活动）；上演",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "stage",
+      "pos": "n.",
+      "zh": "舞台；阶段"
+     }
+    ],
     "m": [
      "stage"
     ],
@@ -376,6 +393,14 @@
     "id": 4,
     "expr": "descend on",
     "zh": "（大批人）涌向、突然造访",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "descent",
+      "pos": "n.",
+      "zh": "下降"
+     }
+    ],
     "m": [
      "descend on"
     ],
@@ -405,6 +430,19 @@
     "id": 5,
     "expr": "sprint",
     "zh": "全速奔跑、冲刺",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "sprint",
+      "pos": "n.",
+      "zh": "冲刺"
+     },
+     {
+      "w": "sprinter",
+      "pos": "n.",
+      "zh": "短跑运动员"
+     }
+    ],
     "m": [
      "sprint"
     ],
@@ -448,6 +486,19 @@
     "id": 6,
     "expr": "sling",
     "zh": "（随意地）挂、搭、甩；（用吊带）吊起",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "slung",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "sling",
+      "pos": "n.",
+      "zh": "吊带"
+     }
+    ],
     "m": [
      "slung over"
     ],
@@ -478,6 +529,24 @@
     "id": 7,
     "expr": "origins",
     "zh": "起源、来历；出身",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "origin",
+      "pos": "n.",
+      "zh": "起源"
+     },
+     {
+      "w": "original",
+      "pos": "adj.",
+      "zh": "最初的"
+     },
+     {
+      "w": "originate",
+      "pos": "v.",
+      "zh": "起源于"
+     }
+    ],
     "m": [
      "origins"
     ],
@@ -505,6 +574,19 @@
     "id": 8,
     "expr": "supposedly",
     "zh": "据说、按说",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "suppose",
+      "pos": "v.",
+      "zh": "认为"
+     },
+     {
+      "w": "supposed",
+      "pos": "adj.",
+      "zh": "所谓的"
+     }
+    ],
     "m": [
      "supposedly"
     ],
@@ -545,6 +627,14 @@
     "id": 9,
     "expr": "folklore",
     "zh": "民间传说、民俗",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "lore",
+      "pos": "n.",
+      "zh": "传说"
+     }
+    ],
     "m": [
      "folklore"
     ],
@@ -571,6 +661,7 @@
     "id": 10,
     "expr": "would-be",
     "zh": "想要成为……的、未来的",
+    "pos": "adj.",
     "m": [
      "would-be"
     ],
@@ -597,6 +688,7 @@
     "id": 11,
     "expr": "tale",
     "zh": "故事、传说",
+    "pos": "n.",
     "m": [
      "tale"
     ],
@@ -638,6 +730,19 @@
     "id": 12,
     "expr": "raid",
     "zh": "突袭、袭击；（警察）突击搜查",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "raid",
+      "pos": "n.",
+      "zh": "突袭"
+     },
+     {
+      "w": "raider",
+      "pos": "n.",
+      "zh": "袭击者"
+     }
+    ],
     "m": [
      "raiding"
     ],
@@ -730,6 +835,7 @@
     "id": 14,
     "expr": "anyone's guess",
     "zh": "谁也说不准",
+    "pos": "习语",
     "m": [
      "anyone's guess"
     ],
@@ -756,6 +862,7 @@
     "id": 15,
     "expr": "cash in on",
     "zh": "利用……赚钱、从……中捞好处",
+    "pos": "短语动词",
     "m": [
      "cash in on"
     ],
@@ -785,6 +892,7 @@
     "id": 16,
     "expr": "scoff",
     "zh": "嘲笑、嗤之以鼻",
+    "pos": "v.",
     "m": [
      "scoff"
     ],
@@ -828,6 +936,14 @@
     "id": 17,
     "expr": "feature",
     "zh": "以……为特色、包含；（电影等）由……主演",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "feature",
+      "pos": "n.",
+      "zh": "特点"
+     }
+    ],
     "m": [
      "features"
     ],
@@ -857,6 +973,7 @@
     "id": 18,
     "expr": "obstacle",
     "zh": "障碍、障碍物",
+    "pos": "n.",
     "m": [
      "obstacles"
     ],
@@ -884,6 +1001,7 @@
     "id": 19,
     "expr": "indeed",
     "zh": "甚至、其实；确实",
+    "pos": "adv.",
     "m": [
      "indeed"
     ],
@@ -910,6 +1028,14 @@
     "id": 20,
     "expr": "weigh down",
     "zh": "压住、使负重；使烦恼",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "weight",
+      "pos": "n.",
+      "zh": "重量"
+     }
+    ],
     "m": [
      "weighed down"
     ],
@@ -939,6 +1065,7 @@
     "id": 21,
     "expr": "ballast",
     "zh": "压舱物、配重",
+    "pos": "n.",
     "m": [
      "ballast"
     ],
@@ -965,6 +1092,19 @@
     "id": 22,
     "expr": "opt for",
     "zh": "选择",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "option",
+      "pos": "n.",
+      "zh": "选择"
+     },
+     {
+      "w": "optional",
+      "pos": "adj.",
+      "zh": "可选的"
+     }
+    ],
     "m": [
      "opt for"
     ],
@@ -1008,6 +1148,7 @@
     "id": 23,
     "expr": "upside down",
     "zh": "颠倒、倒挂；乱七八糟",
+    "pos": "adv.",
     "m": [
      "upside down"
     ],
@@ -1049,6 +1190,14 @@
     "id": 24,
     "expr": "clasp",
     "zh": "紧握、紧抱；扣住",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "clasp",
+      "pos": "n.",
+      "zh": "搭扣；紧握"
+     }
+    ],
     "m": [
      "clasped"
     ],
@@ -1092,6 +1241,19 @@
     "id": 25,
     "expr": "undignified",
     "zh": "不体面的、有失尊严的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "dignity",
+      "pos": "n.",
+      "zh": "尊严"
+     },
+     {
+      "w": "dignified",
+      "pos": "adj.",
+      "zh": "有尊严的"
+     }
+    ],
     "m": [
      "undignified"
     ],
@@ -1132,6 +1294,7 @@
     "id": 26,
     "expr": "free up",
     "zh": "腾出、空出",
+    "pos": "短语动词",
     "m": [
      "frees up"
     ],
@@ -1161,6 +1324,19 @@
     "id": 27,
     "expr": "dominate",
     "zh": "主宰、称霸；占主要地位",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "dominant",
+      "pos": "adj.",
+      "zh": "占主导地位的"
+     },
+     {
+      "w": "domination",
+      "pos": "n.",
+      "zh": "统治"
+     }
+    ],
     "m": [
      "dominated"
     ],
@@ -1190,6 +1366,19 @@
     "id": 28,
     "expr": "burden",
     "zh": "负担、重担",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "burden",
+      "pos": "v.",
+      "zh": "使负担"
+     },
+     {
+      "w": "burdensome",
+      "pos": "adj.",
+      "zh": "繁重的"
+     }
+    ],
     "m": [
      "burden"
     ],
@@ -1217,6 +1406,7 @@
     "id": 29,
     "expr": "bonus",
     "zh": "额外的好处；奖金",
+    "pos": "n.",
     "m": [
      "bonus"
     ],
@@ -1244,6 +1434,7 @@
     "id": 30,
     "expr": "podium",
     "zh": "领奖台；讲台",
+    "pos": "n.",
     "m": [
      "podium"
     ],
@@ -1271,6 +1462,19 @@
     "id": 31,
     "expr": "entrant",
     "zh": "参赛者；新加入者",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "enter",
+      "pos": "v.",
+      "zh": "参加"
+     },
+     {
+      "w": "entry",
+      "pos": "n.",
+      "zh": "参赛；进入"
+     }
+    ],
     "m": [
      "entrants"
     ],
@@ -1312,6 +1516,14 @@
     "id": 32,
     "expr": "cheer on",
     "zh": "为……加油",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "cheerful",
+      "pos": "adj.",
+      "zh": "快乐的"
+     }
+    ],
     "m": [
      "cheer each other on"
     ],
@@ -1356,6 +1568,7 @@
     "id": 33,
     "expr": "with gusto",
     "zh": "兴致勃勃地、津津有味地",
+    "pos": "短语",
     "m": [
      "with gusto"
     ],
@@ -1382,6 +1595,7 @@
     "id": 34,
     "expr": "lap up",
     "zh": "热切地接受、尽情享受",
+    "pos": "短语动词",
     "m": [
      "lap it up"
     ],
@@ -1413,6 +1627,19 @@
     "id": 35,
     "expr": "contender",
     "zh": "竞争者、有力的争夺者",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "contend",
+      "pos": "v.",
+      "zh": "竞争"
+     },
+     {
+      "w": "contention",
+      "pos": "n.",
+      "zh": "争论"
+     }
+    ],
     "m": [
      "contenders"
     ],
@@ -1440,6 +1667,14 @@
     "id": 36,
     "expr": "shave off",
     "zh": "（一点点）削减、刮掉",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "shave",
+      "pos": "n.",
+      "zh": "刮脸"
+     }
+    ],
     "m": [
      "shaving a second off"
     ],
@@ -1470,6 +1705,19 @@
     "id": 37,
     "expr": "purist",
     "zh": "纯粹主义者、坚持传统的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "pure",
+      "pos": "adj.",
+      "zh": "纯粹的"
+     },
+     {
+      "w": "purity",
+      "pos": "n.",
+      "zh": "纯洁"
+     }
+    ],
     "m": [
      "purists"
     ],
@@ -1497,6 +1745,7 @@
     "id": 38,
     "expr": "spin-off",
     "zh": "衍生作品、副产品",
+    "pos": "n.",
     "m": [
      "spin-offs"
     ],
@@ -1524,6 +1773,7 @@
     "id": 39,
     "expr": "miss the point",
     "zh": "没抓住要点、误解重点",
+    "pos": "短语",
     "m": [
      "miss the point"
     ],
@@ -1553,6 +1803,7 @@
     "id": 40,
     "expr": "let one's hair down",
     "zh": "放松、尽情玩乐",
+    "pos": "习语",
     "m": [
      "letting your hair down"
     ],
@@ -1584,6 +1835,19 @@
     "id": 41,
     "expr": "stereotype",
     "zh": "对……有刻板印象；刻板印象",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "stereotype",
+      "pos": "n.",
+      "zh": "刻板印象"
+     },
+     {
+      "w": "stereotypical",
+      "pos": "adj.",
+      "zh": "刻板的"
+     }
+    ],
     "m": [
      "stereotyped"
     ],
@@ -1612,6 +1876,14 @@
     "id": 42,
     "expr": "reserved",
     "zh": "内敛的、矜持的；预订的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "reserve",
+      "pos": "n.",
+      "zh": "矜持；储备"
+     }
+    ],
     "m": [
      "reserved"
     ],
@@ -1652,6 +1924,7 @@
     "id": 43,
     "expr": "pull together",
     "zh": "齐心协力",
+    "pos": "短语动词",
     "m": [
      "pull together"
     ],
@@ -1681,6 +1954,14 @@
     "id": 44,
     "expr": "keep one's footing",
     "zh": "站稳脚跟",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "foothold",
+      "pos": "n.",
+      "zh": "立足点"
+     }
+    ],
     "m": [
      "keep your footing"
     ],

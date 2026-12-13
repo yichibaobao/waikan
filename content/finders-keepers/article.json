@@ -431,6 +431,14 @@
     "id": 1,
     "expr": "slump onto",
     "zh": "瘫坐在……上",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "slump",
+      "pos": "n.",
+      "zh": "暴跌；萎靡"
+     }
+    ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late",
     "m": [
      "slumps onto"
@@ -464,6 +472,14 @@
     "id": 2,
     "expr": "doze off",
     "zh": "打起瞌睡",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "doze",
+      "pos": "n.",
+      "zh": "打盹"
+     }
+    ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late",
     "m": [
      "dozes off"
@@ -494,6 +510,19 @@
     "id": 3,
     "expr": "stuffed with",
     "zh": "塞满了……",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "stuff",
+      "pos": "v.",
+      "zh": "塞满"
+     },
+     {
+      "w": "stuffing",
+      "pos": "n.",
+      "zh": "填料"
+     }
+    ],
     "ctx": "an envelope stuffed with cash",
     "m": [
      "stuffed with"
@@ -525,6 +554,19 @@
     "id": 4,
     "expr": "improbable",
     "zh": "不太可能的，出人意料的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "probable",
+      "pos": "adj.",
+      "zh": "很可能的"
+     },
+     {
+      "w": "probability",
+      "pos": "n.",
+      "zh": "可能性"
+     }
+    ],
     "ctx": "the item has often begun an improbable journey",
     "m": [
      "improbable"
@@ -580,6 +622,7 @@
     "id": 5,
     "expr": "come forward",
     "zh": "站出来（认领、作证）",
+    "pos": "短语动词",
     "ctx": "if nobody comes forward, to a central lost-property office",
     "m": [
      "comes forward"
@@ -615,6 +658,19 @@
     "id": 6,
     "expr": "staggering",
     "zh": "惊人的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "stagger",
+      "pos": "v.",
+      "zh": "摇晃；使震惊"
+     },
+     {
+      "w": "staggeringly",
+      "pos": "adv.",
+      "zh": "惊人地"
+     }
+    ],
     "ctx": "The scale is staggering.",
     "m": [
      "staggering"
@@ -656,6 +712,14 @@
     "id": 7,
     "expr": "by sheer volume",
     "zh": "单凭数量",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "sheer",
+      "pos": "adj.",
+      "zh": "纯粹的"
+     }
+    ],
     "ctx": "By sheer volume, umbrellas lead the pack",
     "m": [
      "by sheer volume"
@@ -683,6 +747,7 @@
     "id": 8,
     "expr": "lead the pack",
     "zh": "遥遥领先",
+    "pos": "习语",
     "ctx": "By sheer volume, umbrellas lead the pack",
     "m": [
      "lead the pack"
@@ -713,6 +778,7 @@
     "id": 9,
     "expr": "X is another story",
     "zh": "X 则另当别论",
+    "pos": "短语",
     "ctx": "Wallets are another story.",
     "m": [
      "another story"
@@ -746,6 +812,19 @@
     "id": 10,
     "expr": "entitle sb. to sth.",
     "zh": "赋予某人……的权利",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "entitlement",
+      "pos": "n.",
+      "zh": "应得的权利"
+     },
+     {
+      "w": "entitled",
+      "pos": "adj.",
+      "zh": "有权的"
+     }
+    ],
     "ctx": "entitles them to a reward of between 5% and 20% of the item's value",
     "m": [
      "entitles"
@@ -781,6 +860,14 @@
     "id": 11,
     "expr": "waive",
     "zh": "放弃（权利、费用）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "waiver",
+      "pos": "n.",
+      "zh": "弃权声明"
+     }
+    ],
     "ctx": "In practice, many finders reportedly waive it.",
     "m": [
      "waive"
@@ -837,6 +924,7 @@
     "id": 12,
     "expr": "infrastructure",
     "zh": "基础设施；这里引申为配套机制",
+    "pos": "n.",
     "ctx": "The rest lies in infrastructure and habit.",
     "m": [
      "infrastructure"
@@ -864,6 +952,19 @@
     "id": 13,
     "expr": "gloriously dull",
     "zh": "乏味得恰到好处（反语式夸赞）",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "glorious",
+      "pos": "adj.",
+      "zh": "光荣的；极好的"
+     },
+     {
+      "w": "dull",
+      "pos": "adj.",
+      "zh": "乏味的"
+     }
+    ],
     "ctx": "The process itself is gloriously dull, a form, a receipt, a database entry.",
     "m": [
      "gloriously dull"
@@ -893,6 +994,7 @@
     "id": 14,
     "expr": "a lesson that travels",
     "zh": "可以推广到别处的经验",
+    "pos": "短语",
     "ctx": "It is a lesson that travels.",
     "m": [
      "a lesson that travels"
@@ -923,6 +1025,19 @@
     "id": 15,
     "expr": "counterintuitively",
     "zh": "违反直觉地",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "counterintuitive",
+      "pos": "adj.",
+      "zh": "违反直觉的"
+     },
+     {
+      "w": "intuition",
+      "pos": "n.",
+      "zh": "直觉"
+     }
+    ],
     "ctx": "Counterintuitively, wallets containing more money were more likely to be returned, not less.",
     "m": [
      "counterintuitively"
@@ -950,6 +1065,14 @@
     "id": 16,
     "expr": "exhortation",
     "zh": "劝诫，规劝",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "exhort",
+      "pos": "v.",
+      "zh": "劝诫"
+     }
+    ],
     "ctx": "no amount of moral exhortation will fill the gap",
     "m": [
      "exhortation"
@@ -978,6 +1101,19 @@
     "id": 17,
     "expr": "legislate",
     "zh": "立法规定；这里指靠法律管控",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "legislation",
+      "pos": "n.",
+      "zh": "法律；立法"
+     },
+     {
+      "w": "legislator",
+      "pos": "n.",
+      "zh": "立法者"
+     }
+    ],
     "ctx": "the one thing Tokyo cannot legislate: the rain",
     "m": [
      "legislate"
@@ -1008,6 +1144,14 @@
     "id": 18,
     "expr": "curse (cursing)",
     "zh": "咒骂，骂脏话；懊恼地发泄几句",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "curse",
+      "pos": "n.",
+      "zh": "咒骂；诅咒"
+     }
+    ],
     "ctx": "By the time she has finished cursing, the item has often begun an improbable journey.",
     "m": [
      "cursing"
@@ -1057,6 +1201,14 @@
     "id": 19,
     "expr": "log (logged)",
     "zh": "登记，记录在案",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "log",
+      "pos": "n.",
+      "zh": "日志；记录"
+     }
+    ],
     "ctx": "a central lost-property office, where it is logged, labelled and stored",
     "m": [
      "logged"
@@ -1094,6 +1246,19 @@
     "id": 20,
     "expr": "oblige sb. to do sth.",
     "zh": "责成某人做某事；（法律上）要求某人必须……",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "obligation",
+      "pos": "n.",
+      "zh": "义务"
+     },
+     {
+      "w": "obligatory",
+      "pos": "adj.",
+      "zh": "强制的"
+     }
+    ],
     "ctx": "Japanese law obliges finders to hand in what they pick up",
     "m": [
      "obliges"
@@ -1153,6 +1318,19 @@
     "id": 21,
     "expr": "attendant",
     "zh": "服务人员；station attendant 是站务员",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "attend",
+      "pos": "v.",
+      "zh": "出席；照料"
+     },
+     {
+      "w": "attendance",
+      "pos": "n.",
+      "zh": "出席"
+     }
+    ],
     "ctx": "It goes from a station attendant's desk to a neighbourhood police box",
     "m": [
      "attendant"
@@ -1182,6 +1360,19 @@
     "id": 22,
     "expr": "payable",
     "zh": "应付的，须支付的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "pay",
+      "pos": "v.",
+      "zh": "支付"
+     },
+     {
+      "w": "payment",
+      "pos": "n.",
+      "zh": "付款"
+     }
+    ],
     "ctx": "a reward of between 5% and 20% of the item's value, payable by the owner",
     "m": [
      "payable"
@@ -1213,6 +1404,19 @@
     "id": 23,
     "expr": "spectacular",
     "zh": "adj. 壮观的；惊人的；（情况）更离谱的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "spectacle",
+      "pos": "n.",
+      "zh": "奇观"
+     },
+     {
+      "w": "spectacularly",
+      "pos": "adv.",
+      "zh": "惊人地"
+     }
+    ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late, minus her umbrella, her scarf or, in the more spectacular cases, an envelope stuffed with cash.",
     "m": [
      "spectacular"
@@ -1245,6 +1449,7 @@
     "id": 24,
     "expr": "Finders, keepers",
     "zh": "谁捡到归谁",
+    "pos": "习语",
     "ctx": "Finders, keepers? Not in Tokyo",
     "m": [
      "Finders, keepers"
@@ -1278,6 +1483,19 @@
     "id": 25,
     "expr": "civic",
     "zh": "adj. 市民的；公民的；城市的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "civil",
+      "pos": "adj.",
+      "zh": "公民的；民用的"
+     },
+     {
+      "w": "citizen",
+      "pos": "n.",
+      "zh": "公民"
+     }
+    ],
     "ctx": "In one of the world's busiest cities, a forgotten umbrella sets off a small civic drama.",
     "m": [
      "civic"
@@ -1310,6 +1528,14 @@
     "id": 26,
     "expr": "largely (= mostly)",
     "zh": "adv. 基本上；主要地；大体上",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "large",
+      "pos": "adj.",
+      "zh": "大的"
+     }
+    ],
     "ctx": "Every weekday morning, a small miracle goes largely unnoticed in Tokyo.",
     "m": [
      "largely"
@@ -1345,6 +1571,7 @@
     "id": 27,
     "expr": "one stop too late",
     "zh": "晚了一站（睡过站）",
+    "pos": "短语",
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late, minus her umbrella, her scarf or, in the more spectacular cases, an envelope stuffed with cash.",
     "m": [
      "one stop too late"
@@ -1377,6 +1604,19 @@
     "id": 28,
     "expr": "minus",
     "zh": "prep. 少了……；没有了……（口语化）",
+    "pos": "prep.",
+    "fam": [
+     {
+      "w": "minus",
+      "pos": "n.",
+      "zh": "减号；缺点"
+     },
+     {
+      "w": "plus",
+      "pos": "prep.",
+      "zh": "加上"
+     }
+    ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late, minus her umbrella, her scarf or, in the more spectacular cases, an envelope stuffed with cash.",
     "m": [
      "minus"
@@ -1409,6 +1649,7 @@
     "id": 29,
     "expr": "by the time ...",
     "zh": "等到……的时候（已经……）",
+    "pos": "短语",
     "ctx": "By the time she has finished cursing, the item has often begun an improbable journey.",
     "m": [
      "By the time"
@@ -1442,6 +1683,19 @@
     "id": 30,
     "expr": "possession",
     "zh": "n. 个人财产；所有物",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "possess",
+      "pos": "v.",
+      "zh": "拥有"
+     },
+     {
+      "w": "possessive",
+      "pos": "adj.",
+      "zh": "占有欲强的"
+     }
+    ],
     "ctx": "By sheer volume, umbrellas lead the pack, yet almost nobody comes to claim them; a cheap umbrella is the one possession Tokyoites seem happy to lose.",
     "m": [
      "possession"
@@ -1478,6 +1732,7 @@
     "id": 31,
     "expr": "... and all",
     "zh": "连同……一起；连……也（口语）",
+    "pos": "短语",
     "ctx": "A striking share of them find their way back to their owners, cash and all.",
     "m": [
      "and all"
@@ -1510,6 +1765,7 @@
     "id": 32,
     "expr": "hand in",
     "zh": "上交；提交（作业、失物、辞呈等）",
+    "pos": "短语动词",
     "ctx": "Japanese law obliges finders to hand in what they pick up, and entitles them to a reward of between 5% and 20% of the item's value, payable by the owner.",
     "m": [
      "hand in"
@@ -1580,6 +1836,14 @@
     "id": 33,
     "expr": "in practice (↔ in theory)",
     "zh": "事实上；实际上（对比：in theory 理论上）",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "practical",
+      "pos": "adj.",
+      "zh": "实际的"
+     }
+    ],
     "ctx": "In practice, many finders reportedly waive it.",
     "m": [
      "In practice"
@@ -1626,6 +1890,19 @@
     "id": 34,
     "expr": "reportedly",
     "zh": "adv. 据报道；据说",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "report",
+      "pos": "v.·n.",
+      "zh": "报道"
+     },
+     {
+      "w": "reported",
+      "pos": "adj.",
+      "zh": "据报道的"
+     }
+    ],
     "ctx": "In practice, many finders reportedly waive it.",
     "m": [
      "reportedly"
@@ -1658,6 +1935,14 @@
     "id": 35,
     "expr": "lie in ...",
     "zh": "在于……（原因、关键所在）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "lay, lain",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "ctx": "The rest lies in infrastructure and habit.",
     "m": [
      "lies in"
@@ -1694,6 +1979,14 @@
     "id": 36,
     "expr": "not merely",
     "zh": "不仅仅（是）",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "mere",
+      "pos": "adj.",
+      "zh": "仅仅的"
+     }
+    ],
     "ctx": "Honesty, in other words, is not merely a personal virtue.",
     "m": [
      "not merely"
@@ -1730,6 +2023,14 @@
     "id": 37,
     "expr": "virtue",
     "zh": "n. 美德；优点",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "virtuous",
+      "pos": "adj.",
+      "zh": "品德高尚的"
+     }
+    ],
     "ctx": "Honesty, in other words, is not merely a personal virtue.",
     "m": [
      "virtue"
@@ -1777,6 +2078,7 @@
     "id": 38,
     "expr": "no amount of ... will ...",
     "zh": "再多的……也不会……",
+    "pos": "短语",
     "ctx": "When the cost of doing the right thing falls to nearly zero, most people do it; when it does not, no amount of moral exhortation will fill the gap.",
     "m": [
      "no amount of"
@@ -1810,6 +2112,7 @@
     "id": 39,
     "expr": "from scratch",
     "zh": "从零开始；从头做起",
+    "pos": "习语",
     "note": "scratch 原指赛跑时在地上划出的起跑线，from scratch 就是“从起跑线出发”，不借助现成的东西。做菜时指不用半成品、用原材料自己做。常和 start / build / make / cook 连用。",
     "seen": {
      "en": "Cooking pasta is easy. Making it [[from scratch]] is another story.",

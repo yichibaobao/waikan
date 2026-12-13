@@ -150,7 +150,9 @@ Japanese articles compare character by character, and an answer written in kana 
 
 ## English definitions and 辨析 (English articles)
 
-Every English vocab entry (not grammar) has `def`, a short English-English definition in plain words (build.py requires it).
+Every English vocab entry (not grammar) has `pos`, its part of speech as used in the article: one of `n.` `v.` `adj.` `adv.` `prep.` `conj.` `int.` `pron.` `短语` `短语动词` `习语` (build.py requires it). `fam` (optional) lists related forms shown under the meaning: `[{"w": "rowdiness", "pos": "n.", "zh": "吵闹"}, {"w": "swelled, swollen", "pos": "过去式、过去分词", "zh": ""}]`.
+
+Every English vocab entry (not grammar) also has `def`, a short English-English definition in plain words (build.py requires it).
 Entries that are easy to mix up also have `cf`: a list of `{"rel": "syn" | "ant" | "cf", "w": "stall", "zh": "熄火；拖延",
 "diff": "中文说明区别", "ex": [{"en": "The car [[stalled]].", "zh": "车熄火了。"}]}` (near synonym, opposite, or look-alike).
 The word card shows the definition under the meaning and a 辨析 box under the examples; flashcards and the reading notes show the

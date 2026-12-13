@@ -284,6 +284,14 @@
     "id": 1,
     "expr": "mind (verb)",
     "zh": "当心、注意",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "mind",
+      "pos": "n.",
+      "zh": "头脑"
+     }
+    ],
     "m": [
      "Mind"
     ],
@@ -313,6 +321,7 @@
     "id": 2,
     "expr": "take the long way round",
     "zh": "绕远路",
+    "pos": "习语",
     "m": [
      "the long way round"
     ],
@@ -342,6 +351,7 @@
     "id": 3,
     "expr": "crew",
     "zh": "一队工作人员",
+    "pos": "n.",
     "m": [
      "road crew"
     ],
@@ -370,6 +380,7 @@
     "id": 4,
     "expr": "on the edge of",
     "zh": "在……的边上",
+    "pos": "短语",
     "m": [
      "on the edge of"
     ],
@@ -397,6 +408,14 @@
     "id": 5,
     "expr": "blast through",
     "zh": "（用炸药）炸开；冲破",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "blast",
+      "pos": "n.",
+      "zh": "爆炸"
+     }
+    ],
     "m": [
      "blast through"
     ],
@@ -426,6 +445,14 @@
     "id": 6,
     "expr": "turn up",
     "zh": "（突然）出现、到场",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "turnout",
+      "pos": "n.",
+      "zh": "出席人数"
+     }
+    ],
     "m": [
      "turns up"
     ],
@@ -475,6 +502,14 @@
     "id": 7,
     "expr": "lore",
     "zh": "（民间）传说、口耳相传的知识",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "folklore",
+      "pos": "n.",
+      "zh": "民间传说"
+     }
+    ],
     "m": [
      "lore"
     ],
@@ -502,6 +537,7 @@
     "id": 8,
     "expr": "pass down",
     "zh": "传下来、传给后代",
+    "pos": "短语动词",
     "m": [
      "passed down"
     ],
@@ -531,6 +567,19 @@
     "id": 9,
     "expr": "take offence",
     "zh": "生气、觉得被冒犯",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "offend",
+      "pos": "v.",
+      "zh": "冒犯"
+     },
+     {
+      "w": "offensive",
+      "pos": "adj.",
+      "zh": "冒犯的"
+     }
+    ],
     "m": [
      "take offence"
     ],
@@ -577,6 +626,19 @@
     "id": 10,
     "expr": "disturb",
     "zh": "打扰；弄乱",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "disturbance",
+      "pos": "n.",
+      "zh": "打扰"
+     },
+     {
+      "w": "disturbing",
+      "pos": "adj.",
+      "zh": "令人不安的"
+     }
+    ],
     "m": [
      "disturbed"
     ],
@@ -620,6 +682,14 @@
     "id": 11,
     "expr": "swear",
     "zh": "发誓、断言",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "swore, sworn",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "swear"
     ],
@@ -658,6 +728,7 @@
     "id": 12,
     "expr": "rule out",
     "zh": "排除（可能性）",
+    "pos": "短语动词",
     "m": [
      "rule it out"
     ],
@@ -689,6 +760,14 @@
     "id": 13,
     "expr": "shrug",
     "zh": "耸肩（表示不知道或无所谓）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "shrug",
+      "pos": "v.",
+      "zh": "耸肩"
+     }
+    ],
     "m": [
      "shrug"
     ],
@@ -718,6 +797,7 @@
     "id": 14,
     "expr": "better safe than sorry",
     "zh": "小心总比后悔好、宁可谨慎",
+    "pos": "习语",
     "m": [
      "better safe than sorry"
     ],
@@ -744,6 +824,19 @@
     "id": 15,
     "expr": "cautious",
     "zh": "谨慎的、小心的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "caution",
+      "pos": "n.",
+      "zh": "谨慎"
+     },
+     {
+      "w": "cautiously",
+      "pos": "adv.",
+      "zh": "谨慎地"
+     }
+    ],
     "m": [
      "cautious"
     ],
@@ -797,6 +890,14 @@
     "id": 16,
     "expr": "shape (verb)",
     "zh": "塑造、影响",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "shape",
+      "pos": "n.",
+      "zh": "形状"
+     }
+    ],
     "m": [
      "shaped"
     ],
@@ -826,6 +927,14 @@
     "id": 17,
     "expr": "reroute",
     "zh": "改道、改变路线",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "route",
+      "pos": "n.",
+      "zh": "路线"
+     }
+    ],
     "m": [
      "rerouted"
     ],
@@ -855,6 +964,14 @@
     "id": 18,
     "expr": "spare (verb)",
     "zh": "使免受（伤害）；饶过；抽出（时间）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "spare",
+      "pos": "adj.",
+      "zh": "备用的；空闲的"
+     }
+    ],
     "m": [
      "to spare"
     ],
@@ -884,6 +1001,19 @@
     "id": 19,
     "expr": "occasionally",
     "zh": "偶尔、有时",
+    "pos": "adv.",
+    "fam": [
+     {
+      "w": "occasional",
+      "pos": "adj.",
+      "zh": "偶尔的"
+     },
+     {
+      "w": "occasion",
+      "pos": "n.",
+      "zh": "场合"
+     }
+    ],
     "m": [
      "occasionally"
     ],
@@ -918,6 +1048,19 @@
     "id": 20,
     "expr": "mediator",
     "zh": "调解人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "mediate",
+      "pos": "v.",
+      "zh": "调解"
+     },
+     {
+      "w": "mediation",
+      "pos": "n.",
+      "zh": "调解"
+     }
+    ],
     "m": [
      "mediators"
     ],
@@ -945,6 +1088,19 @@
     "id": 21,
     "expr": "break down",
     "zh": "（机器）出故障；（人）崩溃",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "breakdown",
+      "pos": "n.",
+      "zh": "故障；崩溃"
+     },
+     {
+      "w": "broke, broken",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "break down"
     ],
@@ -989,6 +1145,19 @@
     "id": 22,
     "expr": "fall ill",
     "zh": "生病",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "illness",
+      "pos": "n.",
+      "zh": "疾病"
+     },
+     {
+      "w": "fell, fallen",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "fall ill"
     ],
@@ -1019,6 +1188,7 @@
     "id": 23,
     "expr": "be behind sth",
     "zh": "是……的幕后原因、在背后操纵",
+    "pos": "短语",
     "m": [
      "are behind it"
     ],
@@ -1049,6 +1219,7 @@
     "id": 24,
     "expr": "boulder",
     "zh": "巨石、大圆石",
+    "pos": "n.",
     "m": [
      "boulder"
     ],
@@ -1076,6 +1247,14 @@
     "id": 25,
     "expr": "by agreement",
     "zh": "经（双方或各方）同意",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "agree",
+      "pos": "v.",
+      "zh": "同意"
+     }
+    ],
     "m": [
      "by agreement"
     ],
@@ -1103,6 +1282,19 @@
     "id": 26,
     "expr": "sceptic",
     "zh": "怀疑论者、不轻信的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "sceptical",
+      "pos": "adj.",
+      "zh": "怀疑的"
+     },
+     {
+      "w": "scepticism",
+      "pos": "n.",
+      "zh": "怀疑态度"
+     }
+    ],
     "m": [
      "Sceptics"
     ],
@@ -1146,6 +1338,7 @@
     "id": 27,
     "expr": "roll one's eyes",
     "zh": "翻白眼（表示不屑、不耐烦）",
+    "pos": "短语",
     "m": [
      "roll their eyes"
     ],
@@ -1179,6 +1372,14 @@
     "id": 28,
     "expr": "stand-in",
     "zh": "替身、代替者",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "stand in for",
+      "pos": "短语动词",
+      "zh": "代替"
+     }
+    ],
     "m": [
      "stand-in"
     ],
@@ -1207,6 +1408,7 @@
     "id": 29,
     "expr": "landscape",
     "zh": "风景、地貌",
+    "pos": "n.",
     "m": [
      "landscape"
     ],
@@ -1248,6 +1450,14 @@
     "id": 30,
     "expr": "bulldoze",
     "zh": "用推土机推平；强行推进",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "bulldozer",
+      "pos": "n.",
+      "zh": "推土机"
+     }
+    ],
     "m": [
      "bulldozed"
     ],
@@ -1277,6 +1487,7 @@
     "id": 31,
     "expr": "put back",
     "zh": "放回原处；恢复",
+    "pos": "短语动词",
     "m": [
      "put back"
     ],
@@ -1305,6 +1516,14 @@
     "id": 32,
     "expr": "invoke",
     "zh": "援引、搬出（某种说法来支持自己）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "invocation",
+      "pos": "n.",
+      "zh": "援引；祈祷"
+     }
+    ],
     "m": [
      "invoke"
     ],
@@ -1334,6 +1553,19 @@
     "id": 33,
     "expr": "campaign for",
     "zh": "为……开展运动、奔走呼吁",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "campaign",
+      "pos": "n.",
+      "zh": "运动"
+     },
+     {
+      "w": "campaigner",
+      "pos": "n.",
+      "zh": "活动人士"
+     }
+    ],
     "m": [
      "campaign for"
     ],
@@ -1364,6 +1596,14 @@
     "id": 34,
     "expr": "nature reserve",
     "zh": "自然保护区",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "reserve",
+      "pos": "v.",
+      "zh": "预订；保留"
+     }
+    ],
     "m": [
      "nature reserves"
     ],
@@ -1391,6 +1631,7 @@
     "id": 35,
     "expr": "a second life",
     "zh": "第二次生命、重获新生",
+    "pos": "短语",
     "m": [
      "a second life"
     ],
@@ -1418,6 +1659,19 @@
     "id": 36,
     "expr": "dwelling",
     "zh": "住处、住所（正式）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "dwell",
+      "pos": "v.",
+      "zh": "居住"
+     },
+     {
+      "w": "dweller",
+      "pos": "n.",
+      "zh": "居民"
+     }
+    ],
     "m": [
      "dwellings"
     ],
@@ -1445,6 +1699,7 @@
     "id": 37,
     "expr": "play along",
     "zh": "配合、顺着（玩笑或游戏）演下去",
+    "pos": "短语动词",
     "m": [
      "play along"
     ],
@@ -1474,6 +1729,14 @@
     "id": 38,
     "expr": "partly because",
     "zh": "部分是因为",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "partly",
+      "pos": "adv.",
+      "zh": "部分地"
+     }
+    ],
     "m": [
      "partly because"
     ],
@@ -1501,6 +1764,14 @@
     "id": 39,
     "expr": "bring in",
     "zh": "带来（收入）；引进",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "brought",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "brings in"
     ],
@@ -1530,6 +1801,7 @@
     "id": 40,
     "expr": "whether or not",
     "zh": "不管是否……",
+    "pos": "短语",
     "m": [
      "Whether or not"
     ],
@@ -1556,6 +1828,14 @@
     "id": 41,
     "expr": "believe in",
     "zh": "相信……存在；信任",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "belief",
+      "pos": "n.",
+      "zh": "信念"
+     }
+    ],
     "m": [
      "believes in"
     ],
@@ -1603,6 +1883,7 @@
     "id": 42,
     "expr": "could do with",
     "zh": "很需要、要是有……就好了",
+    "pos": "短语",
     "m": [
      "could do with"
     ],
@@ -1629,6 +1910,14 @@
     "id": 43,
     "expr": "elf (复数 elves)",
     "zh": "精灵（民间传说里的小精怪）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "elves",
+      "pos": "复数",
+      "zh": ""
+     }
+    ],
     "m": [
      "elves"
     ],

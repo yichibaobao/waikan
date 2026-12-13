@@ -288,6 +288,7 @@
     "id": 1,
     "expr": "monkey business",
     "zh": "胡闹、捣鬼的勾当",
+    "pos": "n.",
     "m": [
      "Monkey business"
     ],
@@ -314,6 +315,7 @@
     "id": 2,
     "expr": "banquet",
     "zh": "宴会、盛宴",
+    "pos": "n.",
     "m": [
      "banquet"
     ],
@@ -355,6 +357,14 @@
     "id": 3,
     "expr": "rowdy",
     "zh": "吵闹的、闹哄哄的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "rowdiness",
+      "pos": "n.",
+      "zh": "吵闹"
+     }
+    ],
     "m": [
      "rowdiest"
     ],
@@ -383,6 +393,14 @@
     "id": 4,
     "expr": "lay on",
     "zh": "提供、安排（食物、活动等）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "laid",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "lays on"
     ],
@@ -412,6 +430,19 @@
     "id": 5,
     "expr": "lavish",
     "zh": "丰盛的、奢华的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "lavish",
+      "pos": "v.",
+      "zh": "慷慨给予"
+     },
+     {
+      "w": "lavishly",
+      "pos": "adv.",
+      "zh": "慷慨地"
+     }
+    ],
     "m": [
      "lavish"
     ],
@@ -438,6 +469,7 @@
     "id": 6,
     "expr": "macaque",
     "zh": "猕猴",
+    "pos": "n.",
     "m": [
      "macaques"
     ],
@@ -465,6 +497,14 @@
     "id": 7,
     "expr": "cordial",
     "zh": "友好的、热情的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "cordially",
+      "pos": "adv.",
+      "zh": "诚挚地"
+     }
+    ],
     "m": [
      "cordial"
     ],
@@ -505,6 +545,14 @@
     "id": 8,
     "expr": "sprawling",
     "zh": "不断蔓延的、杂乱扩张的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "sprawl",
+      "pos": "v.·n.",
+      "zh": "蔓延；杂乱扩展"
+     }
+    ],
     "m": [
      "sprawling"
     ],
@@ -531,6 +579,14 @@
     "id": 9,
     "expr": "gorge",
     "zh": "狼吞虎咽、吃撑",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "gorge",
+      "pos": "n.",
+      "zh": "峡谷"
+     }
+    ],
     "m": [
      "gorge themselves"
     ],
@@ -563,6 +619,7 @@
     "id": 10,
     "expr": "hurl",
     "zh": "猛扔、用力投掷",
+    "pos": "v.",
     "m": [
      "hurling"
     ],
@@ -606,6 +663,14 @@
     "id": 11,
     "expr": "squabble",
     "zh": "（为小事）争吵",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "squabble",
+      "pos": "n.",
+      "zh": "争吵"
+     }
+    ],
     "m": [
      "squabbling"
     ],
@@ -649,6 +714,14 @@
     "id": 12,
     "expr": "choice",
     "zh": "上等的、精选的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "choice",
+      "pos": "n.",
+      "zh": "选择"
+     }
+    ],
     "m": [
      "choicest"
     ],
@@ -676,6 +749,7 @@
     "id": 13,
     "expr": "morsel",
     "zh": "（食物的）一小口",
+    "pos": "n.",
     "m": [
      "morsels"
     ],
@@ -703,6 +777,7 @@
     "id": 14,
     "expr": "jostle",
     "zh": "推挤；争抢",
+    "pos": "v.",
     "m": [
      "jostle for"
     ],
@@ -733,6 +808,7 @@
     "id": 15,
     "expr": "snatch",
     "zh": "一把抢走、夺走",
+    "pos": "v.",
     "m": [
      "snatched"
     ],
@@ -762,6 +838,14 @@
     "id": 16,
     "expr": "dream up",
     "zh": "想出（新奇的点子）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "dreamt, dreamed",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "dreamed up"
     ],
@@ -792,6 +876,14 @@
     "id": 17,
     "expr": "lure",
     "zh": "引诱、吸引",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "lure",
+      "pos": "n.",
+      "zh": "诱惑"
+     }
+    ],
     "m": [
      "lure"
     ],
@@ -821,6 +913,19 @@
     "id": 18,
     "expr": "confine",
     "zh": "限制、局限于",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "confinement",
+      "pos": "n.",
+      "zh": "禁闭"
+     },
+     {
+      "w": "confines",
+      "pos": "n.",
+      "zh": "范围、界限"
+     }
+    ],
     "m": [
      "confined themselves to"
     ],
@@ -850,6 +955,19 @@
     "id": 19,
     "expr": "swell",
     "zh": "（数量）增加；肿胀",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "swelled, swollen",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     },
+     {
+      "w": "swollen",
+      "pos": "adj.",
+      "zh": "肿胀的"
+     }
+    ],
     "m": [
      "swelled"
     ],
@@ -879,6 +997,7 @@
     "id": 20,
     "expr": "ply with",
     "zh": "不停地给（食物、饮料）",
+    "pos": "短语动词",
     "m": [
      "plied them with"
     ],
@@ -911,6 +1030,7 @@
     "id": 21,
     "expr": "troop",
     "zh": "（猴子等的）一群",
+    "pos": "n.",
     "m": [
      "Troops"
     ],
@@ -939,6 +1059,7 @@
     "id": 22,
     "expr": "clamber",
     "zh": "手脚并用地爬",
+    "pos": "v.",
     "m": [
      "clamber over"
     ],
@@ -983,6 +1104,14 @@
     "id": 23,
     "expr": "take to",
     "zh": "开始（做某事，成为习惯）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "took, taken",
+      "pos": "过去式、过去分词",
+      "zh": ""
+     }
+    ],
     "m": [
      "taken to"
     ],
@@ -1013,6 +1142,7 @@
     "id": 24,
     "expr": "scurry",
     "zh": "急匆匆地跑、小步快跑",
+    "pos": "v.",
     "m": [
      "scurrying"
     ],
@@ -1042,6 +1172,7 @@
     "id": 25,
     "expr": "no-go zone",
     "zh": "禁区（人们不敢去的地方）",
+    "pos": "n.",
     "m": [
      "no-go zone"
     ],
@@ -1069,6 +1200,14 @@
     "id": 26,
     "expr": "shutter",
     "zh": "关闭（店铺、工厂）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "shutter",
+      "pos": "n.",
+      "zh": "百叶窗；（相机）快门"
+     }
+    ],
     "m": [
      "shuttered"
     ],
@@ -1097,6 +1236,19 @@
     "id": 27,
     "expr": "sterilisation",
     "zh": "绝育；消毒",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "sterilise",
+      "pos": "v.",
+      "zh": "绝育；消毒"
+     },
+     {
+      "w": "sterile",
+      "pos": "adj.",
+      "zh": "无菌的；不育的"
+     }
+    ],
     "m": [
      "sterilisation"
     ],
@@ -1124,6 +1276,7 @@
     "id": 28,
     "expr": "with mixed results",
     "zh": "效果好坏参半",
+    "pos": "短语",
     "m": [
      "with mixed results"
     ],
@@ -1150,6 +1303,14 @@
     "id": 29,
     "expr": "round up",
     "zh": "围捕、聚拢",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "round-up",
+      "pos": "n.",
+      "zh": "围捕；综述"
+     }
+    ],
     "m": [
      "rounding up"
     ],
@@ -1179,6 +1340,14 @@
     "id": 30,
     "expr": "unruly",
     "zh": "不守规矩的、难管的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "rule",
+      "pos": "n.",
+      "zh": "规则"
+     }
+    ],
     "m": [
      "unruly"
     ],
@@ -1219,6 +1388,7 @@
     "id": 31,
     "expr": "purpose-built",
     "zh": "专门建造的",
+    "pos": "adj.",
     "m": [
      "purpose-built"
     ],
@@ -1245,6 +1415,14 @@
     "id": 32,
     "expr": "enclosure",
     "zh": "围栏、围场",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "enclose",
+      "pos": "v.",
+      "zh": "围住"
+     }
+    ],
     "m": [
      "enclosures"
     ],
@@ -1272,6 +1450,7 @@
     "id": 33,
     "expr": "fret",
     "zh": "发愁、担心",
+    "pos": "v.",
     "m": [
      "fret"
     ],
@@ -1301,6 +1480,14 @@
     "id": 34,
     "expr": "cramped",
     "zh": "狭窄拥挤的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "cramp",
+      "pos": "n.",
+      "zh": "抽筋"
+     }
+    ],
     "m": [
      "cramped"
     ],
@@ -1327,6 +1514,7 @@
     "id": 35,
     "expr": "by and large",
     "zh": "大体上、总的来说",
+    "pos": "习语",
     "m": [
      "by and large"
     ],
@@ -1353,6 +1541,14 @@
     "id": 36,
     "expr": "dampen",
     "zh": "使（热情等）减弱；弄湿",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "damp",
+      "pos": "adj.",
+      "zh": "潮湿的"
+     }
+    ],
     "m": [
      "dampened"
     ],
@@ -1381,6 +1577,14 @@
     "id": 37,
     "expr": "laden with",
     "zh": "满载着、堆满",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "load",
+      "pos": "v.",
+      "zh": "装载"
+     }
+    ],
     "m": [
      "laden with"
     ],
@@ -1407,6 +1611,14 @@
     "id": 38,
     "expr": "curb",
     "zh": "遏制、控制",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "curb",
+      "pos": "n.",
+      "zh": "限制"
+     }
+    ],
     "m": [
      "curb"
     ],
@@ -1449,6 +1661,14 @@
     "id": 39,
     "expr": "retort",
     "zh": "反驳、回嘴",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "retort",
+      "pos": "n.",
+      "zh": "反驳"
+     }
+    ],
     "m": [
      "retort"
     ],
@@ -1491,6 +1711,19 @@
     "id": 40,
     "expr": "indulgence",
     "zh": "放纵、纵容；享受",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "indulge",
+      "pos": "v.",
+      "zh": "纵容；沉溺"
+     },
+     {
+      "w": "indulgent",
+      "pos": "adj.",
+      "zh": "纵容的"
+     }
+    ],
     "m": [
      "indulgence"
     ],
@@ -1518,6 +1751,14 @@
     "id": 41,
     "expr": "strip bare",
     "zh": "扒光、一扫而空",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "bare",
+      "pos": "adj.",
+      "zh": "光秃秃的"
+     }
+    ],
     "m": [
      "strip the tables bare"
     ],
@@ -1549,6 +1790,7 @@
     "id": 42,
     "expr": "pest",
     "zh": "害虫、害兽；讨厌的人",
+    "pos": "n.",
     "m": [
      "pests"
     ],
@@ -1576,6 +1818,14 @@
     "id": 43,
     "expr": "evict",
     "zh": "赶走、驱逐（房客）",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "eviction",
+      "pos": "n.",
+      "zh": "驱逐"
+     }
+    ],
     "m": [
      "evict"
     ],
