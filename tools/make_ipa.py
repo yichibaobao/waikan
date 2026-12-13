@@ -4,6 +4,7 @@ Run with the TTS virtualenv (it has phonemizer + the espeak-ng library):
     ~/.cache/waikan-tts/venv/bin/python tools/make_ipa.py            # every English article, only entries without ipa
     ~/.cache/waikan-tts/venv/bin/python tools/make_ipa.py emu-war    # just these slugs
     ... --force                                                      # recompute entries that already have ipa
+Related forms in "fam" get an ipa too ("swelled, swollen" -> "/sweld, ˈswəʊlən/").
 An entry's ipa can also be written by hand; hand-written values are kept unless --force is given.
 Grammar entries, unit-test references and non-English articles are skipped.
 """
@@ -87,13 +88,19 @@ def main():
         texts = [spoken(v["core"]) for v in todo]
         todo = [v for v, t in zip(todo, texts) if t]
         texts = [t for t in texts if t]
-        if not todo:
+        fams = [f for v in raw["data"]["vocab"] if not v.get("ref") for f in v.get("fam", []) if force or not f.get("ipa")]
+        if not todo and not fams:
             continue
-        res = phonemize(texts, language="en-gb-x-rp", backend="espeak", strip=True, preserve_punctuation=False, with_stress=True)
-        for v, ipa in zip(todo, res):
-            v["ipa"] = "/" + tidy(ipa) + "/"
+        if todo:
+            res = phonemize(texts, language="en-gb-x-rp", backend="espeak", strip=True, preserve_punctuation=False, with_stress=True)
+            for v, ipa in zip(todo, res):
+                v["ipa"] = "/" + tidy(ipa) + "/"
+        for f in fams:
+            parts = [p.strip() for p in f["w"].split(",") if p.strip()]
+            res = phonemize(parts, language="en-gb-x-rp", backend="espeak", strip=True, preserve_punctuation=False, with_stress=True)
+            f["ipa"] = "/" + ", ".join(tidy(r) for r in res) + "/"
         open(path, "w", encoding="utf-8").write(json.dumps(raw, ensure_ascii=False, indent=1) + "\n")
-        print(f"{slug}: {len(todo)} words")
+        print(f"{slug}: {len(todo)} words, {len(fams)} related forms")
 
 
 if __name__ == "__main__":

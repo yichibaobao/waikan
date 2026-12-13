@@ -436,7 +436,8 @@
      {
       "w": "slump",
       "pos": "n.",
-      "zh": "暴跌；萎靡"
+      "zh": "暴跌；萎靡",
+      "ipa": "/slʌmp/"
      }
     ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late",
@@ -477,7 +478,8 @@
      {
       "w": "doze",
       "pos": "n.",
-      "zh": "打盹"
+      "zh": "打盹",
+      "ipa": "/dəʊz/"
      }
     ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late",
@@ -515,12 +517,14 @@
      {
       "w": "stuff",
       "pos": "v.",
-      "zh": "塞满"
+      "zh": "塞满",
+      "ipa": "/stʌf/"
      },
      {
       "w": "stuffing",
       "pos": "n.",
-      "zh": "填料"
+      "zh": "填料",
+      "ipa": "/ˈstʌfɪŋ/"
      }
     ],
     "ctx": "an envelope stuffed with cash",
@@ -559,12 +563,14 @@
      {
       "w": "probable",
       "pos": "adj.",
-      "zh": "很可能的"
+      "zh": "很可能的",
+      "ipa": "/ˈprɒbəbəl/"
      },
      {
       "w": "probability",
       "pos": "n.",
-      "zh": "可能性"
+      "zh": "可能性",
+      "ipa": "/ˌprɒbəˈbɪlɪtɪ/"
      }
     ],
     "ctx": "the item has often begun an improbable journey",
@@ -663,12 +669,14 @@
      {
       "w": "stagger",
       "pos": "v.",
-      "zh": "摇晃；使震惊"
+      "zh": "摇晃；使震惊",
+      "ipa": "/ˈstæɡə/"
      },
      {
       "w": "staggeringly",
       "pos": "adv.",
-      "zh": "惊人地"
+      "zh": "惊人地",
+      "ipa": "/ˈstæɡərɪŋlɪ/"
      }
     ],
     "ctx": "The scale is staggering.",
@@ -717,7 +725,8 @@
      {
       "w": "sheer",
       "pos": "adj.",
-      "zh": "纯粹的"
+      "zh": "纯粹的",
+      "ipa": "/ʃɪə/"
      }
     ],
     "ctx": "By sheer volume, umbrellas lead the pack",
@@ -817,12 +826,14 @@
      {
       "w": "entitlement",
       "pos": "n.",
-      "zh": "应得的权利"
+      "zh": "应得的权利",
+      "ipa": "/enˈtaɪtəlmənt/"
      },
      {
       "w": "entitled",
       "pos": "adj.",
-      "zh": "有权的"
+      "zh": "有权的",
+      "ipa": "/enˈtaɪtəld/"
      }
     ],
     "ctx": "entitles them to a reward of between 5% and 20% of the item's value",
@@ -865,7 +876,8 @@
      {
       "w": "waiver",
       "pos": "n.",
-      "zh": "弃权声明"
+      "zh": "弃权声明",
+      "ipa": "/ˈweɪvə/"
      }
     ],
     "ctx": "In practice, many finders reportedly waive it.",
@@ -957,12 +969,14 @@
      {
       "w": "glorious",
       "pos": "adj.",
-      "zh": "光荣的；极好的"
+      "zh": "光荣的；极好的",
+      "ipa": "/ˈɡlɔːrɪəs/"
      },
      {
       "w": "dull",
       "pos": "adj.",
-      "zh": "乏味的"
+      "zh": "乏味的",
+      "ipa": "/dʌl/"
      }
     ],
     "ctx": "The process itself is gloriously dull, a form, a receipt, a database entry.",
@@ -1030,12 +1044,14 @@
      {
       "w": "counterintuitive",
       "pos": "adj.",
-      "zh": "违反直觉的"
+      "zh": "违反直觉的",
+      "ipa": "/ˌkaʊntərɪnˈtjuːɪtɪv/"
      },
      {
       "w": "intuition",
       "pos": "n.",
-      "zh": "直觉"
+      "zh": "直觉",
+      "ipa": "/ˌɪntjuˈɪʃən/"
      }
     ],
     "ctx": "Counterintuitively, wallets containing more money were more likely to be returned, not less.",
@@ -1070,7 +1086,8 @@
      {
       "w": "exhort",
       "pos": "v.",
-      "zh": "劝诫"
+      "zh": "劝诫",
+      "ipa": "/eɡˈzɔːt/"
      }
     ],
     "ctx": "no amount of moral exhortation will fill the gap",
@@ -1106,12 +1123,14 @@
      {
       "w": "legislation",
       "pos": "n.",
-      "zh": "法律；立法"
+      "zh": "法律；立法",
+      "ipa": "/ˌledʒɪˈsleɪʃən/"
      },
      {
       "w": "legislator",
       "pos": "n.",
-      "zh": "立法者"
+      "zh": "立法者",
+      "ipa": "/ˈledʒɪsleɪtə/"
      }
     ],
     "ctx": "the one thing Tokyo cannot legislate: the rain",
@@ -1149,7 +1168,8 @@
      {
       "w": "curse",
       "pos": "n.",
-      "zh": "咒骂；诅咒"
+      "zh": "咒骂；诅咒",
+      "ipa": "/kɜːs/"
      }
     ],
     "ctx": "By the time she has finished cursing, the item has often begun an improbable journey.",
@@ -1206,7 +1226,8 @@
      {
       "w": "log",
       "pos": "n.",
-      "zh": "日志；记录"
+      "zh": "日志；记录",
+      "ipa": "/lɒɡ/"
      }
     ],
     "ctx": "a central lost-property office, where it is logged, labelled and stored",
@@ -1251,12 +1272,14 @@
      {
       "w": "obligation",
       "pos": "n.",
-      "zh": "义务"
+      "zh": "义务",
+      "ipa": "/ˌɒblɪˈɡeɪʃən/"
      },
      {
       "w": "obligatory",
       "pos": "adj.",
-      "zh": "强制的"
+      "zh": "强制的",
+      "ipa": "/əˈblɪɡətərɪ/"
      }
     ],
     "ctx": "Japanese law obliges finders to hand in what they pick up",
@@ -1323,12 +1346,14 @@
      {
       "w": "attend",
       "pos": "v.",
-      "zh": "出席；照料"
+      "zh": "出席；照料",
+      "ipa": "/əˈtend/"
      },
      {
       "w": "attendance",
       "pos": "n.",
-      "zh": "出席"
+      "zh": "出席",
+      "ipa": "/əˈtendəns/"
      }
     ],
     "ctx": "It goes from a station attendant's desk to a neighbourhood police box",
@@ -1365,12 +1390,14 @@
      {
       "w": "pay",
       "pos": "v.",
-      "zh": "支付"
+      "zh": "支付",
+      "ipa": "/peɪ/"
      },
      {
       "w": "payment",
       "pos": "n.",
-      "zh": "付款"
+      "zh": "付款",
+      "ipa": "/ˈpeɪmənt/"
      }
     ],
     "ctx": "a reward of between 5% and 20% of the item's value, payable by the owner",
@@ -1409,12 +1436,14 @@
      {
       "w": "spectacle",
       "pos": "n.",
-      "zh": "奇观"
+      "zh": "奇观",
+      "ipa": "/ˈspektəkəl/"
      },
      {
       "w": "spectacularly",
       "pos": "adv.",
-      "zh": "惊人地"
+      "zh": "惊人地",
+      "ipa": "/spekˈtækjʊləlɪ/"
      }
     ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late, minus her umbrella, her scarf or, in the more spectacular cases, an envelope stuffed with cash.",
@@ -1488,12 +1517,14 @@
      {
       "w": "civil",
       "pos": "adj.",
-      "zh": "公民的；民用的"
+      "zh": "公民的；民用的",
+      "ipa": "/ˈsɪvəl/"
      },
      {
       "w": "citizen",
       "pos": "n.",
-      "zh": "公民"
+      "zh": "公民",
+      "ipa": "/ˈsɪtɪzən/"
      }
     ],
     "ctx": "In one of the world's busiest cities, a forgotten umbrella sets off a small civic drama.",
@@ -1533,7 +1564,8 @@
      {
       "w": "large",
       "pos": "adj.",
-      "zh": "大的"
+      "zh": "大的",
+      "ipa": "/lɑːdʒ/"
      }
     ],
     "ctx": "Every weekday morning, a small miracle goes largely unnoticed in Tokyo.",
@@ -1609,12 +1641,14 @@
      {
       "w": "minus",
       "pos": "n.",
-      "zh": "减号；缺点"
+      "zh": "减号；缺点",
+      "ipa": "/ˈmaɪnəs/"
      },
      {
       "w": "plus",
       "pos": "prep.",
-      "zh": "加上"
+      "zh": "加上",
+      "ipa": "/plʌs/"
      }
     ],
     "ctx": "A commuter slumps onto a train, dozes off, and wakes up one stop too late, minus her umbrella, her scarf or, in the more spectacular cases, an envelope stuffed with cash.",
@@ -1688,12 +1722,14 @@
      {
       "w": "possess",
       "pos": "v.",
-      "zh": "拥有"
+      "zh": "拥有",
+      "ipa": "/pəˈzes/"
      },
      {
       "w": "possessive",
       "pos": "adj.",
-      "zh": "占有欲强的"
+      "zh": "占有欲强的",
+      "ipa": "/pəˈzesɪv/"
      }
     ],
     "ctx": "By sheer volume, umbrellas lead the pack, yet almost nobody comes to claim them; a cheap umbrella is the one possession Tokyoites seem happy to lose.",
@@ -1841,7 +1877,8 @@
      {
       "w": "practical",
       "pos": "adj.",
-      "zh": "实际的"
+      "zh": "实际的",
+      "ipa": "/ˈpræktɪkəl/"
      }
     ],
     "ctx": "In practice, many finders reportedly waive it.",
@@ -1895,12 +1932,14 @@
      {
       "w": "report",
       "pos": "v.·n.",
-      "zh": "报道"
+      "zh": "报道",
+      "ipa": "/rɪˈpɔːt/"
      },
      {
       "w": "reported",
       "pos": "adj.",
-      "zh": "据报道的"
+      "zh": "据报道的",
+      "ipa": "/rɪˈpɔːtɪd/"
      }
     ],
     "ctx": "In practice, many finders reportedly waive it.",
@@ -1940,7 +1979,8 @@
      {
       "w": "lay, lain",
       "pos": "过去式、过去分词",
-      "zh": ""
+      "zh": "",
+      "ipa": "/leɪ, leɪn/"
      }
     ],
     "ctx": "The rest lies in infrastructure and habit.",
@@ -1984,7 +2024,8 @@
      {
       "w": "mere",
       "pos": "adj.",
-      "zh": "仅仅的"
+      "zh": "仅仅的",
+      "ipa": "/mɪə/"
      }
     ],
     "ctx": "Honesty, in other words, is not merely a personal virtue.",
@@ -2028,7 +2069,8 @@
      {
       "w": "virtuous",
       "pos": "adj.",
-      "zh": "品德高尚的"
+      "zh": "品德高尚的",
+      "ipa": "/ˈvɜːtʃuəs/"
      }
     ],
     "ctx": "Honesty, in other words, is not merely a personal virtue.",

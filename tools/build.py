@@ -344,7 +344,7 @@ h1{margin:6px 0 2px;font-weight:800;font-size:26px;line-height:1.3} .sub{margin:
 .n{min-width:1.6em;color:var(--muted);font:700 13px/1 ui-monospace,Menlo,monospace}
 .e{font-weight:800;font-size:19px;line-height:1.35} .p{color:var(--accent);font-weight:500;font-size:15px;letter-spacing:.02em} .z{font-weight:600}
 .ps{padding:0 7px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:11.5px;line-height:1.7}
-.f{margin:2px 0 0 2.2em;color:var(--muted);font-size:13.5px} .f b{color:var(--fg)} .f i{font-style:normal;color:var(--accent);font-weight:700;font-size:12px}
+.f{margin:2px 0 0 2.2em;color:var(--muted);font-size:13.5px} .f b{color:var(--fg)} .f .fp{color:var(--accent)} .f i{font-style:normal;color:var(--accent);font-weight:700;font-size:12px}
 .d{margin:2px 0 0 2.2em;font-style:italic;font-size:14px} .c{margin:2px 0 0 2.2em;color:var(--muted);font-size:13px} .c b{color:var(--fg)}
 .tag{padding:0 8px;border-radius:999px;background:var(--soft);color:var(--accent);font-weight:700;font-size:11px;line-height:1.7}
 ol{margin:8px 0 0;padding-left:1.6em} li{margin:4px 0} li b{color:var(--accent)} .r,.t{display:block;color:var(--muted);font-size:13.5px} .r{letter-spacing:.01em}
@@ -460,7 +460,7 @@ def list_html(slug, meta, data, sec):
         tags = ('<span class="tag">语法</span>' if v.get("kind") == "grammar" else "") + (f'<span class="tag">出自 {e(v["from"])}</span>' if v.get("from") else "")
         exs = "".join(f'<li>{mark(x["en"])}' + (f'<span class="r">{e(x["rom"])}</span>' if x.get("rom") else "") + f'<span class="t">{e(x["zh"])}</span></li>'
                       for x in v["ex"][:2])
-        extra = ('<div class="f">词形：' + "；".join(f'<b>{e(f["w"])}</b> <i>{e(f["pos"])}</i> {e(f["zh"])}' for f in v["fam"]) + '</div>' if v.get("fam") else "")
+        extra = ('<div class="f">词形：' + "；".join(f'<b>{e(f["w"])}</b>' + (f' <span class="fp">{e(f["ipa"])}</span>' if f.get("ipa") else "") + f' <i>{e(f["pos"])}</i> {e(f["zh"])}' for f in v["fam"]) + '</div>' if v.get("fam") else "")
         extra += (f'<div class="d">{e(v["def"])}</div>' if v.get("def") else "")
         if v.get("cf"):
             extra += '<div class="c">辨析：' + "；".join(f'{ {"syn": "≈", "ant": "↔", "cf": "≠"}[c["rel"]]} <b>{e(c["w"])}</b> {e(c.get("zh", ""))}' for c in v["cf"]) + '</div>'

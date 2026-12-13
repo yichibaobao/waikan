@@ -150,7 +150,7 @@ Japanese articles compare character by character, and an answer written in kana 
 
 ## English definitions and 辨析 (English articles)
 
-Every English vocab entry (not grammar) has `pos`, its part of speech as used in the article: one of `n.` `v.` `adj.` `adv.` `prep.` `conj.` `int.` `pron.` `短语` `短语动词` `习语` (build.py requires it). `fam` (optional) lists related forms shown under the meaning: `[{"w": "rowdiness", "pos": "n.", "zh": "吵闹"}, {"w": "swelled, swollen", "pos": "过去式、过去分词", "zh": ""}]`.
+Every English vocab entry (not grammar) has `pos`, its part of speech as used in the article: one of `n.` `v.` `adj.` `adv.` `prep.` `conj.` `int.` `pron.` `短语` `短语动词` `习语` (build.py requires it). `fam` (optional) lists related forms shown under the meaning: `[{"w": "rowdiness", "pos": "n.", "zh": "吵闹"}, {"w": "swelled, swollen", "pos": "过去式、过去分词", "zh": ""}]`; `tools/make_ipa.py` adds each one's `ipa`.
 
 Every English vocab entry (not grammar) also has `def`, a short English-English definition in plain words (build.py requires it).
 Entries that are easy to mix up also have `cf`: a list of `{"rel": "syn" | "ant" | "cf", "w": "stall", "zh": "熄火；拖延",
