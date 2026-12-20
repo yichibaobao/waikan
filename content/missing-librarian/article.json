@@ -1,0 +1,2549 @@
+{
+ "meta": {
+  "slug": "missing-librarian",
+  "date": "2026-12-21",
+  "title": "Four days gone: the librarian who walked out of her own life",
+  "deck": "A quiet librarian vanishes, rumours fly, and the real answer turns out to be stranger than anyone guessed.",
+  "short": "Four Days Gone",
+  "tags": [
+   "美剧词汇",
+   "医学与法律"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "这是一篇虚构的小故事，人物、地点和情节都是编的，用看美剧时记下的词串成，仅供语言学习。",
+  "pronounce": {
+   "Diane": "Dye-ann",
+   "metastases": "muh-TASS-tuh-seez",
+   "antiemetic": "anti-ih-MET-ik",
+   "antitussive": "anti-TUSS-iv",
+   "fugue": "fewg",
+   "chemo": "kee-mo",
+   "Buster": "Buster"
+  }
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Four days gone: the librarian who walked out of her own life",
+    "zh": "消失的四天：一个从自己生活里走掉的图书管理员",
+    "notes": [
+     "Four days gone：消失了四天，gone 作后置形容词。",
+     "walk out of one's own life：从自己的生活里走出去，比喻突然抛下一切。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "A short piece of fiction, written for vocabulary practice.",
+    "zh": "一篇为练习词汇而写的短篇虚构故事。",
+    "notes": [
+     "a piece of fiction：一篇虚构作品。",
+     "written for ...：过去分词短语，补充说明这篇文章的用途。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "When a quiet woman vanishes from a small Oregon town, the police, the doctors and her own family all have a different theory.",
+    "zh": "一个安静的女人从俄勒冈州的一个小镇消失了，警察、医生和她的家人各有各的猜测。",
+    "notes": [
+     "vanish：消失、不见。",
+     "theory：这里是“推测、说法”，不是学术理论。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "On a Tuesday morning in October, Diane Marsh, a 58-year-old school librarian, told a neighbour that she had a small matter to tend to in town, and drove off.",
+    "zh": "十月的一个星期二早上，58 岁的学校图书管理员黛安·马什跟邻居说，她要去镇上处理一件小事，然后就开车走了。",
+    "notes": [
+     "a 58-year-old school librarian：同位语，补充说明 Diane Marsh。58-year-old 作定语时 year 不加 s。",
+     "a small matter to tend to：一件要处理的小事，不定式作后置定语。",
+     "drive off：开车离开。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "She never came home, and by Wednesday night her husband, Tom, could no longer push away the worst-case scenario.",
+    "zh": "她再也没有回家。到了星期三晚上，她丈夫汤姆再也没法不去想最坏的情况。",
+    "notes": [
+     "by Wednesday night：到星期三晚上为止。",
+     "could no longer ...：再也不能……。",
+     "push away：推开，这里指不去想某个念头。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Diane had finished six months of chemo for breast cancer that spring, and to her friends she had always seemed almost indestructible.",
+    "zh": "那年春天，黛安刚做完六个月的乳腺癌化疗；在朋友们眼里，她一直几乎是打不倒的。",
+    "notes": [
+     "had finished：过去完成时，失踪之前就已经做完了化疗。",
+     "to her friends：在她朋友们看来。",
+     "seem + adj.：看起来……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "She had beaten the illness, raised a son with cerebral palsy and never missed a day of work, not to mention running the town's pie contest every autumn.",
+    "zh": "她战胜了疾病，带大了一个患脑瘫的儿子，从来没有缺过一天班，更不用说每年秋天还要主持镇上的馅饼大赛。",
+    "notes": [
+     "beat the illness：战胜疾病。",
+     "a son with cerebral palsy：一个患脑瘫的儿子，with 表示“带有（某种病）”。",
+     "not to mention 后面接名词或动名词，这里是 running ...。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "For her to skip the contest, one neighbour said, would be close to sacrilege.",
+    "zh": "一个邻居说，要她错过那场比赛，简直就是大不敬。",
+    "notes": [
+     "For her to skip the contest：for sb to do 作主语，“她错过比赛（这件事）”。",
+     "one neighbour said 是插入语。",
+     "close to ...：接近于、几乎是。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The sheriff's office sought help from the public and began calling her friends and acquaintances, but nobody knew her whereabouts.",
+    "zh": "县警长办公室向公众寻求帮助，开始给她的朋友和熟人打电话，但谁也不知道她的下落。",
+    "notes": [
+     "sheriff's office：（美国）县警长办公室，相当于县里的警察局。",
+     "seek help from the public：向公众求助。",
+     "call sb：给某人打电话。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Detectives tried to get a fix on her phone, only to find it switched off in a drawer at home.",
+    "zh": "警探们想给她的手机定位，结果却发现手机关着机，就放在家里的抽屉里。",
+    "notes": [
+     "only to find ...：结果却发现……，表示出乎意料、令人失望的结果。",
+     "find it switched off：发现它是关机的，find + 宾语 + 过去分词。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "A security camera at a gas station up by the highway caught a fleeting image of a woman in a green coat, but the picture was too blurry to be sure.",
+    "zh": "公路边一个加油站的监控摄像头拍到一个穿绿外套的女人一闪而过的画面，但图像太模糊，没法确定。",
+    "notes": [
+     "gas station：（美式）加油站，英式是 petrol station。",
+     "a woman in a green coat：穿绿外套的女人，in 表示穿着。",
+     "too ... to be sure：太……而无法确定。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Then the bank reported that Diane had emptied the family's rainy-day fund, which seemed to give credibility to the theory that she had left on purpose.",
+    "zh": "接着银行报告说，黛安把家里的应急存款都取光了，这似乎让“她是故意离开的”这种说法更可信了。",
+    "notes": [
+     "empty：这里是动词，“取空、清空”。",
+     "which 引导非限制性定语从句，指前面整件事。",
+     "the theory that ...：同位语从句，说明 theory 的内容。",
+     "on purpose：故意地。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "When a detective kept asking about the state of his marriage, Tom finally snapped: \"Where is this going?\"",
+    "zh": "一个警探不停地追问他的婚姻状况，汤姆终于忍不住发火了：“你到底想说什么？”",
+    "notes": [
+     "keep doing：不停地做。",
+     "the state of his marriage：他婚姻的状况。",
+     "snap：这里是“突然发火、厉声说”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "\"I told them she would never leave our son,\" he said later. \"I thought they were going to laugh in my face.\"",
+    "zh": "“我跟他们说，她绝不会丢下我们的儿子，”他后来说，“我还以为他们会当面嘲笑我。”",
+    "notes": [
+     "she would never leave ...：would 是 will 的过去式，用在转述里。",
+     "I thought they were going to ...：我当时以为他们会……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "\"Let's not get ahead of ourselves,\" the sheriff told reporters. \"We have no evidence that a crime has been committed.\"",
+    "zh": "“我们先别操之过急，”警长对记者说，“我们没有任何证据表明发生了犯罪。”",
+    "notes": [
+     "Let's not ...：我们先别……。",
+     "evidence that ...：同位语从句，说明证据的内容。",
+     "a crime has been committed：犯罪已经发生，commit a crime 的被动形式。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Online, however, rumours spread fast, because the same week a drug interdiction on the interstate had led to the arrest of Diane's nephew, Ryan.",
+    "zh": "可是网上的谣言传得很快，因为就在同一周，州际公路上的一次毒品查缉让黛安的外甥瑞安被捕了。",
+    "notes": [
+     "however 插在句中，表示转折。",
+     "the interstate：（美国）州际公路。",
+     "lead to the arrest of sb：导致某人被捕。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Officers had drawn their weapons and shouted at him to get on his stomach, and he was later charged with carrying stolen painkillers across state lines.",
+    "zh": "警察当时拔出了枪，冲他大喊让他趴下，他后来被控携带偷来的止痛药跨州运输。",
+    "notes": [
+     "draw a weapon：拔枪。",
+     "shout at sb to do：冲某人大喊让他做某事。",
+     "be charged with ...：被指控……。",
+     "across state lines：跨州。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Some people whispered that Ryan might roll on his suppliers, and that Diane had run because she knew too much.",
+    "zh": "有人私下传言，瑞安可能会供出他的上家，而黛安是因为知道得太多才跑掉的。",
+    "notes": [
+     "whisper that ...：私下传说……。",
+     "两个 that 从句并列，都是 whispered 的宾语。",
+     "supplier：供货人，这里指毒品的上家。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "But the police found no probable cause to search the Marsh home, and the rumour quietly died.",
+    "zh": "但警方找不到搜查马什家的合理根据，谣言也就悄悄平息了。",
+    "notes": [
+     "probable cause to do：做某事的合理根据。",
+     "the Marsh home：马什家，姓氏作定语。",
+     "die：这里指（谣言）平息、消失。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "On the fourth day, a farmer two hundred miles south called 911 about a stranger in his barn.",
+    "zh": "第四天，往南两百英里外的一个农场主打 911 报警，说他的谷仓里有个陌生人。",
+    "notes": [
+     "two hundred miles south：往南两百英里处，作后置定语修饰 farmer。",
+     "call 911：（美国）打报警／急救电话。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "In his statement, he wrote that he had seen \"what I ascertained to be a woman, asleep on the hay, with no bag and no shoes.\"",
+    "zh": "他在证词里写道，他看到了“我判断是一个女人的身影，躺在干草上睡着了，没有包，也没穿鞋”。",
+    "notes": [
+     "statement：（给警方的）书面陈述、证词。",
+     "what I ascertained to be a woman：我确定是个女人的东西，what 引导名词性从句。",
+     "asleep on the hay：形容词短语，补充说明她的状态。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "When he stepped closer, his dog, Buster, lunged at her, and he had to grab the collar and yank him away.",
+    "zh": "他走近时，他的狗巴斯特猛地朝她扑过去，他只好抓住项圈，一把把狗拽开。",
+    "notes": [
+     "step closer：走近一点。",
+     "lunge at sb：猛地扑向某人。",
+     "him 指狗 Buster，英语里对自家宠物常用 he/she。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The woman could not say her own name or explain how she had got there.",
+    "zh": "那个女人说不出自己的名字，也说不清自己是怎么到那儿的。",
+    "notes": [
+     "could not say ... or explain ...：否定句里用 or 连接两个动作。",
+     "how she had got there：她是怎么到那里的，过去完成时表示在被发现之前。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "A truck driver later told police that she had tried to hitchhike near the state line, and that another driver had left her stranded at a closed rest stop.",
+    "zh": "后来一个卡车司机告诉警方，她曾在州界附近想搭便车，而另一个司机把她扔在了一个已经关门的公路休息站。",
+    "notes": [
+     "the state line：州界。",
+     "rest stop：（美国）公路边的休息站。",
+     "两个 that 从句都是 told police 的内容。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "He had driven her the last fifty miles, and his boss, who called him a stand-up guy, was happy to vouch for him.",
+    "zh": "最后那五十英里是他开车载她过去的；他的老板说他是个靠得住的人，很乐意为他担保。",
+    "notes": [
+     "drive sb + 距离：开车载某人（一段路）。",
+     "who called him ...：非限制性定语从句，补充说明 his boss。",
+     "be happy to do：乐意做。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "At the hospital, doctors first had to rule out the most frightening possibilities.",
+    "zh": "在医院，医生首先要排除那些最可怕的可能。",
+    "notes": [
+     "rule out：排除。",
+     "frightening：令人害怕的；frightened 是“感到害怕的”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Page after page of scans showed no metastases in her brain, and there was no sign that she had suffered a seizure.",
+    "zh": "一页又一页的扫描结果都显示她的大脑里没有转移灶，也没有迹象表明她发作过癫痫。",
+    "notes": [
+     "scan：（医学）扫描、扫描片。",
+     "no sign that ...：没有迹象表明……，同位语从句。",
+     "suffer a seizure：癫痫发作。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "They also checked for withdrawal, because during her treatment she had leaned on strong painkillers as a crutch, along with an antiemetic for nausea and an antitussive for a stubborn cough.",
+    "zh": "他们还检查了她有没有戒断反应，因为治疗期间她一直靠强效止痛药撑着，还吃着治恶心的止吐药和治顽固咳嗽的止咳药。",
+    "notes": [
+     "check for sth：检查有没有某种情况。",
+     "lean on sth：依赖某物。",
+     "along with ...：连同……一起。",
+     "stubborn cough：顽固的、久治不愈的咳嗽。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "In the end, a psychiatric evaluation produced an answer: Diane had been in a fugue state, a rare condition in which a person suddenly wanders away from their life and forgets who they are.",
+    "zh": "最后，一次精神科评估给出了答案：黛安当时处在“神游状态”，这是一种罕见的病症，患者会突然离开自己的生活四处游荡，忘记自己是谁。",
+    "notes": [
+     "produce an answer：得出答案。",
+     "a rare condition ...：同位语，解释 fugue state。",
+     "in which ...：介词 + which 引导定语从句，= where。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "It is often triggered by extreme stress, and in the weeks before she vanished she had felt a growing sense of persecution, sure that everyone at work was watching her.",
+    "zh": "这种状态常常是极度的压力引发的。在她失踪前的几个星期里，她越来越觉得自己被人迫害，确信单位里每个人都在盯着她。",
+    "notes": [
+     "be triggered by ...：由……引发。",
+     "a growing sense of ...：越来越强的……感。",
+     "sure that ...：形容词短语，补充说明她当时的想法。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "She remembers only one thing clearly: the feeling that she couldn't stand to spend another second in that house.",
+    "zh": "她只清楚地记得一件事：那种在那所房子里一秒钟也待不下去的感觉。",
+    "notes": [
+     "冒号后面具体说明 one thing。",
+     "the feeling that ...：同位语从句，说明是什么感觉。",
+     "another second：再多一秒。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Diane is now an outpatient who sees a therapist twice a week, and her doctors say that episodes like hers rarely recur.",
+    "zh": "黛安现在是门诊病人，每周看两次心理治疗师；医生说，像她这样的发作很少会复发。",
+    "notes": [
+     "therapist：心理治疗师。",
+     "episode：（疾病的）一次发作。",
+     "rarely：很少，本身带否定意味。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Her therapist, like any practitioner, must abide by the strictures of patient confidentiality, so she would not discuss the case.",
+    "zh": "和所有从业者一样，她的治疗师必须遵守为病人保密的严格规定，所以她不肯谈论这个病例。",
+    "notes": [
+     "like any practitioner：和任何从业者一样，插入语。",
+     "would not：不肯、拒绝（过去的意愿）。",
+     "the case：这里是“病例”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "A full recovery may still be a ways down the road, Tom admits, but for now the family is taking it one day at a time.",
+    "zh": "汤姆承认，要完全康复可能还要等很久，但眼下一家人只能过一天算一天。",
+    "notes": [
+     "Tom admits 是插入语。",
+     "for now：眼下、暂时。",
+     "take it one day at a time：一天一天地过，不去想太远。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Diane's own advice is simpler: get some sleep, stay hydrated, and tell someone when life starts to feel too heavy.",
+    "zh": "黛安自己的建议更简单：多睡觉，多喝水，生活开始让你觉得太沉重的时候，要告诉别人。",
+    "notes": [
+     "三个祈使句并列，用逗号和 and 连接。",
+     "feel too heavy：感觉太沉重。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "expr": "tend to (a matter)",
+    "zh": "处理（一件事务）；照料",
+    "pos": "短语动词",
+    "m": [
+     "matter to tend to"
+    ],
+    "note": "tend to sth / sb 在这里是“处理、照料”：tend to a matter（处理一件事）、tend to the wounded（照顾伤员）、tend to the garden（打理花园）。语气比 deal with 正式一点。注意：网站上《Long Live Cash》里学过的 tend to do（倾向于做）是另一个意思，区别在后面接名词还是动词原形。",
+    "core": "tend to",
+    "forms": [
+     "tend to",
+     "tends to",
+     "tended to",
+     "tending to",
+     "matter to tend to",
+     "tend to a matter"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Excuse me, I have an urgent matter to [[tend to]].",
+      "zh": "不好意思，我有件急事要处理。"
+     },
+     {
+      "en": "Nurses [[tended to]] the injured passengers.",
+      "zh": "护士们照料受伤的乘客。"
+     }
+    ],
+    "def": "to deal with something or look after someone",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "tend to do",
+      "zh": "倾向于做……",
+      "diff": "tend to + 动词原形 = 往往、倾向于：People tend to spend more with cards. tend to + 名词 = 处理、照料。",
+      "ex": [
+       {
+        "en": "I [[tend to]] get up early.",
+        "zh": "我一般起得早。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˈtend tə/"
+   },
+   {
+    "id": 2,
+    "expr": "worst-case scenario",
+    "zh": "最坏的情况，最糟糕的结果",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "scenario",
+      "pos": "n.",
+      "zh": "设想的情况，局面",
+      "ipa": "/səˈnɑːriəʊ/"
+     }
+    ],
+    "m": [
+     "worst-case scenario"
+    ],
+    "note": "scenario 是“（设想的）情况、局面”。worst-case scenario 就是“最坏的情况”，反义是 best-case scenario（最好的情况）。常说：In the worst-case scenario, ...（最坏的情况下……）。作定语时 worst-case 中间有连字符。",
+    "core": "worst-case scenario",
+    "forms": [
+     "worst-case scenario",
+     "worst-case scenarios",
+     "worst case scenario"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "In the [[worst-case scenario]], we'll have to cancel the trip.",
+      "zh": "最坏的情况下，我们只能取消旅行。"
+     },
+     {
+      "en": "Let's plan for the [[worst-case scenario]] and hope for the best.",
+      "zh": "我们做最坏的打算，抱最好的希望。"
+     }
+    ],
+    "def": "the worst thing that could possibly happen in a situation",
+    "ipa": "/ˌwɜːst keɪs səˈnɑːriəʊ/"
+   },
+   {
+    "id": 3,
+    "expr": "chemo",
+    "zh": "化疗",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "chemotherapy",
+      "pos": "n.",
+      "zh": "化学疗法，化疗",
+      "ipa": "/ˌkiːməʊˈθerəpɪ/"
+     }
+    ],
+    "m": [
+     "chemo"
+    ],
+    "note": "chemotherapy（化学治疗）的口语缩写，读 /ˈkiːməʊ/。常见搭配：have chemo / be on chemo（在做化疗）、a round of chemo（一个疗程的化疗）。放疗是 radiotherapy（美式 radiation）。",
+    "core": "chemo",
+    "forms": [
+     "chemo",
+     "chemotherapy"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "She lost her hair during [[chemo]].",
+      "zh": "她化疗期间掉了头发。"
+     },
+     {
+      "en": "He has one more round of [[chemo]] to go.",
+      "zh": "他还剩一个疗程的化疗。"
+     }
+    ],
+    "def": "short for chemotherapy, the treatment of cancer with strong drugs",
+    "ipa": "/ˈkiːməʊ/"
+   },
+   {
+    "id": 4,
+    "expr": "indestructible",
+    "zh": "坚不可摧的，毁不掉的",
+    "pos": "adj.",
+    "fam": [
+     {
+      "w": "destroy",
+      "pos": "v.",
+      "zh": "毁坏",
+      "ipa": "/dɪˈstrɔɪ/"
+     },
+     {
+      "w": "destruction",
+      "pos": "n.",
+      "zh": "毁灭，破坏",
+      "ipa": "/dɪˈstrʌkʃən/"
+     }
+    ],
+    "m": [
+     "indestructible"
+    ],
+    "note": "in-（不）+ destruct（毁坏）+ -ible（能被……的）= 不能被毁掉的。既可以说东西结实（an indestructible phone），也可以说人好像打不倒、怎么都不会垮。",
+    "core": "indestructible",
+    "forms": [
+     "indestructible"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "This old phone seems [[indestructible]].",
+      "zh": "这部旧手机好像怎么摔都摔不坏。"
+     },
+     {
+      "en": "When you're young, you feel [[indestructible]].",
+      "zh": "人年轻的时候，总觉得自己刀枪不入。"
+     }
+    ],
+    "def": "impossible to destroy or break; seeming too strong to be harmed",
+    "ipa": "/ˌɪndɪˈstrʌktɪbəl/"
+   },
+   {
+    "id": 5,
+    "expr": "cerebral palsy",
+    "zh": "脑瘫，脑性瘫痪",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "cerebral",
+      "pos": "adj.",
+      "zh": "大脑的；理智的",
+      "ipa": "/ˈserɪbrəl/"
+     },
+     {
+      "w": "palsy",
+      "pos": "n.",
+      "zh": "瘫痪",
+      "ipa": "/ˈpɔːlzɪ/"
+     }
+    ],
+    "m": [
+     "cerebral palsy"
+    ],
+    "note": "cerebral 是“大脑的”，palsy 是“瘫痪”。脑瘫是出生前后大脑受损造成的运动障碍，不会恶化。说某人患脑瘫：He has cerebral palsy. / a child with cerebral palsy。也常缩写成 CP。",
+    "core": "cerebral palsy",
+    "forms": [
+     "cerebral palsy"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Her brother was born with [[cerebral palsy]].",
+      "zh": "她弟弟生来就患有脑瘫。"
+     },
+     {
+      "en": "The school has special classes for children with [[cerebral palsy]].",
+      "zh": "这所学校为脑瘫儿童开设了专门的班级。"
+     }
+    ],
+    "def": "a condition caused by brain damage around birth that affects movement and muscle control",
+    "ipa": "/ˈserɪbrəl ˈpɔːlzɪ/"
+   },
+   {
+    "id": 6,
+    "expr": "not to mention ...",
+    "zh": "更不用说……，况且还有……",
+    "pos": "短语",
+    "m": [
+     "not to mention"
+    ],
+    "note": "列举了几样之后，用 not to mention 再加上一个（往往更重要的）项目，意思是“更别提……了”。后面接名词或动名词。类似说法：let alone（多用于否定句）。",
+    "core": "not to mention",
+    "forms": [
+     "not to mention"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The flat is too small, [[not to mention]] expensive.",
+      "zh": "这套公寓太小了，更别说还贵。"
+     },
+     {
+      "en": "She speaks French and German, [[not to mention]] a little Japanese.",
+      "zh": "她会说法语和德语，况且还会一点日语。"
+     }
+    ],
+    "def": "used to add another point that makes the situation even stronger",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "let alone",
+      "zh": "更不用说",
+      "diff": "let alone 一般用在否定句后面：I can't boil an egg, let alone cook a meal. not to mention 在肯定句、否定句里都能用。",
+      "ex": [
+       {
+        "en": "He can't walk, [[let alone]] run.",
+        "zh": "他连走都走不了，更别说跑了。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/nɒt tə ˈmenʃən/"
+   },
+   {
+    "id": 7,
+    "expr": "sacrilege",
+    "zh": "亵渎神圣；大不敬",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "sacrilegious",
+      "pos": "adj.",
+      "zh": "亵渎神圣的",
+      "ipa": "/ˌsækrəˈlɪdʒəs/"
+     },
+     {
+      "w": "sacred",
+      "pos": "adj.",
+      "zh": "神圣的",
+      "ipa": "/ˈseɪkrɪd/"
+     }
+    ],
+    "m": [
+     "sacrilege"
+    ],
+    "note": "本义是对宗教上神圣的东西不敬，比如破坏教堂。口语里常夸张地用：把某人特别看重的东西随便对待，就说 It's (a) sacrilege!，例如往好酒里加冰。读音 /ˈsækrəlɪdʒ/，注意不是 sacri-ledge 的 /e/。",
+    "core": "sacrilege",
+    "forms": [
+     "sacrilege"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Putting ketchup on this steak would be [[sacrilege]]!",
+      "zh": "在这块牛排上加番茄酱简直是暴殄天物！"
+     },
+     {
+      "en": "Damaging the temple was seen as an act of [[sacrilege]].",
+      "zh": "破坏那座寺庙被看作亵渎神灵的行为。"
+     }
+    ],
+    "def": "treating something holy or highly respected without proper respect",
+    "ipa": "/ˈsækrəlɪdʒ/"
+   },
+   {
+    "id": 8,
+    "expr": "seek (sought)",
+    "zh": "寻求，寻找",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "sought-after",
+      "pos": "adj.",
+      "zh": "抢手的，受欢迎的",
+      "ipa": "/ˌsɔːt ˈɑːftə/"
+     }
+    ],
+    "m": [
+     "sought"
+    ],
+    "note": "sought /sɔːt/ 是 seek 的过去式和过去分词。seek 比 look for 正式，常和抽象名词搭配：seek help（求助）、seek advice（征求意见）、seek a job（找工作）。sought-after 是形容词，“抢手的”。",
+    "core": "seek",
+    "forms": [
+     "seek",
+     "seeks",
+     "sought",
+     "seeking"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Many young people [[seek]] advice online.",
+      "zh": "很多年轻人在网上寻求建议。"
+     },
+     {
+      "en": "The police [[sought]] information about the stolen car.",
+      "zh": "警方征集关于那辆被盗汽车的线索。"
+     }
+    ],
+    "def": "to try to find or get something",
+    "ipa": "/siːk/"
+   },
+   {
+    "id": 9,
+    "expr": "acquaintance",
+    "zh": "熟人，相识的人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "acquainted",
+      "pos": "adj.",
+      "zh": "认识的；熟悉的",
+      "ipa": "/əˈkweɪntɪd/"
+     }
+    ],
+    "m": [
+     "acquaintances"
+    ],
+    "note": "认识但不算很熟的人，比 friend 关系浅。friends and acquaintances 就是“亲朋好友和点头之交”。make sb's acquaintance 是正式的“结识某人”。",
+    "core": "acquaintance",
+    "forms": [
+     "acquaintance",
+     "acquaintances"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "He's not a friend, just an [[acquaintance]] from work.",
+      "zh": "他不算朋友，只是工作上认识的人。"
+     },
+     {
+      "en": "She has lots of [[acquaintances]] but few close friends.",
+      "zh": "她认识的人很多，知心朋友却很少。"
+     }
+    ],
+    "def": "a person you know, but who is not a close friend",
+    "ipa": "/əˈkweɪntəns/"
+   },
+   {
+    "id": 10,
+    "expr": "whereabouts",
+    "zh": "下落，行踪",
+    "pos": "n.",
+    "m": [
+     "whereabouts"
+    ],
+    "note": "寻人、新闻里常用：His whereabouts are unknown.（他下落不明。）虽然以 s 结尾，但只有这一个形式，动词单复数都可以。",
+    "core": "whereabouts",
+    "forms": [
+     "whereabouts"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The [[whereabouts]] of the stolen painting are still unknown.",
+      "zh": "那幅被盗名画至今下落不明。"
+     },
+     {
+      "en": "Do you have any idea of his [[whereabouts]]?",
+      "zh": "你知道他的下落吗？"
+     }
+    ],
+    "def": "the place where someone or something is",
+    "ipa": "/ˈweərəbaʊts/"
+   },
+   {
+    "id": 11,
+    "expr": "get a fix on",
+    "zh": "确定……的位置；弄清楚",
+    "pos": "短语",
+    "m": [
+     "get a fix on"
+    ],
+    "note": "fix 在这里是名词，指（用雷达、卫星等测出的）位置。get a fix on sth 本来是航海、航空用语，现在警匪剧里定位手机、车辆常用。也可以引申为“搞清楚、摸透”：I can't get a fix on what he wants.",
+    "core": "get a fix on",
+    "forms": [
+     "get a fix on",
+     "got a fix on",
+     "getting a fix on",
+     "have a fix on"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The police managed to [[get a fix on]] the suspect's phone.",
+      "zh": "警方成功给嫌疑人的手机定了位。"
+     },
+     {
+      "en": "I still can't [[get a fix on]] what she really thinks.",
+      "zh": "我还是摸不透她真正的想法。"
+     }
+    ],
+    "def": "to find out exactly where something is; to understand something clearly",
+    "ipa": "/ɡet ə fɪks ɒn/"
+   },
+   {
+    "id": 12,
+    "expr": "up by",
+    "zh": "在……附近，在……那一带",
+    "pos": "短语",
+    "m": [
+     "up by the highway"
+    ],
+    "note": "口语里 up 常放在地点前面，意思接近 near / over in，带点“在那边”的感觉：up by the lake（湖边那一带）、up by my place（我家附近）。不一定真的是“北边”或“高处”。",
+    "core": "up by",
+    "forms": [
+     "up by"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "There's a nice café [[up by]] the station.",
+      "zh": "车站那边有一家不错的咖啡馆。"
+     },
+     {
+      "en": "He lives [[up by]] my parents' place.",
+      "zh": "他住在我爸妈家附近。"
+     }
+    ],
+    "def": "near a place (informal)",
+    "ipa": "/ʌp baɪ/"
+   },
+   {
+    "id": 13,
+    "expr": "fleeting image",
+    "zh": "转瞬即逝的画面，一闪而过的影像",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "fleeting",
+      "pos": "adj.",
+      "zh": "短暂的，一闪而过的",
+      "ipa": "/ˈfliːtɪŋ/"
+     },
+     {
+      "w": "fleet",
+      "pos": "n.",
+      "zh": "舰队；车队",
+      "ipa": "/fliːt/"
+     }
+    ],
+    "m": [
+     "fleeting image"
+    ],
+    "note": "fleeting 是“短暂的、一闪而过的”，常见搭配：a fleeting glimpse（匆匆一瞥）、a fleeting moment（短暂的一刻）、a fleeting smile（一闪而过的微笑）。",
+    "core": "fleeting image",
+    "forms": [
+     "fleeting image",
+     "fleeting images",
+     "fleeting"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The camera caught only a [[fleeting image]] of the bird.",
+      "zh": "相机只拍到了那只鸟一闪而过的影子。"
+     },
+     {
+      "en": "For a [[fleeting]] moment, I thought I saw my old friend.",
+      "zh": "有那么一瞬间，我以为看到了我的老朋友。"
+     }
+    ],
+    "def": "a picture or view that you see for only a very short time",
+    "ipa": "/ˈfliːtɪŋ ˈɪmɪdʒ/"
+   },
+   {
+    "id": 14,
+    "expr": "rainy-day fund",
+    "zh": "应急基金，备用金",
+    "pos": "n.",
+    "m": [
+     "rainy-day fund"
+    ],
+    "note": "来自习语 save for a rainy day（未雨绸缪、存钱以备不时之需）。rainy-day fund 就是为失业、生病等意外存的钱。也常说 emergency fund。",
+    "core": "rainy-day fund",
+    "forms": [
+     "rainy-day fund",
+     "rainy-day funds",
+     "rainy day fund"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "We used our [[rainy-day fund]] when the car broke down.",
+      "zh": "车坏了的时候，我们动用了应急存款。"
+     },
+     {
+      "en": "Experts say a [[rainy-day fund]] should cover three months of bills.",
+      "zh": "专家说，应急基金应该够付三个月的账单。"
+     }
+    ],
+    "def": "money saved for a time when it is unexpectedly needed",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "save for a rainy day",
+      "zh": "未雨绸缪，攒钱备急",
+      "diff": "save for a rainy day 是动词习语；rainy-day fund 是由它变来的名词。",
+      "ex": [
+       {
+        "en": "My grandma always told me to [[save for a rainy day]].",
+        "zh": "我奶奶总叫我存点钱备急。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˌreɪni ˈdeɪ fʌnd/"
+   },
+   {
+    "id": 15,
+    "expr": "give credibility to",
+    "zh": "使……显得可信，增加……的可信度",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "credible",
+      "pos": "adj.",
+      "zh": "可信的",
+      "ipa": "/ˈkredɪbəl/"
+     },
+     {
+      "w": "incredible",
+      "pos": "adj.",
+      "zh": "难以置信的",
+      "ipa": "/ɪnˈkredəbl/"
+     }
+    ],
+    "m": [
+     "give credibility to"
+    ],
+    "note": "credibility 是“可信度、信誉”。give / lend credibility to sth = 让某说法、理论更可信。反义：damage sb's credibility（损害某人的信誉）。",
+    "core": "give credibility to",
+    "forms": [
+     "give credibility to",
+     "gives credibility to",
+     "gave credibility to",
+     "lend credibility to",
+     "credibility"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The new photos [[give credibility to]] her story.",
+      "zh": "新的照片让她的说法更可信了。"
+     },
+     {
+      "en": "His mistake badly damaged his [[credibility]].",
+      "zh": "他的失误严重损害了他的信誉。"
+     }
+    ],
+    "def": "to make something seem more believable",
+    "ipa": "/ɡɪv ˌkredɪˈbɪlɪtɪ tuː/"
+   },
+   {
+    "id": 16,
+    "expr": "Where is this going?",
+    "zh": "你到底想说什么？这是要往哪儿扯？",
+    "pos": "短语",
+    "m": [
+     "Where is this going?"
+    ],
+    "note": "字面是“这要往哪里走”。对话里有人绕来绕去、不知要干什么时，用来追问“你到底想说什么／想干什么”，常带不耐烦或警惕的语气。也可以问一段关系的走向：Where is this relationship going?",
+    "core": "Where is this going?",
+    "forms": [
+     "Where is this going?",
+     "where this is going",
+     "Where is this going"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Why are you asking about my bank account? [[Where is this going?]]",
+      "zh": "你为什么问我的银行账户？你到底想干什么？"
+     },
+     {
+      "en": "I can see [[where this is going]], and I don't like it.",
+      "zh": "我看得出这是要往哪儿发展，我不喜欢。"
+     }
+    ],
+    "def": "used to ask what someone is really trying to say or where a situation will lead",
+    "ipa": "/ˌweər ɪz ðɪs ˈɡəʊɪŋ/"
+   },
+   {
+    "id": 17,
+    "expr": "laugh in sb's face",
+    "zh": "当面嘲笑某人，完全不把某人当回事",
+    "pos": "习语",
+    "m": [
+     "laugh in my face"
+    ],
+    "note": "不是“在脸上笑”，而是当着某人的面嘲笑他、根本不把他的话当真。",
+    "core": "laugh in sb's face",
+    "forms": [
+     "laugh in sb's face",
+     "laugh in my face",
+     "laugh in his face",
+     "laugh in her face",
+     "laughed in my face",
+     "laughed in his face",
+     "laugh in your face"
+    ],
+    "syn": [],
+    "say": "laugh in someone's face",
+    "ex": [
+     {
+      "en": "When I asked for a pay rise, my boss [[laughed in my face]].",
+      "zh": "我提加薪的时候，老板当面嘲笑了我。"
+     },
+     {
+      "en": "If you tell them that excuse, they'll [[laugh in your face]].",
+      "zh": "你要是跟他们说这个借口，他们会当面笑话你。"
+     }
+    ],
+    "def": "to show openly that you do not respect or believe someone",
+    "ipa": "/ˌlɑːf ɪn ˌsʌmwʌnz ˈfeɪs/"
+   },
+   {
+    "id": 18,
+    "expr": "get ahead of oneself",
+    "zh": "操之过急，想得太远",
+    "pos": "习语",
+    "m": [
+     "get ahead of ourselves"
+    ],
+    "note": "事情还没确定就开始下结论、做计划。常用 Let's not get ahead of ourselves.（咱们先别想那么远。）或 I'm getting ahead of myself.（我扯远了／我说早了。）oneself 要随主语变化。",
+    "core": "get ahead of oneself",
+    "forms": [
+     "get ahead of oneself",
+     "get ahead of ourselves",
+     "get ahead of myself",
+     "getting ahead of ourselves",
+     "getting ahead of yourself",
+     "got ahead of myself",
+     "getting ahead of myself"
+    ],
+    "syn": [],
+    "say": "get ahead of ourselves",
+    "ex": [
+     {
+      "en": "We haven't won yet, so let's not [[get ahead of ourselves]].",
+      "zh": "我们还没赢，先别高兴得太早。"
+     },
+     {
+      "en": "Sorry, I'm [[getting ahead of myself]] — let me start from the beginning.",
+      "zh": "抱歉，我说快了，我从头讲。"
+     }
+    ],
+    "def": "to do or think about something too early, before you are ready",
+    "ipa": "/ɡet əˈhed əv wʌnˈself/"
+   },
+   {
+    "id": 19,
+    "expr": "interdiction",
+    "zh": "（对毒品、走私品等的）拦截，查缉",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "interdict",
+      "pos": "v.",
+      "zh": "拦截；禁止",
+      "ipa": "/ˌɪntəˈdɪkt/"
+     }
+    ],
+    "m": [
+     "interdiction"
+    ],
+    "note": "执法用语，指在运输途中把非法货物截下来：drug interdiction（毒品查缉）。它的普通意思是“禁止、禁令”，比较少见。动词 interdict（拦截；禁止）。",
+    "core": "interdiction",
+    "forms": [
+     "interdiction",
+     "interdictions",
+     "drug interdiction"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The coast guard carries out drug [[interdiction]] at sea.",
+      "zh": "海岸警卫队在海上开展毒品查缉。"
+     },
+     {
+      "en": "The [[interdiction]] led to the seizure of 200 kilos of cocaine.",
+      "zh": "这次拦截查获了两百公斤可卡因。"
+     }
+    ],
+    "def": "the act of stopping illegal goods, especially drugs, from being moved or delivered",
+    "ipa": "/ˌɪntəˈdɪkʃən/"
+   },
+   {
+    "id": 20,
+    "expr": "get on your stomach",
+    "zh": "趴下（肚子贴地）",
+    "pos": "短语",
+    "m": [
+     "get on his stomach"
+    ],
+    "note": "警察喊话：Get on your stomach! = 趴下！类似 Get down on the ground!。lie on your stomach（趴着）、lie on your back（仰面躺）、lie on your side（侧躺）。",
+    "core": "get on your stomach",
+    "forms": [
+     "get on your stomach",
+     "get on his stomach",
+     "get on her stomach",
+     "on your stomach"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The officer shouted at the man to [[get on his stomach]].",
+      "zh": "警察冲那个男人大喊，让他趴下。"
+     },
+     {
+      "en": "Lie [[on your stomach]] and relax your shoulders.",
+      "zh": "趴下，放松肩膀。"
+     }
+    ],
+    "def": "to lie down with your front touching the ground",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "lie on your back",
+      "zh": "仰面躺着",
+      "diff": "on your stomach 是肚子朝下趴着；on your back 是背朝下仰躺。",
+      "ex": [
+       {
+        "en": "The baby is lying [[on his back]].",
+        "zh": "宝宝仰面躺着。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ɡet ɒn jɔː ˈstʌmək/"
+   },
+   {
+    "id": 21,
+    "expr": "roll on sb",
+    "zh": "（俚语）出卖某人，供出同伙",
+    "pos": "短语动词",
+    "m": [
+     "roll on his suppliers"
+    ],
+    "note": "美国警匪片里的俚语：被抓的人向警方告发同伙，以换取轻判。同义说法：rat on sb、snitch on sb、flip on sb、turn on sb。不是“在某人身上滚”。",
+    "core": "roll on sb",
+    "forms": [
+     "roll on sb",
+     "roll on",
+     "rolls on",
+     "rolled on",
+     "rolling on"
+    ],
+    "syn": [],
+    "say": "roll on someone",
+    "ex": [
+     {
+      "en": "The police hoped the driver would [[roll on]] his boss.",
+      "zh": "警方希望那个司机能供出他的老板。"
+     },
+     {
+      "en": "He swore he would never [[roll on]] his friends.",
+      "zh": "他发誓绝不出卖朋友。"
+     }
+    ],
+    "def": "(slang) to give the police information about a partner in crime",
+    "cf": [
+     {
+      "rel": "syn",
+      "w": "rat on sb",
+      "zh": "告发，出卖",
+      "diff": "rat on sb 也是出卖、告密，但适用范围更广，小孩向老师告状也能说；roll on 多指罪犯向警方招供。",
+      "ex": [
+       {
+        "en": "Who [[ratted on]] us?",
+        "zh": "谁告的密？"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˈrəʊl ɒn ˌsʌmwʌn/"
+   },
+   {
+    "id": 22,
+    "expr": "probable cause",
+    "zh": "合理根据，相当理由",
+    "pos": "n.",
+    "m": [
+     "probable cause"
+    ],
+    "note": "美国法律术语：警方必须有 probable cause（足够合理的理由相信某人犯罪或某处有证据），才能逮捕、搜查或申请搜查令。搭配：probable cause to search / to arrest。",
+    "core": "probable cause",
+    "forms": [
+     "probable cause"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The judge ruled that the police had no [[probable cause]] to search the car.",
+      "zh": "法官裁定警方没有搜查那辆车的合理根据。"
+     },
+     {
+      "en": "They needed [[probable cause]] before they could arrest him.",
+      "zh": "他们得有合理根据才能逮捕他。"
+     }
+    ],
+    "def": "(US law) a good reason, based on facts, for police to arrest someone or search a place",
+    "ipa": "/ˈprɒbəbəl kɔːz/"
+   },
+   {
+    "id": 23,
+    "expr": "ascertain",
+    "zh": "查明，确定",
+    "pos": "v.",
+    "m": [
+     "ascertained"
+    ],
+    "note": "正式书面词，= find out / make sure，读 /ˌæsəˈteɪn/，重音在最后。what I ascertained to be ... 是证词、报告里的腔调，意思是“经我判断是……的东西”，普通人说话一般不这么讲，用在这里显得很正式、刻板。",
+    "core": "ascertain",
+    "forms": [
+     "ascertain",
+     "ascertains",
+     "ascertained",
+     "ascertaining"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Police are trying to [[ascertain]] the cause of the fire.",
+      "zh": "警方正在查明起火原因。"
+     },
+     {
+      "en": "I saw what I [[ascertained]] to be a fox.",
+      "zh": "我看到了一个我判断是狐狸的东西。"
+     }
+    ],
+    "def": "to find out the true facts about something (formal)",
+    "ipa": "/ˌæsəˈteɪn/"
+   },
+   {
+    "id": 24,
+    "expr": "lunge",
+    "zh": "猛冲，猛扑",
+    "pos": "v.",
+    "m": [
+     "lunged"
+    ],
+    "note": "身体突然向前冲：lunge at sb（扑向某人）、lunge for sth（猛地去抓某物）。也是名词：make a lunge for the door（猛冲向门）。健身里的“弓步”也叫 lunge。",
+    "core": "lunge",
+    "forms": [
+     "lunge",
+     "lunges",
+     "lunged",
+     "lunging"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The dog [[lunged]] at the postman.",
+      "zh": "那条狗猛地扑向邮递员。"
+     },
+     {
+      "en": "She [[lunged]] for the phone before it stopped ringing.",
+      "zh": "电话铃停之前她一个猛扑抓起了电话。"
+     }
+    ],
+    "def": "to move forward suddenly and with force, often to attack or grab",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "plunge",
+      "zh": "（向下）猛冲，跳入；骤降",
+      "diff": "plunge 多是向下、向里猛冲（plunge into the water）或数字骤降；lunge 是向前扑。",
+      "ex": [
+       {
+        "en": "He [[plunged]] into the pool.",
+        "zh": "他一头扎进泳池。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/lʌndʒ/"
+   },
+   {
+    "id": 25,
+    "expr": "yank sb/sth away",
+    "zh": "猛地把……拽开、拖走",
+    "pos": "短语动词",
+    "m": [
+     "yank him away"
+    ],
+    "note": "yank 是口语“猛拉、使劲拽”，比 pull 更突然、更用力。yank sb away 就是一把把人（或狗）拽走。也可以说 yank open a door（猛地拉开门）。注意大写的 Yank 是俚语“美国佬”。",
+    "core": "yank away",
+    "forms": [
+     "yank away",
+     "yank him away",
+     "yank her away",
+     "yanked away",
+     "yanked him away",
+     "yanked her away",
+     "yanked"
+    ],
+    "syn": [],
+    "say": "yank him away",
+    "ex": [
+     {
+      "en": "She grabbed her son's arm and [[yanked him away]] from the road.",
+      "zh": "她抓住儿子的胳膊，一把把他从马路边拽开。"
+     },
+     {
+      "en": "He [[yanked]] the door open.",
+      "zh": "他猛地拉开了门。"
+     }
+    ],
+    "def": "to pull someone or something away suddenly and hard",
+    "ipa": "/jæŋk əˈweɪ/"
+   },
+   {
+    "id": 26,
+    "expr": "hitchhike",
+    "zh": "搭便车",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "hitchhiker",
+      "pos": "n.",
+      "zh": "搭便车的人",
+      "ipa": "/ˈhɪtʃhaɪkə/"
+     },
+     {
+      "w": "hitch",
+      "pos": "v.",
+      "zh": "搭（便车）",
+      "ipa": "/hɪtʃ/"
+     }
+    ],
+    "m": [
+     "hitchhike"
+    ],
+    "note": "站在路边竖起大拇指、请过路的车免费带一段。搭便车的人叫 hitchhiker。口语简写成 hitch：hitch a ride（搭个便车）。",
+    "core": "hitchhike",
+    "forms": [
+     "hitchhike",
+     "hitchhikes",
+     "hitchhiked",
+     "hitchhiking"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "They [[hitchhiked]] across Europe one summer.",
+      "zh": "有一年夏天他们一路搭便车穿越了欧洲。"
+     },
+     {
+      "en": "It's not safe to [[hitchhike]] alone at night.",
+      "zh": "晚上一个人搭便车不安全。"
+     }
+    ],
+    "def": "to travel by getting free rides in other people's cars",
+    "ipa": "/ˈhɪtʃhaɪk/"
+   },
+   {
+    "id": 27,
+    "expr": "leave sb stranded",
+    "zh": "把某人丢在困境里，让人孤立无援",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "strand",
+      "pos": "v.",
+      "zh": "使搁浅；使困住",
+      "ipa": "/strænd/"
+     }
+    ],
+    "m": [
+     "left her stranded"
+    ],
+    "note": "stranded 是“被困住的、滞留的”，本义是船搁浅在岸边。leave sb stranded = 把人扔在一个走不了、没人帮的地方。航班取消、没车回家时常说 be stranded：Thousands of passengers were stranded at the airport.",
+    "core": "leave sb stranded",
+    "forms": [
+     "leave sb stranded",
+     "left her stranded",
+     "left him stranded",
+     "left us stranded",
+     "leave them stranded",
+     "stranded"
+    ],
+    "syn": [],
+    "say": "leave someone stranded",
+    "ex": [
+     {
+      "en": "The last bus had gone, which [[left us stranded]] in the village.",
+      "zh": "末班车已经走了，我们被困在了村子里。"
+     },
+     {
+      "en": "Thousands of travellers were [[stranded]] by the storm.",
+      "zh": "暴风雨让成千上万的旅客滞留了。"
+     }
+    ],
+    "def": "to leave someone in a place they cannot get away from, without help",
+    "ipa": "/ˌliːv ˌsʌmwʌn ˈstrændɪd/"
+   },
+   {
+    "id": 28,
+    "expr": "stand-up (guy)",
+    "zh": "（人）正直可靠的，讲义气的",
+    "pos": "adj.",
+    "m": [
+     "stand-up guy"
+    ],
+    "note": "美式口语，形容一个人正直、守信、关键时刻靠得住：a stand-up guy / a stand-up person。注意和 stand-up comedy（单口喜剧）、stand-up meeting（站会）里的 stand-up 意思不同。",
+    "core": "stand-up",
+    "forms": [
+     "stand-up",
+     "stand-up guy",
+     "stand-up guys"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Ask Mike for help — he's a real [[stand-up guy]].",
+      "zh": "去找迈克帮忙吧，他是个真正靠得住的人。"
+     },
+     {
+      "en": "She did the [[stand-up]] thing and admitted her mistake.",
+      "zh": "她很有担当，承认了自己的错误。"
+     }
+    ],
+    "def": "(US informal) honest and loyal; someone you can trust",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "stand-up comedy",
+      "zh": "单口喜剧，脱口秀",
+      "diff": "stand-up comedy 是一个人站在台上讲笑话的表演，和“为人可靠”的 stand-up 没关系。",
+      "ex": [
+       {
+        "en": "He started his career in [[stand-up comedy]].",
+        "zh": "他是从单口喜剧起步的。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˈstænd ʌp/"
+   },
+   {
+    "id": 29,
+    "expr": "vouch for",
+    "zh": "为……担保，保证……可靠",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "voucher",
+      "pos": "n.",
+      "zh": "代金券；凭证",
+      "ipa": "/ˈvaʊtʃə/"
+     }
+    ],
+    "m": [
+     "vouch for"
+    ],
+    "note": "向别人保证某人可靠、某事属实：I can vouch for him.（我可以为他担保。）也可以 vouch for the quality of sth（保证质量）。名词 voucher 是“代金券、凭证”。",
+    "core": "vouch for",
+    "forms": [
+     "vouch for",
+     "vouches for",
+     "vouched for",
+     "vouching for"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "I've known her for years, and I can [[vouch for]] her.",
+      "zh": "我认识她很多年了，可以为她担保。"
+     },
+     {
+      "en": "Can anyone [[vouch for]] where you were last night?",
+      "zh": "有人能证明你昨晚在哪儿吗？"
+     }
+    ],
+    "def": "to say that you know someone is honest or that something is true or good",
+    "ipa": "/vaʊtʃ fɔː/"
+   },
+   {
+    "id": 30,
+    "expr": "page after page of ...",
+    "zh": "一页又一页的……，大量的……",
+    "pos": "短语",
+    "m": [
+     "Page after page of"
+    ],
+    "note": "名词 + after + 同一个名词，表示“一个接一个、连续不断”，强调数量多：day after day（日复一日）、year after year（年复一年）、mile after mile（一英里又一英里）。作主语时动词通常用单数。",
+    "core": "page after page",
+    "forms": [
+     "page after page",
+     "page after page of",
+     "day after day"
+    ],
+    "syn": [],
+    "say": "page after page",
+    "ex": [
+     {
+      "en": "The report was [[page after page]] of boring numbers.",
+      "zh": "那份报告是一页又一页枯燥的数字。"
+     },
+     {
+      "en": "She practised [[day after day]] until she got it right.",
+      "zh": "她日复一日地练，直到练好为止。"
+     }
+    ],
+    "def": "a very large number of pages",
+    "ipa": "/ˌpeɪdʒ ɑːftə ˈpeɪdʒ/"
+   },
+   {
+    "id": 31,
+    "expr": "metastases",
+    "zh": "（癌症的）转移灶",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "metastasis",
+      "pos": "n.",
+      "zh": "（癌）转移（单数）",
+      "ipa": "/məˈtæstəsɪs/"
+     },
+     {
+      "w": "metastasize",
+      "pos": "v.",
+      "zh": "（癌）转移，扩散",
+      "ipa": "/məˈtæstəsaɪz/"
+     }
+    ],
+    "m": [
+     "metastases"
+    ],
+    "note": "metastasis /məˈtæstəsɪs/ 是单数，指癌细胞扩散到身体别的部位，或在那里形成的病灶；复数 metastases /məˈtæstəsiːz/。动词 metastasize（扩散、转移）。“癌症已经转移了”：The cancer has spread / metastasized.",
+    "core": "metastases",
+    "forms": [
+     "metastases",
+     "metastasis"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The scan showed no sign of [[metastases]].",
+      "zh": "扫描没有显示任何转移迹象。"
+     },
+     {
+      "en": "Doctors found [[metastases]] in his liver.",
+      "zh": "医生在他的肝脏里发现了转移灶。"
+     }
+    ],
+    "def": "the spread of cancer to other parts of the body, or the new growths it causes",
+    "ipa": "/məˈtæstəsiːz/"
+   },
+   {
+    "id": 32,
+    "expr": "seizure",
+    "zh": "（癫痫等）发作，抽搐；没收，查获",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "seize",
+      "pos": "v.",
+      "zh": "抓住；没收",
+      "ipa": "/siːz/"
+     },
+     {
+      "w": "epilepsy",
+      "pos": "n.",
+      "zh": "癫痫",
+      "ipa": "/ˈepɪlepsi/"
+     }
+    ],
+    "m": [
+     "seizure"
+    ],
+    "note": "医学上指突然的抽搐、癫痫发作：have / suffer a seizure。它来自动词 seize（抓住；没收），所以也有“没收、查获”的意思：a drug seizure（缉获毒品）。读音 /ˈsiːʒə/。癫痫病本身是 epilepsy。",
+    "core": "seizure",
+    "forms": [
+     "seizure",
+     "seizures"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "He had a [[seizure]] and was rushed to hospital.",
+      "zh": "他癫痫发作，被紧急送进了医院。"
+     },
+     {
+      "en": "Police made a record [[seizure]] of illegal guns.",
+      "zh": "警方查获的非法枪支数量创了纪录。"
+     }
+    ],
+    "def": "a sudden attack of illness, especially one that makes the body shake; also the act of taking something by force",
+    "ipa": "/ˈsiːʒə/"
+   },
+   {
+    "id": 33,
+    "expr": "withdrawal",
+    "zh": "（毒品、药物等的）戒断反应；撤退；取款",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "withdraw",
+      "pos": "v.",
+      "zh": "撤回；取（钱）；退出",
+      "ipa": "/wɪθˈdrɔː/"
+     },
+     {
+      "w": "withdrawn",
+      "pos": "adj.",
+      "zh": "孤僻的，沉默寡言的",
+      "ipa": "/wɪθˈdrɔːn/"
+     }
+    ],
+    "m": [
+     "withdrawal"
+    ],
+    "note": "对药物、酒精、咖啡因等上瘾后突然停用，身体出现的难受反应：go through withdrawal（经历戒断）、withdrawal symptoms（戒断症状）。它还表示“撤军”和“取款”（make a withdrawal）。动词 withdraw；形容词 withdrawn（孤僻的）在上一篇学过。",
+    "core": "withdrawal",
+    "forms": [
+     "withdrawal",
+     "withdrawals",
+     "withdrawal symptoms"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Headaches are a common sign of caffeine [[withdrawal]].",
+      "zh": "头痛是咖啡因戒断的常见症状。"
+     },
+     {
+      "en": "I'd like to make a [[withdrawal]] of 200 dollars.",
+      "zh": "我想取 200 美元。"
+     }
+    ],
+    "def": "the unpleasant physical and mental effects when someone stops taking a drug they depend on",
+    "ipa": "/wɪθˈdrɔːl/"
+   },
+   {
+    "id": 34,
+    "expr": "crutch",
+    "zh": "拐杖；精神支柱，依赖的东西",
+    "pos": "n.",
+    "m": [
+     "crutch"
+    ],
+    "note": "本义是腋下拐杖，常用复数：be on crutches（拄着拐）。比喻义：过分依赖的东西，带点贬义，比如 use alcohol as a crutch（靠喝酒撑着）。手杖是 walking stick / cane。",
+    "core": "crutch",
+    "forms": [
+     "crutch",
+     "crutches"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "After the accident, he was on [[crutches]] for two months.",
+      "zh": "出事后他拄了两个月拐杖。"
+     },
+     {
+      "en": "Don't use your phone as a [[crutch]] in social situations.",
+      "zh": "社交场合别把手机当成救命稻草。"
+     }
+    ],
+    "def": "a stick that helps you walk when you are injured; something you depend on too much",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "cane",
+      "zh": "手杖",
+      "diff": "cane / walking stick 是手里拄的单根手杖；crutch 是撑在腋下或前臂的拐杖。",
+      "ex": [
+       {
+        "en": "The old man walked with a [[cane]].",
+        "zh": "那位老人拄着手杖走路。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/krʌtʃ/"
+   },
+   {
+    "id": 35,
+    "expr": "antiemetic",
+    "zh": "止吐药",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "nausea",
+      "pos": "n.",
+      "zh": "恶心，想吐",
+      "ipa": "/ˈnɔːsɪə/"
+     },
+     {
+      "w": "vomit",
+      "pos": "v.",
+      "zh": "呕吐",
+      "ipa": "/ˈvɒmɪt/"
+     }
+    ],
+    "m": [
+     "antiemetic"
+    ],
+    "note": "anti-（抗）+ emetic（催吐的）。emesis 是医学上的“呕吐”。化疗病人常吃止吐药。日常说话一般说 anti-sickness medicine 或 something for nausea。",
+    "core": "antiemetic",
+    "forms": [
+     "antiemetic",
+     "antiemetics"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The nurse gave him an [[antiemetic]] before the treatment.",
+      "zh": "治疗前护士给他吃了止吐药。"
+     },
+     {
+      "en": "This [[antiemetic]] works within half an hour.",
+      "zh": "这种止吐药半小时内就起效。"
+     }
+    ],
+    "def": "a drug that stops you feeling sick or vomiting",
+    "ipa": "/ˌæntiɪˈmetɪk/"
+   },
+   {
+    "id": 36,
+    "expr": "antitussive",
+    "zh": "镇咳药，止咳药",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "cough syrup",
+      "pos": "n.",
+      "zh": "止咳糖浆",
+      "ipa": "/ˈkɒf ˌsɪrəp/"
+     }
+    ],
+    "m": [
+     "antitussive"
+    ],
+    "note": "anti-（抗）+ tussis（拉丁语“咳嗽”）。是药品说明书里的专业词，日常说 cough medicine / cough syrup（止咳糖浆）。",
+    "core": "antitussive",
+    "forms": [
+     "antitussive",
+     "antitussives"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The doctor prescribed an [[antitussive]] for her dry cough.",
+      "zh": "医生给她干咳开了止咳药。"
+     },
+     {
+      "en": "Many cough syrups contain an [[antitussive]].",
+      "zh": "很多止咳糖浆里都含有镇咳成分。"
+     }
+    ],
+    "def": "a medicine that stops or reduces coughing",
+    "ipa": "/ˌæntɪˈtʌsɪv/"
+   },
+   {
+    "id": 37,
+    "expr": "psychiatric evaluation",
+    "zh": "精神科评估",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "psychiatrist",
+      "pos": "n.",
+      "zh": "精神科医生",
+      "ipa": "/saɪˈkaɪətrɪst/"
+     },
+     {
+      "w": "evaluate",
+      "pos": "v.",
+      "zh": "评估",
+      "ipa": "/ɪˈvæljueɪt/"
+     }
+    ],
+    "m": [
+     "psychiatric evaluation"
+    ],
+    "note": "由精神科医生做的检查，判断一个人的精神状况：undergo a psychiatric evaluation（接受精神评估）。psychiatric /ˌsaɪkiˈætrɪk/ 开头的 p 不发音。psychiatrist 是精神科医生，psychologist 是心理学家／心理咨询师。",
+    "core": "psychiatric evaluation",
+    "forms": [
+     "psychiatric evaluation",
+     "psychiatric evaluations"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The court ordered a [[psychiatric evaluation]].",
+      "zh": "法院下令做精神鉴定。"
+     },
+     {
+      "en": "She was sent to hospital for a [[psychiatric evaluation]].",
+      "zh": "她被送到医院做精神科评估。"
+     }
+    ],
+    "def": "an examination by a doctor to find out about a person's mental health",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "psychological",
+      "zh": "心理的",
+      "diff": "psychiatric 偏医学，指精神疾病和精神科；psychological 泛指心理上的：psychological pressure（心理压力）。",
+      "ex": [
+       {
+        "en": "Exams put a lot of [[psychological]] pressure on students.",
+        "zh": "考试给学生很大的心理压力。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˌsaɪkiˈætrɪk ɪˌvæljuˈeɪʃn/"
+   },
+   {
+    "id": 38,
+    "expr": "fugue state",
+    "zh": "（分离性）神游状态",
+    "pos": "n.",
+    "m": [
+     "fugue state"
+    ],
+    "note": "精神医学术语：人突然离开家和日常生活，到处游荡，有时甚至换个身份，事后对这段时间几乎完全失忆，通常由极大的压力或创伤引发。fugue /fjuːɡ/ 本来是音乐里的“赋格曲”，来自拉丁语“逃跑”。",
+    "core": "fugue state",
+    "forms": [
+     "fugue state",
+     "fugue states",
+     "fugue"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Doctors believe he was in a [[fugue state]] when he left.",
+      "zh": "医生认为他离开时处于神游状态。"
+     },
+     {
+      "en": "A [[fugue state]] can last for hours or even months.",
+      "zh": "神游状态可能持续几个小时，甚至几个月。"
+     }
+    ],
+    "def": "a rare mental condition in which a person suddenly travels away from home and forgets who they are",
+    "ipa": "/fjuːɡ steɪt/"
+   },
+   {
+    "id": 39,
+    "expr": "persecution",
+    "zh": "迫害；被迫害感",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "persecute",
+      "pos": "v.",
+      "zh": "迫害",
+      "ipa": "/ˈpɜːsɪkjuːt/"
+     }
+    ],
+    "m": [
+     "persecution"
+    ],
+    "note": "因为宗教、种族、政见等长期打压、迫害某人：religious persecution（宗教迫害）。心理学里 feelings / a sense of persecution 是“觉得自己被人针对、被人整”的感觉，严重的叫 persecution complex（被迫害妄想）。动词 persecute。别和 prosecution（起诉）搞混。",
+    "core": "persecution",
+    "forms": [
+     "persecution",
+     "persecutions"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "They fled their country to escape [[persecution]].",
+      "zh": "他们为了逃避迫害离开了祖国。"
+     },
+     {
+      "en": "He has a strong sense of [[persecution]] and trusts no one.",
+      "zh": "他总觉得有人要害他，谁都不信。"
+     }
+    ],
+    "def": "cruel or unfair treatment of people; the feeling that others are trying to harm you",
+    "cf": [
+     {
+      "rel": "cf",
+      "w": "prosecution",
+      "zh": "起诉；控方",
+      "diff": "prosecution 是法律上的起诉，pro- 开头；persecution 是迫害，per- 开头。",
+      "ex": [
+       {
+        "en": "He faces [[prosecution]] for fraud.",
+        "zh": "他因诈骗面临起诉。"
+       }
+      ]
+     }
+    ],
+    "ipa": "/ˌpɜːsɪˈkjuːʃən/"
+   },
+   {
+    "id": 40,
+    "expr": "couldn't stand to ...",
+    "zh": "受不了去做……，忍不了……",
+    "pos": "短语",
+    "m": [
+     "couldn't stand to"
+    ],
+    "note": "stand 在否定句里是“忍受”：can't stand sth / doing sth / to do sth（受不了……）。couldn't stand to spend another second ... 就是“多待一秒都受不了”。同义：can't bear (to)。",
+    "core": "can't stand to",
+    "forms": [
+     "couldn't stand to",
+     "can't stand to",
+     "can't stand",
+     "couldn't stand"
+    ],
+    "syn": [],
+    "say": "can't stand to",
+    "ex": [
+     {
+      "en": "I [[can't stand]] people who talk during films.",
+      "zh": "我受不了看电影时说话的人。"
+     },
+     {
+      "en": "She [[couldn't stand to]] watch the sad ending again.",
+      "zh": "她不忍心再看一遍那个悲伤的结局。"
+     }
+    ],
+    "def": "to dislike something so much that you cannot accept or do it",
+    "ipa": "/kɑːnt stænd tuː/"
+   },
+   {
+    "id": 41,
+    "expr": "outpatient",
+    "zh": "门诊病人",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "inpatient",
+      "pos": "n.",
+      "zh": "住院病人",
+      "ipa": "/ˈɪnpeɪʃənt/"
+     }
+    ],
+    "m": [
+     "outpatient"
+    ],
+    "note": "看完病就回家、不住院的病人；也可以作形容词：outpatient clinic（门诊部）、outpatient treatment（门诊治疗）。住院病人是 inpatient。",
+    "core": "outpatient",
+    "forms": [
+     "outpatient",
+     "outpatients"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "The surgery was done as an [[outpatient]] procedure.",
+      "zh": "这个手术是门诊做的，不用住院。"
+     },
+     {
+      "en": "He is now an [[outpatient]] and visits the clinic every week.",
+      "zh": "他现在是门诊病人，每周去一趟诊所。"
+     }
+    ],
+    "def": "a person who goes to a hospital for treatment but does not stay the night",
+    "ipa": "/ˈaʊtpeɪʃnt/"
+   },
+   {
+    "id": 42,
+    "expr": "recur",
+    "zh": "再发生，复发",
+    "pos": "v.",
+    "fam": [
+     {
+      "w": "recurrence",
+      "pos": "n.",
+      "zh": "复发，再现",
+      "ipa": "/rɪˈkʌrəns/"
+     },
+     {
+      "w": "recurring",
+      "pos": "adj.",
+      "zh": "反复出现的",
+      "ipa": "/rɪˈkɜːrɪŋ/"
+     }
+    ],
+    "m": [
+     "recur"
+    ],
+    "note": "re-（再）+ cur（跑）= 又跑回来。指问题、疾病、梦等再次出现：The pain may recur.（疼痛可能复发。）过去式双写 r：recurred。名词 recurrence，形容词 recurring（反复出现的）：a recurring dream。",
+    "core": "recur",
+    "forms": [
+     "recur",
+     "recurs",
+     "recurred",
+     "recurring"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "If the symptoms [[recur]], call your doctor.",
+      "zh": "如果症状再次出现，请给医生打电话。"
+     },
+     {
+      "en": "I have a [[recurring]] dream about missing a train.",
+      "zh": "我老是做误了火车的梦。"
+     }
+    ],
+    "def": "to happen again, especially more than once",
+    "ipa": "/rɪˈkɜː/"
+   },
+   {
+    "id": 43,
+    "expr": "practitioner",
+    "zh": "从业者，执业者（尤指医生、律师）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "practise",
+      "pos": "v.",
+      "zh": "执业；练习",
+      "ipa": "/ˈpræktɪs/"
+     }
+    ],
+    "m": [
+     "practitioner"
+    ],
+    "note": "指在某行业里实际执业的人，常见：medical practitioner（执业医生）、general practitioner = GP（全科医生、家庭医生）、legal practitioner（执业律师）。也可以指长期练某种功夫的人：a practitioner of yoga。",
+    "core": "practitioner",
+    "forms": [
+     "practitioner",
+     "practitioners"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "You should see a qualified medical [[practitioner]].",
+      "zh": "你应该去看有资质的执业医生。"
+     },
+     {
+      "en": "My GP, or general [[practitioner]], referred me to a specialist.",
+      "zh": "我的全科医生把我转给了专科医生。"
+     }
+    ],
+    "def": "someone who works in a profession, especially medicine or law",
+    "ipa": "/prækˈtɪʃənə/"
+   },
+   {
+    "id": 44,
+    "expr": "abide by",
+    "zh": "遵守，服从（规则、决定）",
+    "pos": "短语动词",
+    "fam": [
+     {
+      "w": "law-abiding",
+      "pos": "adj.",
+      "zh": "守法的",
+      "ipa": "/ˈlɔːr əˌbaɪdɪŋ/"
+     }
+    ],
+    "m": [
+     "abide by"
+    ],
+    "note": "= obey / follow，但更正式：abide by the rules / the law / the decision。law-abiding 是“守法的”。另外 can't abide sb/sth 是“受不了”，跟上面的 can't stand 意思接近。",
+    "core": "abide by",
+    "forms": [
+     "abide by",
+     "abides by",
+     "abided by",
+     "abiding by",
+     "abiding"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "All players must [[abide by]] the referee's decision.",
+      "zh": "所有球员都必须服从裁判的判罚。"
+     },
+     {
+      "en": "He's a law-[[abiding]] citizen.",
+      "zh": "他是个守法的公民。"
+     }
+    ],
+    "def": "to accept and obey a rule, law or decision",
+    "ipa": "/əˈbaɪd baɪ/"
+   },
+   {
+    "id": 45,
+    "expr": "strictures",
+    "zh": "约束，严格限制；严厉批评",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "strict",
+      "pos": "adj.",
+      "zh": "严格的",
+      "ipa": "/strɪkt/"
+     }
+    ],
+    "m": [
+     "strictures"
+    ],
+    "note": "和 strict（严格的）同源。常用复数，指必须遵守的严格规定、限制：the strictures of the law / religion。另一个意思是“严厉的批评”：strictures on the government's policy。都很正式。",
+    "core": "strictures",
+    "forms": [
+     "strictures",
+     "stricture"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Artists in the past worked under the [[strictures]] of the church.",
+      "zh": "过去的艺术家要受教会严格规定的约束。"
+     },
+     {
+      "en": "The minister ignored the [[strictures]] of his critics.",
+      "zh": "部长对批评者的严厉指责置之不理。"
+     }
+    ],
+    "def": "strict rules or limits; also strong criticism (formal)",
+    "ipa": "/ˈstrɪktʃəz/"
+   },
+   {
+    "id": 46,
+    "expr": "patient confidentiality",
+    "zh": "病人隐私保密（义务）",
+    "pos": "n.",
+    "fam": [
+     {
+      "w": "confidential",
+      "pos": "adj.",
+      "zh": "机密的，保密的",
+      "ipa": "/ˌkɒnfɪˈdenʃəl/"
+     }
+    ],
+    "m": [
+     "patient confidentiality"
+    ],
+    "note": "医生、护士、心理治疗师有义务对病人的病情保密，未经同意不能告诉别人。confidentiality 是“保密性”，形容词 confidential（机密的）。律师那边叫 attorney-client privilege。",
+    "core": "patient confidentiality",
+    "forms": [
+     "patient confidentiality",
+     "confidentiality"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Because of [[patient confidentiality]], the doctor refused to give details.",
+      "zh": "出于为病人保密，医生拒绝透露细节。"
+     },
+     {
+      "en": "Please sign this [[confidentiality]] agreement.",
+      "zh": "请签署这份保密协议。"
+     }
+    ],
+    "def": "the duty of doctors and nurses to keep patients' medical information private",
+    "ipa": "/ˈpeɪʃnt ˌkɒnfɪˌdenʃiˈæləti/"
+   },
+   {
+    "id": 47,
+    "expr": "a ways down the road",
+    "zh": "（离现在）还有很长一段时间，将来某时",
+    "pos": "习语",
+    "m": [
+     "a ways down the road"
+    ],
+    "note": "美式口语：a ways = a long way（一段距离），down the road = 将来。合起来指“还要等好一阵子才会发生”。a ways 只是口语，写正式文章时用 still some time away。单用 down the road 也常见：Five years down the road, ...（五年以后……）。",
+    "core": "a ways down the road",
+    "forms": [
+     "a ways down the road",
+     "down the road",
+     "a ways off"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Retirement is still [[a ways down the road]] for me.",
+      "zh": "对我来说退休还早着呢。"
+     },
+     {
+      "en": "We might buy a house [[down the road]], but not now.",
+      "zh": "将来我们也许会买房，但不是现在。"
+     }
+    ],
+    "def": "(US informal) a long time in the future",
+    "ipa": "/ə weɪz daʊn ðə rəʊd/"
+   },
+   {
+    "id": 48,
+    "expr": "stay hydrated",
+    "zh": "多喝水，保持身体水分充足",
+    "pos": "短语",
+    "fam": [
+     {
+      "w": "hydrate",
+      "pos": "v.",
+      "zh": "补水",
+      "ipa": "/ˈhaɪdreɪt/"
+     },
+     {
+      "w": "dehydrated",
+      "pos": "adj.",
+      "zh": "脱水的",
+      "ipa": "/ˌdiːhaɪˈdreɪtɪd/"
+     }
+    ],
+    "m": [
+     "stay hydrated"
+    ],
+    "note": "hydrated 是“含水充足的”，stay / keep hydrated 就是多补水，医生、健身教练常说。反义：dehydrated（脱水的），名词 dehydration（脱水）。",
+    "core": "stay hydrated",
+    "forms": [
+     "stay hydrated",
+     "stays hydrated",
+     "stayed hydrated",
+     "staying hydrated",
+     "keep hydrated",
+     "dehydrated"
+    ],
+    "syn": [],
+    "ex": [
+     {
+      "en": "Remember to [[stay hydrated]] when you run in hot weather.",
+      "zh": "天热跑步记得多补水。"
+     },
+     {
+      "en": "I felt dizzy because I was [[dehydrated]].",
+      "zh": "我头晕是因为脱水了。"
+     }
+    ],
+    "def": "to drink enough water so that your body does not lack it",
+    "ipa": "/steɪ haɪˈdreɪtɪd/"
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 3,
+    "ans": "tend",
+    "hint": "处理（tend to）"
+   },
+   {
+    "id": 2,
+    "i": 4,
+    "ans": "scenario",
+    "hint": "设想的情况"
+   },
+   {
+    "id": 3,
+    "i": 5,
+    "ans": "chemo",
+    "hint": "化疗（缩写）"
+   },
+   {
+    "id": 4,
+    "i": 5,
+    "ans": "indestructible",
+    "hint": "坚不可摧的"
+   },
+   {
+    "id": 5,
+    "i": 6,
+    "ans": "palsy",
+    "hint": "瘫痪（cerebral ___）"
+   },
+   {
+    "id": 6,
+    "i": 6,
+    "ans": "mention",
+    "hint": "更不用___（提到）"
+   },
+   {
+    "id": 7,
+    "i": 7,
+    "ans": "sacrilege",
+    "hint": "亵渎（神圣之物）"
+   },
+   {
+    "id": 8,
+    "i": 8,
+    "ans": "sought",
+    "hint": "寻求（seek 的过去式）"
+   },
+   {
+    "id": 9,
+    "i": 8,
+    "ans": "acquaintances",
+    "hint": "熟人（复数）"
+   },
+   {
+    "id": 10,
+    "i": 8,
+    "ans": "whereabouts",
+    "hint": "下落"
+   },
+   {
+    "id": 11,
+    "i": 9,
+    "ans": "fix",
+    "hint": "定位（get a ___ on）"
+   },
+   {
+    "id": 12,
+    "i": 10,
+    "ans": "up",
+    "hint": "在……附近（___ by）"
+   },
+   {
+    "id": 13,
+    "i": 10,
+    "ans": "fleeting",
+    "hint": "转瞬即逝的"
+   },
+   {
+    "id": 14,
+    "i": 11,
+    "ans": "rainy-day",
+    "hint": "应急（___ fund）"
+   },
+   {
+    "id": 15,
+    "i": 11,
+    "ans": "credibility",
+    "hint": "可信度"
+   },
+   {
+    "id": 16,
+    "i": 12,
+    "ans": "going",
+    "hint": "（这事）往哪儿发展"
+   },
+   {
+    "id": 17,
+    "i": 13,
+    "ans": "laugh",
+    "hint": "当面___（嘲笑）"
+   },
+   {
+    "id": 18,
+    "i": 14,
+    "ans": "ahead",
+    "hint": "操之过急（get ___ of ourselves）"
+   },
+   {
+    "id": 19,
+    "i": 15,
+    "ans": "interdiction",
+    "hint": "查缉，拦截"
+   },
+   {
+    "id": 20,
+    "i": 16,
+    "ans": "stomach",
+    "hint": "肚子（趴下：get on your ___）"
+   },
+   {
+    "id": 21,
+    "i": 17,
+    "ans": "roll",
+    "hint": "供出（___ on）"
+   },
+   {
+    "id": 22,
+    "i": 18,
+    "ans": "cause",
+    "hint": "（合理）根据（probable ___）"
+   },
+   {
+    "id": 23,
+    "i": 20,
+    "ans": "ascertained",
+    "hint": "确定（过去式）"
+   },
+   {
+    "id": 24,
+    "i": 21,
+    "ans": "lunged",
+    "hint": "猛扑（过去式）"
+   },
+   {
+    "id": 25,
+    "i": 21,
+    "ans": "yank",
+    "hint": "猛拽"
+   },
+   {
+    "id": 26,
+    "i": 23,
+    "ans": "hitchhike",
+    "hint": "搭便车"
+   },
+   {
+    "id": 27,
+    "i": 23,
+    "ans": "stranded",
+    "hint": "被困的"
+   },
+   {
+    "id": 28,
+    "i": 24,
+    "ans": "stand-up",
+    "hint": "正直可靠的（___ guy）"
+   },
+   {
+    "id": 29,
+    "i": 24,
+    "ans": "vouch",
+    "hint": "担保（___ for）"
+   },
+   {
+    "id": 30,
+    "i": 26,
+    "ans": "after",
+    "hint": "一页又一页（page ___ page）"
+   },
+   {
+    "id": 31,
+    "i": 26,
+    "ans": "metastases",
+    "hint": "转移灶（复数）"
+   },
+   {
+    "id": 32,
+    "i": 26,
+    "ans": "seizure",
+    "hint": "（癫痫）发作"
+   },
+   {
+    "id": 33,
+    "i": 27,
+    "ans": "withdrawal",
+    "hint": "戒断反应"
+   },
+   {
+    "id": 34,
+    "i": 27,
+    "ans": "crutch",
+    "hint": "拐杖；依赖"
+   },
+   {
+    "id": 35,
+    "i": 27,
+    "ans": "antiemetic",
+    "hint": "止吐药"
+   },
+   {
+    "id": 36,
+    "i": 27,
+    "ans": "antitussive",
+    "hint": "止咳药"
+   },
+   {
+    "id": 37,
+    "i": 28,
+    "ans": "psychiatric",
+    "hint": "精神科的"
+   },
+   {
+    "id": 38,
+    "i": 28,
+    "ans": "fugue",
+    "hint": "神游（___ state）"
+   },
+   {
+    "id": 39,
+    "i": 29,
+    "ans": "persecution",
+    "hint": "迫害"
+   },
+   {
+    "id": 40,
+    "i": 30,
+    "ans": "stand",
+    "hint": "忍受"
+   },
+   {
+    "id": 41,
+    "i": 31,
+    "ans": "outpatient",
+    "hint": "门诊病人"
+   },
+   {
+    "id": 42,
+    "i": 31,
+    "ans": "recur",
+    "hint": "复发"
+   },
+   {
+    "id": 43,
+    "i": 32,
+    "ans": "practitioner",
+    "hint": "从业者"
+   },
+   {
+    "id": 44,
+    "i": 32,
+    "ans": "abide",
+    "hint": "遵守（___ by）"
+   },
+   {
+    "id": 45,
+    "i": 32,
+    "ans": "strictures",
+    "hint": "严格规定（复数）"
+   },
+   {
+    "id": 46,
+    "i": 32,
+    "ans": "confidentiality",
+    "hint": "保密"
+   },
+   {
+    "id": 47,
+    "i": 33,
+    "ans": "road",
+    "hint": "将来（a ways down the ___）"
+   },
+   {
+    "id": 48,
+    "i": 34,
+    "ans": "hydrated",
+    "hint": "（身体）水分充足的"
+   }
+  ],
+  "breakdown": {
+   "en": "Then the bank reported that Diane had emptied the family's rainy-day fund, which seemed to give credibility to the theory that she had left on purpose.",
+   "points": [
+    "主干：Then the bank reported that + 宾语从句。",
+    "宾语从句用过去完成时 had emptied：取钱发生在银行报告之前。",
+    "which seemed to give credibility to ...：非限制性定语从句，which 指前面整件事（她把应急存款取光了）。",
+    "the theory that she had left on purpose：that 引导同位语从句，说明 theory 的具体内容；它和定语从句的区别是 that 在从句里不充当任何成分。"
+   ]
+  }
+ }
+}
