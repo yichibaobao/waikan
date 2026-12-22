@@ -1,0 +1,1810 @@
+{
+ "meta": {
+  "slug": "unit-3",
+  "date": "2026-12-21",
+  "deck": "Unit test 3. A farming town films its harvest, loses a battle with emus and wins a lottery, told with 102 expressions from articles 7–9.",
+  "short": "第 3 单元测试",
+  "tags": [
+   "单元测试",
+   "第 7–9 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 3 单元测试：用《Nothing Happens, Beautifully》《Outgunned by Feathers》《The Ticket You Can't Skip》三篇学过的 102 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，小镇和人物都是虚构的。",
+  "pronounce": {
+   "Kellerup": "Keller-up",
+   "1932": "nineteen thirty-two",
+   "1950s": "nineteen fifties",
+   "4,000": "four thousand"
+  },
+  "title": "Nine hours of wheat, forty emus and one lucky ticket"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Nine hours of wheat, forty emus and one lucky ticket",
+    "zh": "九个小时的麦田、四十只鸸鹋和一张幸运彩票",
+    "notes": [
+     "标题用三个名词短语并列，先吊起读者的好奇心。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "A farming town in Western Australia put its harvest on live television, and the moment the cameras started rolling, things went off script.",
+    "zh": "西澳大利亚的一个农业小镇把麦收搬上了电视直播，可摄像机一开拍，事情就不按剧本走了。",
+    "notes": [
+     "the moment ...：一……就……。",
+     "start rolling：（摄像机）开拍。",
+     "go off script：脱离剧本、不按计划进行。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "It turned out that the local emus had other plans.",
+    "zh": "结果发现，当地的鸸鹋另有打算。",
+    "notes": [
+     "It turned out that ...：结果（发现）……。",
+     "have other plans：另有打算，这里把鸸鹋拟人化。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Nobody in Kellerup expected the idea to draw an audience.",
+    "zh": "凯勒鲁普镇上谁也没想到这个点子能吸引观众。",
+    "notes": [
+     "expect sth to do：预料某事会……。",
+     "draw an audience：吸引观众。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "A regional broadcaster had asked, half-seriously, whether it could film the town's wheat harvest in full: nine hours, no presenter and no plot whatsoever.",
+    "zh": "一家地方电视台半开玩笑地问，能不能把小镇的麦收完整拍下来：九个小时，没有主持人，也完全没有情节。",
+    "notes": [
+     "had asked：过去完成时，问的事情发生在节目播出之前。",
+     "half-seriously 夹在两个逗号中间，作插入语。",
+     "no ... whatsoever：一点……都没有，whatsoever 放在名词后面加强否定。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "The farmers assumed that no one would tune in, and they were quickly proved wrong.",
+    "zh": "农民们以为没人会看，结果很快就被证明想错了。",
+    "notes": [
+     "assume that ...：以为、想当然地认为。",
+     "be proved wrong：被证明是错的。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "What came to be known as “Harvest TV” pulled in more viewers than the evening news.",
+    "zh": "这档后来被称为“麦收电视”的节目，收视人数比晚间新闻还多。",
+    "notes": [
+     "What came to be known as ...：What 引导主语从句，“后来被称为……的东西”。",
+     "pull in：吸引（观众、顾客）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Viewers, it seems, are hungry for television that asks nothing of them.",
+    "zh": "看来，观众们渴望的正是那种对他们毫无要求的电视节目。",
+    "notes": [
+     "it seems 是插入语，“看来”。",
+     "that asks nothing of them：定语从句修饰 television。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "For hours there is no action to speak of: a harvester crawls along the jagged edge of a field, trucks gather by the silo, and two men stack sacks of seed in a shed.",
+    "zh": "好几个小时都没有什么值得一提的动静：一台收割机沿着田地参差不齐的边缘慢慢爬，卡车聚在粮仓旁，两个男人在棚子里码种子袋。",
+    "notes": [
+     "no action to speak of：没有值得一提的情节。",
+     "冒号后面用三个短句列出画面里的内容。",
+     "silo：筒仓、粮仓。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Glance at the screen and you might think nothing is happening; slow down, and the small details start to grab your attention.",
+    "zh": "扫一眼屏幕，你可能觉得什么都没发生；放慢节奏，那些小细节就开始吸引你的注意力了。",
+    "notes": [
+     "两个“祈使句 + and”结构，都表示“如果……就……”。",
+     "分号连接两个对比的部分。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "There is no cliffhanger, yet many viewers find the broadcast oddly gripping.",
+    "zh": "节目里没有悬念，可很多观众却觉得它出奇地吸引人。",
+    "notes": [
+     "yet：然而，表示转折。",
+     "find + 宾语 + 形容词：觉得……很……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Some even call it restorative, much like a long walk in the country.",
+    "zh": "有些人甚至说它能让人恢复元气，就像在乡间散了一次长长的步。",
+    "notes": [
+     "call it + adj.：说它……。",
+     "much like ...：很像……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The show rewards patience: at some point, usually after lunch, the kangaroos come out to look at the machines.",
+    "zh": "这个节目会回报你的耐心：到了某个时候，一般是午饭后，袋鼠们会出来看那些机器。",
+    "notes": [
+     "reward patience：回报耐心，意思是“有耐心看下去就会有收获”。",
+     "冒号后面具体说明回报是什么。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "This year, however, the stars of the show were not kangaroos but emus.",
+    "zh": "可是今年，节目的明星不是袋鼠，而是鸸鹋。",
+    "notes": [
+     "however 插在句中，表示转折。",
+     "not A but B：不是 A 而是 B。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Every spring, the big flightless birds migrate towards the coast, and a field of ripe wheat is irresistible to them.",
+    "zh": "每年春天，这些不会飞的大鸟都会往海边迁徙，一片熟透的麦田对它们来说是无法抗拒的诱惑。",
+    "notes": [
+     "towards：朝着、向着。",
+     "be irresistible to sb：对某人来说无法抗拒。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Halfway through the broadcast, a flock of about forty pushed past a sturdy fence and began to trample the crop.",
+    "zh": "直播进行到一半时，大约四十只鸸鹋挤过一道结实的围栏，开始践踏庄稼。",
+    "notes": [
+     "Halfway through ...：进行到一半的时候。",
+     "a flock of about forty：大约四十只的一群，后面省略了 emus。",
+     "push past：挤过、推开……过去。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Someone had left a gate open and let them in, and within minutes they had devoured a whole corner of the field.",
+    "zh": "有人没关大门，把它们放了进来，几分钟之内，它们就吃光了田地的一整个角落。",
+    "notes": [
+     "leave a gate open：让门开着没关，leave + 宾语 + 形容词。",
+     "let them in：代词放在 let 和 in 中间。",
+     "had devoured：过去完成时，强调“在那之前已经吃光了”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The farmer in charge, a former soldier named Bill Hart, set out to rid his land of the birds.",
+    "zh": "负责这片地的农场主比尔·哈特以前当过兵，他着手要把这些鸟从自己的地里赶出去。",
+    "notes": [
+     "The farmer in charge：负责的那个农场主，in charge 作后置定语。",
+     "a former soldier named Bill Hart：同位语，named 是过去分词。",
+     "rid A of B：使 A 摆脱 B。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "On paper, it was a mismatch: one man on a quad bike against forty birds.",
+    "zh": "从纸面上看，这是一场实力悬殊的较量：一个人骑着四轮摩托，对付四十只鸟。",
+    "notes": [
+     "On paper：理论上、从纸面上看，暗示实际结果会相反。",
+     "quad bike：四轮摩托车、沙滩车。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "But the emus simply scattered, outran the bike over the bumpy ground and gathered again behind the shed, maddeningly close to the cameras.",
+    "zh": "可是鸸鹋们只是四散跑开，在坑坑洼洼的地面上跑得比摩托车还快，然后又在棚子后面重新聚到一起，离摄像机近得让人抓狂。",
+    "notes": [
+     "三个过去式动词并列：scattered、outran、gathered。",
+     "maddeningly close：近得让人抓狂。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Bill tried brute force, then cunning: he mounted a scarecrow on his tractor and hid behind it like a soldier preparing an ambush.",
+    "zh": "比尔先是用蛮力，然后又耍起了计谋：他在拖拉机上架了一个稻草人，躲在后面，就像一个准备打伏击的士兵。",
+    "notes": [
+     "then cunning：然后（试了）计谋，省略了 tried。",
+     "like a soldier preparing an ambush：preparing 是现在分词作后置定语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Then the tractor's gears jammed.",
+    "zh": "然后拖拉机的齿轮卡住了。",
+    "notes": [
+     "gears：齿轮、变速装置。",
+     "jam：（机器）卡住，这里是不及物动词。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Live on air, Bill admitted that he had been outgunned and withdrew to the farmhouse for a cup of tea.",
+    "zh": "在直播镜头前，比尔承认自己被比下去了，然后撤回农舍喝茶去了。",
+    "notes": [
+     "Live on air：在直播中。",
+     "had been outgunned：过去完成时被动，“已经被打败了”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The online mockery was gentle, but it was an awkward afternoon for a man who characteristically hates attention.",
+    "zh": "网上的嘲笑还算温和，但对一个一向讨厌被关注的人来说，那是个尴尬的下午。",
+    "notes": [
+     "who characteristically hates attention：定语从句，characteristically 表示“一贯地、典型地”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Viewers likened the scene to the Emu War of 1932, which pitted soldiers with machine guns against the same birds; the army had been sent at the request of farmers, and it still lost.",
+    "zh": "观众们把这一幕比作 1932 年的鸸鹋战争：那场战争让手持机枪的士兵对付同一种鸟；军队是应农民的请求派去的，结果还是输了。",
+    "notes": [
+     "liken A to B：把 A 比作 B。",
+     "pit A against B：让 A 和 B 对抗。",
+     "had been sent：过去完成时被动，派兵发生在输掉之前。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "How many birds died then is still disputed, but by most estimates the emus won.",
+    "zh": "当年死了多少只鸟至今还有争议，但按大多数人的估计，是鸸鹋赢了。",
+    "notes": [
+     "How many birds died then 是主语从句，所以谓语用单数 is。",
+     "by most estimates：按大多数估计。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "A government subsidy for new fences was promised years ago but never materialised, and Bill says that a bounty on the birds is out of the question.",
+    "zh": "政府几年前就承诺补贴修新围栏，可一直没有兑现；比尔说，悬赏捕杀这些鸟是不可能的。",
+    "notes": [
+     "was promised ... but never materialised：两个谓语共用主语 A government subsidy。",
+     "out of the question：不可能、免谈。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "One old male is said to have wandered into the same field every spring for twenty years.",
+    "zh": "据说有一只老公鸟，二十年来每年春天都会溜达进同一块地。",
+    "notes": [
+     "be said to have done：据说已经……，表示对过去的说法。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Back in town, meanwhile, the broadcast fell on the same day as the state lottery draw.",
+    "zh": "与此同时，回到镇上，这场直播正好赶上了州彩票开奖的同一天。",
+    "notes": [
+     "meanwhile：与此同时。",
+     "fall on：（日期）正好在……。",
+     "draw：这里是名词，“抽奖、开奖”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "In Kellerup, the lottery is a ritual that dates back to the 1950s, and almost every household buys into a shared ticket.",
+    "zh": "在凯勒鲁普，买彩票是一种可以追溯到 20 世纪 50 年代的习俗，几乎每户人家都会合买一张彩票。",
+    "notes": [
+     "a ritual that dates back to ...：定语从句修饰 ritual。",
+     "buy into：入股、合买。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Nobody wants to be left out: if your neighbours win, you cannot afford to have skipped it.",
+    "zh": "谁也不想被落下：要是邻居们中了奖，你可承受不起没买的后果。",
+    "notes": [
+     "be left out：被排除在外。",
+     "cannot afford to have skipped it：承受不起“错过了”的后果，have done 表示已经发生的事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "This year, forty families clubbed together, each chipping in twenty dollars, and agreed to split any prize equally.",
+    "zh": "今年，四十户人家凑钱合买，每家出二十块，并约定不管中了什么奖都平分。",
+    "notes": [
+     "each chipping in twenty dollars：独立主格结构，each 是逻辑主语。",
+     "agree to do：同意做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The odds of winning were slim, of course: a tiny fraction of one per cent.",
+    "zh": "当然，中奖的几率很小：只有百分之一的极小一部分。",
+    "notes": [
+     "The odds of doing：做某事的几率。",
+     "of course 插在句中。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The pub's television was showing the harvest when someone switched to the draw, which was being broadcast live from Perth.",
+    "zh": "酒吧的电视正在播麦收，这时有人换到了开奖节目，那是从珀斯直播的。",
+    "notes": [
+     "was showing ... when ...：过去进行时 + when，“正在……这时……”。",
+     "was being broadcast：过去进行时的被动。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "No sooner had the last number come up than the whole pub went wild.",
+    "zh": "最后一个号码刚开出来，整个酒吧就沸腾了。",
+    "notes": [
+     "No sooner had ... than ...：一……就……，No sooner 放句首要倒装。",
+     "go wild：（人群）沸腾、欣喜若狂。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "People sprayed beer, someone rubbed the ticket for luck, and within the hour a banner reading “Kellerup: in it together” hung across the main street.",
+    "zh": "人们喷起了啤酒，有人搓着彩票求好运；不到一个小时，一条写着“凯勒鲁普：同舟共济”的横幅就挂在了主街上。",
+    "notes": [
+     "三个短句并列，写出庆祝的热闹场面。",
+     "a banner reading ...：写着……的横幅，read 在这里是“写着”。",
+     "within the hour：一小时之内。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "For all the excitement, it was not the jackpot: the draw paid out about 4,000 dollars to each family.",
+    "zh": "虽然大家这么激动，其实中的并不是头奖：每户分到大约四千块。",
+    "notes": [
+     "For all ...：尽管有……。",
+     "pay out：支付（奖金）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "One farmer, who had grumbled for years that the ticket was a bad bet, could only give a rueful smile: he had dropped out in March.",
+    "zh": "有个农场主好几年来一直抱怨买彩票是一笔不划算的赌注，这次他只能苦笑：他三月份就退出了。",
+    "notes": [
+     "who had grumbled ...：非限制性定语从句，用过去完成时表示更早的事。",
+     "drop out：退出。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The pub landlord, who sells tickets as an official outlet, now boasts of having “the luckiest counter in the state”, though he admits that superstition may have played its part.",
+    "zh": "酒吧老板是彩票的官方销售点，他现在逢人就夸自己有“全州最幸运的柜台”，不过他也承认，迷信可能起了点作用。",
+    "notes": [
+     "landlord：（英澳）酒吧老板；也有“房东”的意思。",
+     "boast of doing：夸耀……。",
+     "may have done：对过去的推测，“可能已经……”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "By evening, Harvest TV had cut back to the field, where Bill's son was finishing the last rows without a break.",
+    "zh": "到了傍晚，“麦收电视”的镜头切回了田里，比尔的儿子正在一刻不停地收完最后几垄。",
+    "notes": [
+     "cut back to：（镜头）切回到。",
+     "where 引导非限制性定语从句，修饰 the field。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Thousands of viewers held on to the very last minute.",
+    "zh": "成千上万的观众一直坚持看到了最后一分钟。",
+    "notes": [
+     "hold on to：坚持、抓住不放。",
+     "the very last minute：最后的那一分钟，very 加强语气。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "For outsiders, the appeal may be hard to fathom.",
+    "zh": "对外人来说，它的魅力可能很难理解。",
+    "notes": [
+     "outsider：局外人、外人。",
+     "hard to fathom：难以理解。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "But the numbers speak for themselves, and the channel has already asked for permission to film again next year.",
+    "zh": "但数字说明了一切，电视台已经在申请明年再来拍了。",
+    "notes": [
+     "speak for themselves：不言自明，主语是复数 numbers，所以用 themselves。",
+     "ask for permission to do：请求允许做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Bill has agreed, on one condition: if the joke starts to wear thin, the cameras go home.",
+    "zh": "比尔答应了，但有个条件：要是这个笑话开始让人腻了，摄像机就得撤走。",
+    "notes": [
+     "on one condition：有一个条件。",
+     "if 条件句用一般现在时，主句 the cameras go home 也用一般现在时，语气很干脆。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "emu-war:20",
+    "m": [
+     "the moment"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "emu-war:5",
+    "m": [
+     "It turned out"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "emu-war:6",
+    "m": [
+     "had other plans"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "slow-tv:3",
+    "m": [
+     "draw"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "slow-tv:8",
+    "m": [
+     "broadcaster"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "slow-tv:18",
+    "m": [
+     "half-seriously"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "slow-tv:9",
+    "m": [
+     "in full"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "slow-tv:4",
+    "m": [
+     "plot"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "slow-tv:5",
+    "m": [
+     "whatsoever"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "slow-tv:7",
+    "m": [
+     "assumed"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "slow-tv:11",
+    "m": [
+     "tune in"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "slow-tv:21",
+    "m": [
+     "proved wrong"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "slow-tv:22",
+    "m": [
+     "came to be known"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "slow-tv:6",
+    "m": [
+     "hungry for"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "slow-tv:30",
+    "m": [
+     "asks nothing of"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "slow-tv:10",
+    "m": [
+     "to speak of"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "slow-tv:14",
+    "m": [
+     "jagged"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "slow-tv:15",
+    "m": [
+     "gather"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "slow-tv:19",
+    "m": [
+     "stack"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "slow-tv:24",
+    "m": [
+     "Glance at"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "slow-tv:26",
+    "m": [
+     "slow down"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "slow-tv:27",
+    "m": [
+     "grab your attention"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "slow-tv:29",
+    "m": [
+     "cliffhanger"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "slow-tv:39",
+    "m": [
+     "oddly"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "slow-tv:40",
+    "m": [
+     "gripping"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "slow-tv:33",
+    "m": [
+     "restorative"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "slow-tv:34",
+    "m": [
+     "much like"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "slow-tv:31",
+    "m": [
+     "rewards"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "slow-tv:32",
+    "m": [
+     "patience"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "slow-tv:12",
+    "m": [
+     "at some point"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "emu-war:2",
+    "m": [
+     "flightless"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "emu-war:10",
+    "m": [
+     "migrate"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "emu-war:11",
+    "m": [
+     "irresistible"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "emu-war:39",
+    "m": [
+     "sturdy"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "emu-war:12",
+    "m": [
+     "trample"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "emu-war:13",
+    "m": [
+     "let them in"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "emu-war:14",
+    "m": [
+     "devoured"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "emu-war:34",
+    "m": [
+     "in charge"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "emu-war:7",
+    "m": [
+     "former"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "emu-war:3",
+    "m": [
+     "set out to"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "emu-war:4",
+    "m": [
+     "rid his land of"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "emu-war:17",
+    "m": [
+     "On paper"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "emu-war:18",
+    "m": [
+     "mismatch"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "emu-war:19",
+    "m": [
+     "scattered"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "emu-war:26",
+    "m": [
+     "outran"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "emu-war:27",
+    "m": [
+     "bumpy"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "emu-war:22",
+    "m": [
+     "maddeningly"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "emu-war:37",
+    "m": [
+     "brute force"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "emu-war:25",
+    "m": [
+     "mounted"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "emu-war:23",
+    "m": [
+     "ambush"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "emu-war:24",
+    "m": [
+     "jammed"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "emu-war:1",
+    "m": [
+     "outgunned"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "emu-war:28",
+    "m": [
+     "withdrew"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "emu-war:29",
+    "m": [
+     "mockery"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "emu-war:30",
+    "m": [
+     "awkward"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "emu-war:42",
+    "m": [
+     "characteristically"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "emu-war:35",
+    "m": [
+     "likened"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "emu-war:36",
+    "m": [
+     "pitted"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "emu-war:31",
+    "m": [
+     "at the request of"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "emu-war:32",
+    "m": [
+     "disputed"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "emu-war:33",
+    "m": [
+     "estimates"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "emu-war:8",
+    "m": [
+     "subsidy"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "emu-war:9",
+    "m": [
+     "materialised"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "emu-war:38",
+    "m": [
+     "bounty"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "emu-war:40",
+    "m": [
+     "wandered"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "el-gordo:18",
+    "m": [
+     "fell on"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "el-gordo:27",
+    "m": [
+     "ritual"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "el-gordo:5",
+    "m": [
+     "dates back"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "el-gordo:19",
+    "m": [
+     "household"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "el-gordo:3",
+    "m": [
+     "buys into"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "el-gordo:4",
+    "m": [
+     "left out"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "el-gordo:1",
+    "m": [
+     "cannot afford to"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "el-gordo:2",
+    "m": [
+     "skipped"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "el-gordo:12",
+    "m": [
+     "clubbed together"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "el-gordo:16",
+    "m": [
+     "chipping in"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "el-gordo:11",
+    "m": [
+     "split"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "el-gordo:21",
+    "m": [
+     "The odds of"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "el-gordo:22",
+    "m": [
+     "slim"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "el-gordo:9",
+    "m": [
+     "fraction"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "el-gordo:6",
+    "m": [
+     "broadcast live"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "el-gordo:14",
+    "m": [
+     "come up"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "el-gordo:29",
+    "m": [
+     "sprayed"
+    ]
+   },
+   {
+    "id": 83,
+    "ref": "el-gordo:35",
+    "m": [
+     "rubbed"
+    ]
+   },
+   {
+    "id": 84,
+    "ref": "el-gordo:30",
+    "m": [
+     "banner"
+    ]
+   },
+   {
+    "id": 85,
+    "ref": "el-gordo:38",
+    "m": [
+     "in it together"
+    ]
+   },
+   {
+    "id": 86,
+    "ref": "el-gordo:36",
+    "m": [
+     "For all"
+    ]
+   },
+   {
+    "id": 87,
+    "ref": "el-gordo:37",
+    "m": [
+     "jackpot"
+    ]
+   },
+   {
+    "id": 88,
+    "ref": "el-gordo:23",
+    "m": [
+     "paid out"
+    ]
+   },
+   {
+    "id": 89,
+    "ref": "el-gordo:25",
+    "m": [
+     "grumbled"
+    ]
+   },
+   {
+    "id": 90,
+    "ref": "el-gordo:26",
+    "m": [
+     "bad bet"
+    ]
+   },
+   {
+    "id": 91,
+    "ref": "el-gordo:20",
+    "m": [
+     "rueful"
+    ]
+   },
+   {
+    "id": 92,
+    "ref": "el-gordo:34",
+    "m": [
+     "outlet"
+    ]
+   },
+   {
+    "id": 93,
+    "ref": "el-gordo:31",
+    "m": [
+     "boasts of"
+    ]
+   },
+   {
+    "id": 94,
+    "ref": "el-gordo:32",
+    "m": [
+     "superstition"
+    ]
+   },
+   {
+    "id": 95,
+    "ref": "el-gordo:33",
+    "m": [
+     "played its part"
+    ]
+   },
+   {
+    "id": 96,
+    "ref": "slow-tv:13",
+    "m": [
+     "without a break"
+    ]
+   },
+   {
+    "id": 97,
+    "ref": "slow-tv:28",
+    "m": [
+     "held on to"
+    ]
+   },
+   {
+    "id": 98,
+    "ref": "slow-tv:23",
+    "m": [
+     "appeal"
+    ]
+   },
+   {
+    "id": 99,
+    "ref": "slow-tv:37",
+    "m": [
+     "hard to fathom"
+    ]
+   },
+   {
+    "id": 100,
+    "ref": "slow-tv:38",
+    "m": [
+     "speak for themselves"
+    ]
+   },
+   {
+    "id": 101,
+    "ref": "slow-tv:25",
+    "m": [
+     "permission"
+    ]
+   },
+   {
+    "id": 102,
+    "ref": "slow-tv:20",
+    "m": [
+     "wear thin"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 1,
+    "ans": "moment",
+    "hint": "一……就……"
+   },
+   {
+    "id": 2,
+    "i": 2,
+    "ans": "turned",
+    "hint": "结果（发现）……"
+   },
+   {
+    "id": 3,
+    "i": 2,
+    "ans": "plans",
+    "hint": "另有打算"
+   },
+   {
+    "id": 4,
+    "i": 3,
+    "ans": "draw",
+    "hint": "吸引（观众、人群）"
+   },
+   {
+    "id": 5,
+    "i": 4,
+    "ans": "broadcaster",
+    "hint": "广播电视机构"
+   },
+   {
+    "id": 6,
+    "i": 4,
+    "ans": "half-seriously",
+    "hint": "半开玩笑地、半认真地"
+   },
+   {
+    "id": 7,
+    "i": 4,
+    "ans": "full",
+    "hint": "完整地、全部地"
+   },
+   {
+    "id": 8,
+    "i": 4,
+    "ans": "plot",
+    "hint": "（故事的）情节"
+   },
+   {
+    "id": 9,
+    "i": 4,
+    "ans": "whatsoever",
+    "hint": "（用于否定）丝毫、一点也"
+   },
+   {
+    "id": 10,
+    "i": 5,
+    "ans": "assumed",
+    "hint": "假定、以为"
+   },
+   {
+    "id": 11,
+    "i": 5,
+    "ans": "tune",
+    "hint": "收看、收听（节目）"
+   },
+   {
+    "id": 12,
+    "i": 5,
+    "ans": "proved",
+    "hint": "被证明是错的"
+   },
+   {
+    "id": 13,
+    "i": 6,
+    "ans": "known",
+    "hint": "后来被称为"
+   },
+   {
+    "id": 14,
+    "i": 7,
+    "ans": "hungry",
+    "hint": "渴望、渴求"
+   },
+   {
+    "id": 15,
+    "i": 7,
+    "ans": "nothing",
+    "hint": "对……毫无要求"
+   },
+   {
+    "id": 16,
+    "i": 8,
+    "ans": "speak",
+    "hint": "值得一提的"
+   },
+   {
+    "id": 17,
+    "i": 8,
+    "ans": "jagged",
+    "hint": "参差不齐的、锯齿状的"
+   },
+   {
+    "id": 18,
+    "i": 8,
+    "ans": "gather",
+    "hint": "聚集、集合"
+   },
+   {
+    "id": 19,
+    "i": 8,
+    "ans": "stack",
+    "hint": "堆放、码放"
+   },
+   {
+    "id": 20,
+    "i": 9,
+    "ans": "Glance",
+    "hint": "瞥一眼、扫一眼"
+   },
+   {
+    "id": 21,
+    "i": 9,
+    "ans": "slow",
+    "hint": "放慢、慢下来"
+   },
+   {
+    "id": 22,
+    "i": 9,
+    "ans": "attention",
+    "hint": "抓住注意力、吸引眼球"
+   },
+   {
+    "id": 23,
+    "i": 10,
+    "ans": "cliffhanger",
+    "hint": "悬念结尾"
+   },
+   {
+    "id": 24,
+    "i": 10,
+    "ans": "oddly",
+    "hint": "奇怪地、出奇地"
+   },
+   {
+    "id": 25,
+    "i": 10,
+    "ans": "gripping",
+    "hint": "扣人心弦的、引人入胜的"
+   },
+   {
+    "id": 26,
+    "i": 11,
+    "ans": "restorative",
+    "hint": "能恢复体力（精神）的"
+   },
+   {
+    "id": 27,
+    "i": 11,
+    "ans": "much",
+    "hint": "很像、和……差不多"
+   },
+   {
+    "id": 28,
+    "i": 12,
+    "ans": "rewards",
+    "hint": "用 B 回报 A"
+   },
+   {
+    "id": 29,
+    "i": 12,
+    "ans": "patience",
+    "hint": "耐心"
+   },
+   {
+    "id": 30,
+    "i": 12,
+    "ans": "point",
+    "hint": "在某个时候"
+   },
+   {
+    "id": 31,
+    "i": 14,
+    "ans": "flightless",
+    "hint": "不会飞的"
+   },
+   {
+    "id": 32,
+    "i": 14,
+    "ans": "migrate",
+    "hint": "迁徙、移居"
+   },
+   {
+    "id": 33,
+    "i": 14,
+    "ans": "irresistible",
+    "hint": "无法抗拒的、极有诱惑力的"
+   },
+   {
+    "id": 34,
+    "i": 15,
+    "ans": "sturdy",
+    "hint": "结实的、坚固的"
+   },
+   {
+    "id": 35,
+    "i": 15,
+    "ans": "trample",
+    "hint": "践踏、踩坏"
+   },
+   {
+    "id": 36,
+    "i": 16,
+    "ans": "let",
+    "hint": "让……进来"
+   },
+   {
+    "id": 37,
+    "i": 16,
+    "ans": "devoured",
+    "hint": "狼吞虎咽地吃光"
+   },
+   {
+    "id": 38,
+    "i": 17,
+    "ans": "charge",
+    "hint": "负责、主管"
+   },
+   {
+    "id": 39,
+    "i": 17,
+    "ans": "former",
+    "hint": "以前的、前任的"
+   },
+   {
+    "id": 40,
+    "i": 17,
+    "ans": "set",
+    "hint": "着手、开始（做某事）"
+   },
+   {
+    "id": 41,
+    "i": 17,
+    "ans": "rid",
+    "hint": "使 A 摆脱 B、清除"
+   },
+   {
+    "id": 42,
+    "i": 18,
+    "ans": "paper",
+    "hint": "从纸面上看、理论上"
+   },
+   {
+    "id": 43,
+    "i": 18,
+    "ans": "mismatch",
+    "hint": "不相配"
+   },
+   {
+    "id": 44,
+    "i": 19,
+    "ans": "scattered",
+    "hint": "（使）四散、撒"
+   },
+   {
+    "id": 45,
+    "i": 19,
+    "ans": "outran",
+    "hint": "跑得比……快"
+   },
+   {
+    "id": 46,
+    "i": 19,
+    "ans": "bumpy",
+    "hint": "颠簸的、坑坑洼洼的"
+   },
+   {
+    "id": 47,
+    "i": 19,
+    "ans": "maddeningly",
+    "hint": "令人恼火地、让人抓狂地"
+   },
+   {
+    "id": 48,
+    "i": 20,
+    "ans": "brute",
+    "hint": "蛮力、暴力手段"
+   },
+   {
+    "id": 49,
+    "i": 20,
+    "ans": "mounted",
+    "hint": "安装、架设"
+   },
+   {
+    "id": 50,
+    "i": 20,
+    "ans": "ambush",
+    "hint": "伏击、埋伏"
+   },
+   {
+    "id": 51,
+    "i": 21,
+    "ans": "jammed",
+    "hint": "（机器）卡住"
+   },
+   {
+    "id": 52,
+    "i": 22,
+    "ans": "outgunned",
+    "hint": "火力不如对方"
+   },
+   {
+    "id": 53,
+    "i": 22,
+    "ans": "withdrew",
+    "hint": "撤回、撤退"
+   },
+   {
+    "id": 54,
+    "i": 23,
+    "ans": "mockery",
+    "hint": "嘲笑、嘲弄"
+   },
+   {
+    "id": 55,
+    "i": 23,
+    "ans": "awkward",
+    "hint": "尴尬的、令人难堪的"
+   },
+   {
+    "id": 56,
+    "i": 23,
+    "ans": "characteristically",
+    "hint": "一贯地、典型地"
+   },
+   {
+    "id": 57,
+    "i": 24,
+    "ans": "likened",
+    "hint": "把 A 比作 B"
+   },
+   {
+    "id": 58,
+    "i": 24,
+    "ans": "pitted",
+    "hint": "使 A 与 B 对抗"
+   },
+   {
+    "id": 59,
+    "i": 24,
+    "ans": "request",
+    "hint": "应某人的要求"
+   },
+   {
+    "id": 60,
+    "i": 25,
+    "ans": "disputed",
+    "hint": "有争议的、受到质疑的"
+   },
+   {
+    "id": 61,
+    "i": 25,
+    "ans": "estimates",
+    "hint": "按……估计"
+   },
+   {
+    "id": 62,
+    "i": 26,
+    "ans": "subsidy",
+    "hint": "补贴、补助金"
+   },
+   {
+    "id": 63,
+    "i": 26,
+    "ans": "materialised",
+    "hint": "实现、成为现实"
+   },
+   {
+    "id": 64,
+    "i": 26,
+    "ans": "bounty",
+    "hint": "赏金、悬赏"
+   },
+   {
+    "id": 65,
+    "i": 27,
+    "ans": "wandered",
+    "hint": "闲逛、漫步"
+   },
+   {
+    "id": 66,
+    "i": 28,
+    "ans": "fell",
+    "hint": "落在……身上"
+   },
+   {
+    "id": 67,
+    "i": 29,
+    "ans": "ritual",
+    "hint": "仪式、例行习惯"
+   },
+   {
+    "id": 68,
+    "i": 29,
+    "ans": "dates",
+    "hint": "追溯到、始于"
+   },
+   {
+    "id": 69,
+    "i": 29,
+    "ans": "household",
+    "hint": "一户人家、家庭"
+   },
+   {
+    "id": 70,
+    "i": 29,
+    "ans": "buys",
+    "hint": "入股、合买"
+   },
+   {
+    "id": 71,
+    "i": 30,
+    "ans": "left",
+    "hint": "被排除在外、被冷落"
+   },
+   {
+    "id": 72,
+    "i": 30,
+    "ans": "cannot",
+    "hint": "承担不起（做某事的后果）"
+   },
+   {
+    "id": 73,
+    "i": 30,
+    "ans": "skipped",
+    "hint": "跳过、不参加"
+   },
+   {
+    "id": 74,
+    "i": 31,
+    "ans": "together",
+    "hint": "凑钱、集资（一起买）"
+   },
+   {
+    "id": 75,
+    "i": 31,
+    "ans": "chipping",
+    "hint": "凑份子、出一份钱"
+   },
+   {
+    "id": 76,
+    "i": 31,
+    "ans": "split",
+    "hint": "分摊"
+   },
+   {
+    "id": 77,
+    "i": 32,
+    "ans": "odds",
+    "hint": "……的可能性、几率"
+   },
+   {
+    "id": 78,
+    "i": 32,
+    "ans": "slim",
+    "hint": "（机会）小的"
+   },
+   {
+    "id": 79,
+    "i": 32,
+    "ans": "fraction",
+    "hint": "一小部分"
+   },
+   {
+    "id": 80,
+    "i": 33,
+    "ans": "broadcast",
+    "hint": "广播、播出"
+   },
+   {
+    "id": 81,
+    "i": 34,
+    "ans": "come",
+    "hint": "（号码）被抽中"
+   },
+   {
+    "id": 82,
+    "i": 35,
+    "ans": "sprayed",
+    "hint": "喷、喷洒"
+   },
+   {
+    "id": 83,
+    "i": 35,
+    "ans": "rubbed",
+    "hint": "擦、搓、蹭"
+   },
+   {
+    "id": 84,
+    "i": 35,
+    "ans": "banner",
+    "hint": "横幅、旗帜"
+   },
+   {
+    "id": 85,
+    "i": 35,
+    "ans": "together",
+    "hint": "同舟共济、一起面对"
+   },
+   {
+    "id": 86,
+    "i": 36,
+    "ans": "all",
+    "hint": "尽管（有）"
+   },
+   {
+    "id": 87,
+    "i": 36,
+    "ans": "jackpot",
+    "hint": "头奖、巨额奖金"
+   },
+   {
+    "id": 88,
+    "i": 36,
+    "ans": "paid",
+    "hint": "（大笔）支付、赔付"
+   },
+   {
+    "id": 89,
+    "i": 37,
+    "ans": "grumbled",
+    "hint": "抱怨、发牢骚"
+   },
+   {
+    "id": 90,
+    "i": 37,
+    "ans": "bet",
+    "hint": "赌注、打赌"
+   },
+   {
+    "id": 91,
+    "i": 37,
+    "ans": "rueful",
+    "hint": "懊悔的、带点遗憾的"
+   },
+   {
+    "id": 92,
+    "i": 38,
+    "ans": "outlet",
+    "hint": "销售点、门店"
+   },
+   {
+    "id": 93,
+    "i": 38,
+    "ans": "boasts",
+    "hint": "夸耀、吹嘘"
+   },
+   {
+    "id": 94,
+    "i": 38,
+    "ans": "superstition",
+    "hint": "迷信"
+   },
+   {
+    "id": 95,
+    "i": 38,
+    "ans": "played",
+    "hint": "起作用、尽一份力"
+   },
+   {
+    "id": 96,
+    "i": 39,
+    "ans": "without",
+    "hint": "不间断地、不休息地"
+   },
+   {
+    "id": 97,
+    "i": 40,
+    "ans": "held",
+    "hint": "紧紧抓住"
+   },
+   {
+    "id": 98,
+    "i": 41,
+    "ans": "appeal",
+    "hint": "吸引力、魅力"
+   },
+   {
+    "id": 99,
+    "i": 41,
+    "ans": "fathom",
+    "hint": "难以理解"
+   },
+   {
+    "id": 100,
+    "i": 42,
+    "ans": "themselves",
+    "hint": "不言自明、说明一切"
+   },
+   {
+    "id": 101,
+    "i": 42,
+    "ans": "permission",
+    "hint": "许可、准许"
+   },
+   {
+    "id": 102,
+    "i": 43,
+    "ans": "wear",
+    "hint": "（新鲜感、耐心）渐渐消失"
+   }
+  ],
+  "breakdown": {
+   "en": "Viewers likened the scene to the Emu War of 1932, which pitted soldiers with machine guns against the same birds; the army had been sent at the request of farmers, and it still lost.",
+   "points": [
+    "主干：Viewers likened the scene to the Emu War of 1932。",
+    "which pitted soldiers with machine guns against the same birds：非限制性定语从句，补充说明 Emu War；pit A against B = 让 A 和 B 对抗。",
+    "分号后面是另一个独立分句：the army had been sent at the request of farmers, and it still lost。",
+    "had been sent 是过去完成时的被动：派兵在先，输掉在后；and it still lost 的 still 表示“即便如此还是”。"
+   ]
+  }
+ }
+}

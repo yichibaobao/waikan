@@ -1,0 +1,1719 @@
+{
+ "meta": {
+  "slug": "unit-6",
+  "date": "2026-12-21",
+  "deck": "Unit test 6. A monkey steals a grandmother's handbag in a Thai temple town, told with 92 expressions from articles 16–18.",
+  "short": "第 6 单元测试",
+  "tags": [
+   "单元测试",
+   "第 16–18 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 6 单元测试：用《Monkey Business》《Breaking Bad S2E2》《Four Days Gone》三篇学过的 92 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，人物是虚构的。",
+  "pronounce": {
+   "38-degree": "thirty-eight degree",
+   "71-year-old": "seventy-one-year-old",
+   "tuk-tuk": "took-took"
+  },
+  "title": "Monkey business: how one stolen handbag turned a holiday upside down"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Monkey business: how one stolen handbag turned a holiday upside down",
+    "zh": "猴子捣乱：一个被抢的手提包如何把一次度假搅得天翻地覆",
+    "notes": [
+     "Monkey business：胡闹、捣鬼，这里用的是字面意思，真的是猴子在捣乱。",
+     "turn sth upside down：把……弄得天翻地覆。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "In a Thai temple town famous for its rowdy monkeys, an American grandmother went missing for six hours.",
+    "zh": "在泰国一个以吵闹的猴子出名的寺庙小镇，一位美国老奶奶失踪了六个小时。",
+    "notes": [
+     "famous for ...：以……出名，形容词短语修饰 town。",
+     "go missing：失踪。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "Her son spent the afternoon fearing the worst.",
+    "zh": "她儿子整个下午都在往最坏的方向想。",
+    "notes": [
+     "spend time doing：花时间做某事。",
+     "fear the worst：担心最坏的情况。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Margaret Cole, a 71-year-old retired nurse from Ohio, had been warned about the macaques.",
+    "zh": "玛格丽特·科尔是俄亥俄州一位 71 岁的退休护士，她早就被提醒过要当心这些猕猴。",
+    "notes": [
+     "a 71-year-old retired nurse from Ohio：同位语。",
+     "had been warned：过去完成时被动，出事前就被提醒过。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Her guidebook called the old town a no-go zone for anyone carrying food, and said the monkeys would snatch anything that looked interesting.",
+    "zh": "她的旅游指南说，对带着吃的人来说，老城区就是个禁区，还说猴子会把任何看起来有意思的东西一把抢走。",
+    "notes": [
+     "call A B：把 A 称作 B。",
+     "anyone carrying food：现在分词短语修饰 anyone。",
+     "would：转述里的 will。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "She did not think the warning applied to her: after forty years on hospital wards, she had always felt indestructible.",
+    "zh": "她觉得这个提醒跟自己没关系：在医院病房干了四十年，她一直觉得自己是打不倒的。",
+    "notes": [
+     "apply to sb：适用于某人。",
+     "hospital ward：医院病房。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Ten minutes after she arrived, a young male clambered down a lamp post, lunged at her and yanked it away: her handbag.",
+    "zh": "她到了才十分钟，一只年轻的公猴就顺着路灯杆爬下来，猛地朝她一扑，一把把东西拽走了：她的手提包。",
+    "notes": [
+     "三个动词 clambered、lunged、yanked 写出连贯的动作。",
+     "冒号后面揭晓 it 指的是什么，制造一点悬念。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Inside were her phone, her passport, her credit cards and a week's supply of heart pills.",
+    "zh": "包里有她的手机、护照、信用卡，还有一个星期的心脏病药。",
+    "notes": [
+     "Inside were ...：地点状语提前，主谓倒装，强调包里的东西。",
+     "a week's supply of ...：一个星期的用量。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "The monkey scurried onto a roof, where the rest of its troop began to squabble over the bag.",
+    "zh": "那只猴子飞快地窜上屋顶，猴群里的其他猴子开始为这个包吵起来。",
+    "notes": [
+     "where 引导非限制性定语从句，修饰 roof。",
+     "squabble over sth：为某事争吵。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "A shopkeeper hurled a banana to lure them down, which only sent the monkeys racing further along the rooftops.",
+    "zh": "一个店主扔了一根香蕉想把它们引下来，结果只是把猴子们吓得沿着屋顶跑得更远了。",
+    "notes": [
+     "to lure them down：不定式表目的。",
+     "which 指前面整件事。",
+     "send sb doing：使某人（突然）做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Margaret, who couldn't stand to lose sight of her pills, set off after them.",
+    "zh": "玛格丽特受不了看着自己的药就这么没了，就追了上去。",
+    "notes": [
+     "lose sight of：看不见、失去……的踪影。",
+     "set off after sb：出发去追某人。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Her son, Daniel, had gone to buy water at a shop up by the station.",
+    "zh": "她儿子丹尼尔当时去车站那边的一家店买水了。",
+    "notes": [
+     "had gone：过去完成时，事情发生时他已经走开了。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "When he came back, his mother was gone, and the worst-case scenario began to play out in his head.",
+    "zh": "等他回来，母亲已经不见了，最坏的情况开始在他脑子里一幕幕上演。",
+    "notes": [
+     "was gone：不见了，gone 在这里是形容词。",
+     "play out：（情景）上演。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "She was perfectly lucid, he told the police, but she was on new medication, and he was worried about a drug interaction in the heat.",
+    "zh": "他告诉警察，她头脑完全清醒，可她在吃新药，他担心天这么热，药物之间会起相互作用。",
+    "notes": [
+     "he told the police 是插入语。",
+     "be on medication：在吃药。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "“She could have wandered off and fainted somewhere,” he said.",
+    "zh": "“她可能自己走开了，然后在什么地方晕倒了，”他说。",
+    "notes": [
+     "could have done：对过去的推测，“可能已经……”。",
+     "wander off：走开、走失。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "When the officers asked for a distinguishing feature, he mentioned a mole on her chin, aware that he was grasping at straws.",
+    "zh": "警察问她有什么明显特征，他提到她下巴上有颗痣，自己也知道这有点病急乱投医。",
+    "notes": [
+     "ask for sth：要求提供某物。",
+     "aware that ...：形容词短语作状语，“他意识到……”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The police were forthright: in a town full of tourists, her whereabouts could be almost anywhere.",
+    "zh": "警察说得很直白：在一个满是游客的小镇上，她可能在任何地方。",
+    "notes": [
+     "a town full of tourists：满是游客的小镇，形容词短语作后置定语。",
+     "could be almost anywhere：几乎可能在任何地方。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "They sought help from local hospitals, called her credit card provider and tried to get a fix on her phone, but the phone was on a roof.",
+    "zh": "他们向当地医院求助，打电话给她的信用卡公司，还想给她的手机定位，可手机在屋顶上。",
+    "notes": [
+     "三个动词 sought、called、tried 并列。",
+     "but the phone was on a roof：一句话点出定位手机没用，有点幽默。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "A café camera caught a fleeting image of a woman in a sun hat hurrying past, which seemed to give credibility to Daniel's theory that she was chasing the monkeys.",
+    "zh": "一家咖啡馆的摄像头拍到一个戴遮阳帽的女人匆匆走过的画面，一闪而过，这似乎让丹尼尔“她在追猴子”的猜测更可信了。",
+    "notes": [
+     "a woman in a sun hat hurrying past：hurrying past 是现在分词作后置定语。",
+     "which 指前面整件事。",
+     "theory that ...：同位语从句。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "An off-duty officer, who was not there in an official capacity, offered to do him a solid and search the old temple from top to bottom.",
+    "zh": "一个不当班的警察（他并不是以官方身份在场）主动说要帮他个忙，把老寺庙从上到下彻底搜一遍。",
+    "notes": [
+     "off-duty：不当班的。",
+     "offered to do A and do B：两个不定式共用 offered to。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "“Let's not get ahead of ourselves,” he said. “Tourists get lost here every day.”",
+    "zh": "“我们先别急着下结论，”他说，“这里每天都有游客走丢。”",
+    "notes": [
+     "Let's not ...：我们先别……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Margaret, meanwhile, had followed the troop deep into the sprawling temple grounds.",
+    "zh": "与此同时，玛格丽特已经跟着猴群走进了占地广阔的寺庙深处。",
+    "notes": [
+     "meanwhile：与此同时。",
+     "had followed：过去完成时，在儿子找她的时候她已经走远了。",
+     "deep into：深入到……里。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "She found her bag in a cramped alley, stripped bare: the monkeys had eaten her snacks and thrown everything else away.",
+    "zh": "她在一条窄窄的小巷里找到了包，里面已经被掏空了：猴子吃掉了她的零食，把其他东西都扔了。",
+    "notes": [
+     "stripped bare：过去分词短语补充说明包的状态。",
+     "had eaten ... and thrown ...：两个过去完成时并列，共用 had。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Her passport lay in a puddle, and her pills were scattered in the dust.",
+    "zh": "她的护照躺在一个水坑里，药片撒在土里。",
+    "notes": [
+     "lay 是 lie（躺、平放）的过去式。",
+     "be scattered：被撒得到处都是。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "A tuk-tuk driver, a real stand-up guy, helped her pick them up, but by then she felt dizzy and agitated.",
+    "zh": "一个嘟嘟车司机是个真正靠得住的人，他帮她把东西捡了起来，可那时她已经觉得头晕，心里也很慌。",
+    "notes": [
+     "a real stand-up guy：同位语，补充说明司机。",
+     "help sb do：帮某人做某事。",
+     "by then：到那时。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "On account of the 38-degree heat, she was exhausted: she had walked for three hours without water, not to mention lunch.",
+    "zh": "因为气温高达 38 度，她已经筋疲力尽了：她走了三个小时没喝一口水，更别说吃午饭了。",
+    "notes": [
+     "On account of：由于。",
+     "冒号后面解释她为什么筋疲力尽。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The driver would not hear of her trying to hitchhike back to the station, and drove her to a small clinic instead.",
+    "zh": "司机说什么也不让她自己搭便车回车站，而是把她送到了一家小诊所。",
+    "notes": [
+     "would not hear of sth：说什么也不同意。",
+     "her trying to ...：动名词复合结构，her 是 trying 的逻辑主语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The nurses there knew him well and were happy to vouch for him.",
+    "zh": "那里的护士跟他很熟，很乐意为他担保。",
+    "notes": [
+     "be happy to do：乐意做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The doctor, a careful practitioner, checked her heart and asked whether she had ever had a seizure.",
+    "zh": "医生是个很细心的执业医生，他检查了她的心脏，还问她以前有没有癫痫发作过。",
+    "notes": [
+     "a careful practitioner：同位语。",
+     "whether 引导宾语从句，had had 是过去完成时。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The upshot was simple: she was dehydrated and needed rest, fluids and a phone.",
+    "zh": "结论很简单：她脱水了，需要休息、补液，还需要一部手机。",
+    "notes": [
+     "The upshot was ...：结果是……。",
+     "fluids：（医学）液体，这里指补液、多喝水。",
+     "and a phone：最后一项是幽默的补充。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Because of patient confidentiality, the clinic could not call her son without her permission, which she gave at once.",
+    "zh": "出于为病人保密的规定，诊所不经她同意不能给她儿子打电话，而她马上就同意了。",
+    "notes": [
+     "without her permission：没有她的允许。",
+     "which 指 permission。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The bill came to a few hundred bucks, which she paid out of her rainy-day fund.",
+    "zh": "账单一共几百块，她用自己的应急存款付了。",
+    "notes": [
+     "come to：（总数）达到。",
+     "pay out of ...：从……里付钱。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "When Daniel arrived, he found a nurse tending to a scratch on his mother's arm while another plied her with cold drinks.",
+    "zh": "丹尼尔赶到时，看到一个护士正在处理他母亲胳膊上的一道划伤，另一个护士不停地给她递冷饮。",
+    "notes": [
+     "find sb doing：发现某人正在做某事。",
+     "while another ...：another 后面省略了 nurse。",
+     "ply sb with sth：不停地给某人（食物、饮料）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "“Where were you?” he asked. “Chasing my pills,” she said. “What sense would there be in leaving them to a monkey?”",
+    "zh": "“你去哪儿了？”他问。“追我的药去了，”她说，“把药留给猴子有什么意义？”",
+    "notes": [
+     "Chasing my pills：省略了 I was。",
+     "What sense would there be in doing ...?：做……有什么意义？反问句。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "To Daniel, still shaken, the whole afternoon was bewildering, and he admitted he had pictured her in a morgue.",
+    "zh": "丹尼尔还惊魂未定，对他来说，整个下午都让人摸不着头脑；他承认自己当时都想象她在停尸房里了。",
+    "notes": [
+     "still shaken：形容词短语，补充说明丹尼尔的状态。",
+     "picture sb in ...：想象某人在……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "She laughed in his face, and he has decided never to bring it up again.",
+    "zh": "她当着他的面哈哈大笑，他决定以后再也不提这件事了。",
+    "notes": [
+     "laugh in sb's face：当面嘲笑某人。",
+     "bring it up：提起这件事，代词 it 放在 bring 和 up 中间。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The doctor wants her to come back as an outpatient if the dizziness recurs, and to abide by one rule for the rest of the trip: stay hydrated.",
+    "zh": "医生让她如果再头晕就回来看门诊，而且在剩下的旅程里要遵守一条规矩：多喝水。",
+    "notes": [
+     "want sb to do A and to do B：两个不定式并列。",
+     "if 从句用一般现在时 recurs，表示将来可能发生的情况。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "None of this struck the people of the town as unusual.",
+    "zh": "这一切在小镇居民看来都没什么稀奇的。",
+    "notes": [
+     "strike sb as ...：给某人……的印象，struck 是过去式。",
+     "None of this：这一切都不……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The monkeys took to living in the old town long ago, and their numbers have swollen to several thousand.",
+    "zh": "猴子们很久以前就在老城区住下了，数量已经涨到了好几千只。",
+    "notes": [
+     "take to doing：开始（习惯性地）做某事。",
+     "swell 的过去分词是 swollen。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Every November, the town lays on a lavish banquet of fruit for them, and they gorge themselves on the choicest morsels.",
+    "zh": "每年十一月，小镇都会为它们摆一场丰盛的水果宴，猴子们大吃特吃最好的那些东西。",
+    "notes": [
+     "lay on：提供、安排（食物、活动）。",
+     "gorge oneself on ...：狼吞虎咽地吃……。",
+     "the choicest morsels：最上等的小块食物。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The rest of the year, relations are rarely cordial: the unruly animals jostle for scraps and clash with shopkeepers, and several businesses have shuttered for good.",
+    "zh": "一年中的其他时候，人和猴子的关系很少是友好的：这些不守规矩的动物抢食残羹剩饭，跟店主们发生冲突，已经有好几家店永久关门了。",
+    "notes": [
+     "relations：（人和动物之间的）关系。",
+     "jostle for sth：争抢某物。",
+     "for good：永久地。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Officials have dreamed up plan after plan, from sterilisation to curbing street feeding and rounding up the worst offenders, with mixed results.",
+    "zh": "官员们想出了一个又一个计划，从绝育到限制街头投喂，再到把最捣乱的猴子抓起来，效果好坏参半。",
+    "notes": [
+     "plan after plan：一个又一个计划。",
+     "from A to B and C：列举办法。",
+     "the worst offenders：最严重的“违规者”，这里指最捣乱的猴子。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Hundreds now live confined in a purpose-built enclosure outside the town, though some residents fret that it is too small.",
+    "zh": "现在有好几百只被关在城外一个专门建造的围场里，不过有些居民担心那里太小了。",
+    "notes": [
+     "live confined in ...：被关在……里生活，confined 补充说明状态。",
+     "fret that ...：担心……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "By and large, people put up with the animals, but a few would rather evict the pests altogether and call the yearly banquet a foolish indulgence.",
+    "zh": "总的来说，人们都能忍受这些猴子，但也有少数人宁可把这些害兽彻底赶走，还说一年一度的宴席是愚蠢的纵容。",
+    "notes": [
+     "put up with：忍受。",
+     "would rather do：宁愿做……。",
+     "call A B：把 A 称作 B。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "When Daniel asked a shopkeeper why nobody did more, she retorted that the monkeys were here first.",
+    "zh": "丹尼尔问一个店主为什么没人多做点什么，她回嘴说，是猴子先来的。",
+    "notes": [
+     "why nobody did more：宾语从句用陈述语序。",
+     "retort that ...：反驳说……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Even Margaret's long afternoon has not dampened her affection for them.",
+    "zh": "就连那个漫长的下午，也没有让玛格丽特对猴子的喜爱减少半分。",
+    "notes": [
+     "dampen：使（热情、感情）减弱。",
+     "affection for sb：对某人的喜爱。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "“They're not bad,” she says. “They're just lousy at sharing.”",
+    "zh": "“它们不坏，”她说，“只是特别不会分享而已。”",
+    "notes": [
+     "be lousy at sth：很不擅长某事（口语）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Next time, she says, she will bring a bag laden with bananas, as a peace offering.",
+    "zh": "她说下次她要带一袋满满的香蕉来，当作求和的礼物。",
+    "notes": [
+     "a bag laden with bananas：装满香蕉的袋子。",
+     "peace offering：求和的礼物、和解的表示。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "lopburi-monkeys:1",
+    "m": [
+     "Monkey business"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "lopburi-monkeys:3",
+    "m": [
+     "rowdy"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "lopburi-monkeys:6",
+    "m": [
+     "macaques"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "lopburi-monkeys:25",
+    "m": [
+     "no-go zone"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "lopburi-monkeys:15",
+    "m": [
+     "snatch"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "missing-librarian:4",
+    "m": [
+     "indestructible"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "lopburi-monkeys:22",
+    "m": [
+     "clambered"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "missing-librarian:24",
+    "m": [
+     "lunged"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "missing-librarian:25",
+    "m": [
+     "yanked it away"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "lopburi-monkeys:24",
+    "m": [
+     "scurried"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "lopburi-monkeys:21",
+    "m": [
+     "troop"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "lopburi-monkeys:11",
+    "m": [
+     "squabble"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "lopburi-monkeys:10",
+    "m": [
+     "hurled"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "lopburi-monkeys:17",
+    "m": [
+     "lure"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "lopburi-monkeys:46",
+    "m": [
+     "sent the monkeys racing"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "missing-librarian:40",
+    "m": [
+     "couldn't stand to"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "missing-librarian:12",
+    "m": [
+     "up by"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "missing-librarian:2",
+    "m": [
+     "worst-case scenario"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "breaking-bad-s2e2:10",
+    "m": [
+     "lucid"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "breaking-bad-s2e2:4",
+    "m": [
+     "drug interaction"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "breaking-bad-s2e2:5",
+    "m": [
+     "wandered off"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "breaking-bad-s2e2:2",
+    "m": [
+     "distinguishing feature"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "breaking-bad-s2e2:3",
+    "m": [
+     "mole"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "breaking-bad-s2e2:1",
+    "m": [
+     "grasping at straws"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "breaking-bad-s2e2:26",
+    "m": [
+     "forthright"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "missing-librarian:10",
+    "m": [
+     "whereabouts"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "missing-librarian:8",
+    "m": [
+     "sought"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "breaking-bad-s2e2:13",
+    "m": [
+     "credit card provider"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "missing-librarian:11",
+    "m": [
+     "get a fix on"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "missing-librarian:13",
+    "m": [
+     "fleeting image"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "missing-librarian:15",
+    "m": [
+     "give credibility to"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "breaking-bad-s2e2:25",
+    "m": [
+     "in an official capacity"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "breaking-bad-s2e2:45",
+    "m": [
+     "do him a solid"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "breaking-bad-s2e2:20",
+    "m": [
+     "from top to bottom"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "missing-librarian:18",
+    "m": [
+     "get ahead of ourselves"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "lopburi-monkeys:8",
+    "m": [
+     "sprawling"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "lopburi-monkeys:34",
+    "m": [
+     "cramped"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "lopburi-monkeys:41",
+    "m": [
+     "stripped bare"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "missing-librarian:28",
+    "m": [
+     "stand-up guy"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "breaking-bad-s2e2:8",
+    "m": [
+     "agitated"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "breaking-bad-s2e2:6",
+    "m": [
+     "On account of"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "missing-librarian:6",
+    "m": [
+     "not to mention"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "missing-librarian:26",
+    "m": [
+     "hitchhike"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "missing-librarian:29",
+    "m": [
+     "vouch for"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "missing-librarian:43",
+    "m": [
+     "practitioner"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "missing-librarian:32",
+    "m": [
+     "seizure"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "breaking-bad-s2e2:19",
+    "m": [
+     "upshot"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "missing-librarian:46",
+    "m": [
+     "patient confidentiality"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "breaking-bad-s2e2:35",
+    "m": [
+     "bucks"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "missing-librarian:14",
+    "m": [
+     "rainy-day fund"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "missing-librarian:1",
+    "m": [
+     "tending to"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "lopburi-monkeys:20",
+    "m": [
+     "plied her with"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "breaking-bad-s2e2:37",
+    "m": [
+     "What sense would there be in"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "breaking-bad-s2e2:21",
+    "m": [
+     "bewildering"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "breaking-bad-s2e2:14",
+    "m": [
+     "morgue"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "missing-librarian:17",
+    "m": [
+     "laughed in his face"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "breaking-bad-s2e2:49",
+    "m": [
+     "bring it up"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "missing-librarian:41",
+    "m": [
+     "outpatient"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "missing-librarian:42",
+    "m": [
+     "recurs"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "missing-librarian:44",
+    "m": [
+     "abide by"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "missing-librarian:48",
+    "m": [
+     "stay hydrated"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "breaking-bad-s2e2:16",
+    "m": [
+     "struck"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "lopburi-monkeys:23",
+    "m": [
+     "took to"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "lopburi-monkeys:19",
+    "m": [
+     "swollen"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "lopburi-monkeys:4",
+    "m": [
+     "lays on"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "lopburi-monkeys:5",
+    "m": [
+     "lavish"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "lopburi-monkeys:2",
+    "m": [
+     "banquet"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "lopburi-monkeys:9",
+    "m": [
+     "gorge themselves"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "lopburi-monkeys:12",
+    "m": [
+     "choicest"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "lopburi-monkeys:13",
+    "m": [
+     "morsels"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "lopburi-monkeys:7",
+    "m": [
+     "cordial"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "lopburi-monkeys:30",
+    "m": [
+     "unruly"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "lopburi-monkeys:14",
+    "m": [
+     "jostle"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "lopburi-monkeys:45",
+    "m": [
+     "clash"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "lopburi-monkeys:26",
+    "m": [
+     "shuttered"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "lopburi-monkeys:16",
+    "m": [
+     "dreamed up"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "lopburi-monkeys:27",
+    "m": [
+     "sterilisation"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "lopburi-monkeys:38",
+    "m": [
+     "curbing"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "lopburi-monkeys:29",
+    "m": [
+     "rounding up"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "lopburi-monkeys:28",
+    "m": [
+     "with mixed results"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "lopburi-monkeys:18",
+    "m": [
+     "confined"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "lopburi-monkeys:31",
+    "m": [
+     "purpose-built"
+    ]
+   },
+   {
+    "id": 83,
+    "ref": "lopburi-monkeys:32",
+    "m": [
+     "enclosure"
+    ]
+   },
+   {
+    "id": 84,
+    "ref": "lopburi-monkeys:33",
+    "m": [
+     "fret"
+    ]
+   },
+   {
+    "id": 85,
+    "ref": "lopburi-monkeys:35",
+    "m": [
+     "By and large"
+    ]
+   },
+   {
+    "id": 86,
+    "ref": "lopburi-monkeys:43",
+    "m": [
+     "evict"
+    ]
+   },
+   {
+    "id": 87,
+    "ref": "lopburi-monkeys:42",
+    "m": [
+     "pests"
+    ]
+   },
+   {
+    "id": 88,
+    "ref": "lopburi-monkeys:40",
+    "m": [
+     "indulgence"
+    ]
+   },
+   {
+    "id": 89,
+    "ref": "lopburi-monkeys:39",
+    "m": [
+     "retorted"
+    ]
+   },
+   {
+    "id": 90,
+    "ref": "lopburi-monkeys:36",
+    "m": [
+     "dampened"
+    ]
+   },
+   {
+    "id": 91,
+    "ref": "breaking-bad-s2e2:12",
+    "m": [
+     "lousy"
+    ]
+   },
+   {
+    "id": 92,
+    "ref": "lopburi-monkeys:37",
+    "m": [
+     "laden with"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 0,
+    "ans": "business",
+    "hint": "胡闹、捣鬼的勾当"
+   },
+   {
+    "id": 2,
+    "i": 1,
+    "ans": "rowdy",
+    "hint": "吵闹的、闹哄哄的"
+   },
+   {
+    "id": 3,
+    "i": 3,
+    "ans": "macaques",
+    "hint": "猕猴"
+   },
+   {
+    "id": 4,
+    "i": 4,
+    "ans": "no-go",
+    "hint": "禁区（人们不敢去的地方）"
+   },
+   {
+    "id": 5,
+    "i": 4,
+    "ans": "snatch",
+    "hint": "一把抢走、夺走"
+   },
+   {
+    "id": 6,
+    "i": 5,
+    "ans": "indestructible",
+    "hint": "坚不可摧的，毁不掉的"
+   },
+   {
+    "id": 7,
+    "i": 6,
+    "ans": "clambered",
+    "hint": "手脚并用地爬"
+   },
+   {
+    "id": 8,
+    "i": 6,
+    "ans": "lunged",
+    "hint": "猛冲，猛扑"
+   },
+   {
+    "id": 9,
+    "i": 6,
+    "ans": "yanked",
+    "hint": "猛地把……拽开、拖走"
+   },
+   {
+    "id": 10,
+    "i": 8,
+    "ans": "scurried",
+    "hint": "急匆匆地跑、小步快跑"
+   },
+   {
+    "id": 11,
+    "i": 8,
+    "ans": "troop",
+    "hint": "（猴子等的）一群"
+   },
+   {
+    "id": 12,
+    "i": 8,
+    "ans": "squabble",
+    "hint": "（为小事）争吵"
+   },
+   {
+    "id": 13,
+    "i": 9,
+    "ans": "hurled",
+    "hint": "猛扔、用力投掷"
+   },
+   {
+    "id": 14,
+    "i": 9,
+    "ans": "lure",
+    "hint": "引诱、吸引"
+   },
+   {
+    "id": 15,
+    "i": 9,
+    "ans": "monkeys",
+    "hint": "使某人（突然）做某事"
+   },
+   {
+    "id": 16,
+    "i": 10,
+    "ans": "couldn't",
+    "hint": "受不了去做……，忍不了……"
+   },
+   {
+    "id": 17,
+    "i": 11,
+    "ans": "up",
+    "hint": "在……附近，在……那一带"
+   },
+   {
+    "id": 18,
+    "i": 12,
+    "ans": "worst-case",
+    "hint": "最坏的情况，最糟糕的结果"
+   },
+   {
+    "id": 19,
+    "i": 13,
+    "ans": "lucid",
+    "hint": "（神志）清醒的"
+   },
+   {
+    "id": 20,
+    "i": 13,
+    "ans": "interaction",
+    "hint": "药物相互作用"
+   },
+   {
+    "id": 21,
+    "i": 14,
+    "ans": "wandered",
+    "hint": "（漫无目的地）走出去，溜达出去"
+   },
+   {
+    "id": 22,
+    "i": 15,
+    "ans": "distinguishing",
+    "hint": "（外貌上的）明显特征"
+   },
+   {
+    "id": 23,
+    "i": 15,
+    "ans": "mole",
+    "hint": "痣"
+   },
+   {
+    "id": 24,
+    "i": 15,
+    "ans": "grasping",
+    "hint": "病急乱投医"
+   },
+   {
+    "id": 25,
+    "i": 16,
+    "ans": "forthright",
+    "hint": "直率的，坦诚的"
+   },
+   {
+    "id": 26,
+    "i": 16,
+    "ans": "whereabouts",
+    "hint": "下落，行踪"
+   },
+   {
+    "id": 27,
+    "i": 17,
+    "ans": "sought",
+    "hint": "寻求，寻找"
+   },
+   {
+    "id": 28,
+    "i": 17,
+    "ans": "provider",
+    "hint": "信用卡发卡机构，信用卡公司"
+   },
+   {
+    "id": 29,
+    "i": 17,
+    "ans": "fix",
+    "hint": "确定……的位置"
+   },
+   {
+    "id": 30,
+    "i": 18,
+    "ans": "fleeting",
+    "hint": "转瞬即逝的画面，一闪而过的影像"
+   },
+   {
+    "id": 31,
+    "i": 18,
+    "ans": "credibility",
+    "hint": "使……显得可信，增加……的可信度"
+   },
+   {
+    "id": 32,
+    "i": 19,
+    "ans": "official",
+    "hint": "以官方身份，以公职身份"
+   },
+   {
+    "id": 33,
+    "i": 19,
+    "ans": "solid",
+    "hint": "帮某人个忙（俚语）"
+   },
+   {
+    "id": 34,
+    "i": 19,
+    "ans": "bottom",
+    "hint": "从上到下，彻彻底底"
+   },
+   {
+    "id": 35,
+    "i": 20,
+    "ans": "ourselves",
+    "hint": "操之过急，想得太远"
+   },
+   {
+    "id": 36,
+    "i": 21,
+    "ans": "sprawling",
+    "hint": "不断蔓延的、杂乱扩张的"
+   },
+   {
+    "id": 37,
+    "i": 22,
+    "ans": "cramped",
+    "hint": "狭窄拥挤的"
+   },
+   {
+    "id": 38,
+    "i": 22,
+    "ans": "stripped",
+    "hint": "扒光、一扫而空"
+   },
+   {
+    "id": 39,
+    "i": 24,
+    "ans": "stand-up",
+    "hint": "（人）正直可靠的，讲义气的"
+   },
+   {
+    "id": 40,
+    "i": 24,
+    "ans": "agitated",
+    "hint": "焦虑不安的，激动的"
+   },
+   {
+    "id": 41,
+    "i": 25,
+    "ans": "account",
+    "hint": "因为，由于"
+   },
+   {
+    "id": 42,
+    "i": 25,
+    "ans": "mention",
+    "hint": "更不用说……，况且还有……"
+   },
+   {
+    "id": 43,
+    "i": 26,
+    "ans": "hitchhike",
+    "hint": "搭便车"
+   },
+   {
+    "id": 44,
+    "i": 27,
+    "ans": "vouch",
+    "hint": "为……担保，保证……可靠"
+   },
+   {
+    "id": 45,
+    "i": 28,
+    "ans": "practitioner",
+    "hint": "从业者，执业者（尤指医生、律师）"
+   },
+   {
+    "id": 46,
+    "i": 28,
+    "ans": "seizure",
+    "hint": "（癫痫等）发作，抽搐"
+   },
+   {
+    "id": 47,
+    "i": 29,
+    "ans": "upshot",
+    "hint": "结果是，归根结底就是"
+   },
+   {
+    "id": 48,
+    "i": 30,
+    "ans": "confidentiality",
+    "hint": "病人隐私保密（义务）"
+   },
+   {
+    "id": 49,
+    "i": 31,
+    "ans": "bucks",
+    "hint": "钱"
+   },
+   {
+    "id": 50,
+    "i": 31,
+    "ans": "rainy-day",
+    "hint": "应急基金，备用金"
+   },
+   {
+    "id": 51,
+    "i": 32,
+    "ans": "tending",
+    "hint": "处理（一件事务）"
+   },
+   {
+    "id": 52,
+    "i": 32,
+    "ans": "plied",
+    "hint": "不停地给（食物、饮料）"
+   },
+   {
+    "id": 53,
+    "i": 33,
+    "ans": "sense",
+    "hint": "那有什么意义呢？（反问）"
+   },
+   {
+    "id": 54,
+    "i": 34,
+    "ans": "bewildering",
+    "hint": "令人困惑的，费解的"
+   },
+   {
+    "id": 55,
+    "i": 34,
+    "ans": "morgue",
+    "hint": "停尸房，太平间"
+   },
+   {
+    "id": 56,
+    "i": 35,
+    "ans": "laughed",
+    "hint": "当面嘲笑某人，完全不把某人当回事"
+   },
+   {
+    "id": 57,
+    "i": 35,
+    "ans": "bring",
+    "hint": "提起（某话题）"
+   },
+   {
+    "id": 58,
+    "i": 36,
+    "ans": "outpatient",
+    "hint": "门诊病人"
+   },
+   {
+    "id": 59,
+    "i": 36,
+    "ans": "recurs",
+    "hint": "再发生，复发"
+   },
+   {
+    "id": 60,
+    "i": 36,
+    "ans": "abide",
+    "hint": "遵守，服从（规则、决定）"
+   },
+   {
+    "id": 61,
+    "i": 36,
+    "ans": "hydrated",
+    "hint": "多喝水，保持身体水分充足"
+   },
+   {
+    "id": 62,
+    "i": 37,
+    "ans": "struck",
+    "hint": "给某人……的印象"
+   },
+   {
+    "id": 63,
+    "i": 38,
+    "ans": "took",
+    "hint": "开始（做某事，成为习惯）"
+   },
+   {
+    "id": 64,
+    "i": 38,
+    "ans": "swollen",
+    "hint": "（数量）增加"
+   },
+   {
+    "id": 65,
+    "i": 39,
+    "ans": "lays",
+    "hint": "提供、安排（食物、活动等）"
+   },
+   {
+    "id": 66,
+    "i": 39,
+    "ans": "lavish",
+    "hint": "丰盛的、奢华的"
+   },
+   {
+    "id": 67,
+    "i": 39,
+    "ans": "banquet",
+    "hint": "宴会、盛宴"
+   },
+   {
+    "id": 68,
+    "i": 39,
+    "ans": "themselves",
+    "hint": "狼吞虎咽、吃撑"
+   },
+   {
+    "id": 69,
+    "i": 39,
+    "ans": "choicest",
+    "hint": "上等的、精选的"
+   },
+   {
+    "id": 70,
+    "i": 39,
+    "ans": "morsels",
+    "hint": "（食物的）一小口"
+   },
+   {
+    "id": 71,
+    "i": 40,
+    "ans": "cordial",
+    "hint": "友好的、热情的"
+   },
+   {
+    "id": 72,
+    "i": 40,
+    "ans": "unruly",
+    "hint": "不守规矩的、难管的"
+   },
+   {
+    "id": 73,
+    "i": 40,
+    "ans": "jostle",
+    "hint": "推挤"
+   },
+   {
+    "id": 74,
+    "i": 40,
+    "ans": "clash",
+    "hint": "冲突、交锋、打起来"
+   },
+   {
+    "id": 75,
+    "i": 40,
+    "ans": "shuttered",
+    "hint": "关闭（店铺、工厂）"
+   },
+   {
+    "id": 76,
+    "i": 41,
+    "ans": "dreamed",
+    "hint": "想出（新奇的点子）"
+   },
+   {
+    "id": 77,
+    "i": 41,
+    "ans": "sterilisation",
+    "hint": "绝育"
+   },
+   {
+    "id": 78,
+    "i": 41,
+    "ans": "curbing",
+    "hint": "遏制、控制"
+   },
+   {
+    "id": 79,
+    "i": 41,
+    "ans": "rounding",
+    "hint": "围捕、聚拢"
+   },
+   {
+    "id": 80,
+    "i": 41,
+    "ans": "results",
+    "hint": "效果好坏参半"
+   },
+   {
+    "id": 81,
+    "i": 42,
+    "ans": "confined",
+    "hint": "限制、局限于"
+   },
+   {
+    "id": 82,
+    "i": 42,
+    "ans": "purpose-built",
+    "hint": "专门建造的"
+   },
+   {
+    "id": 83,
+    "i": 42,
+    "ans": "enclosure",
+    "hint": "围栏、围场"
+   },
+   {
+    "id": 84,
+    "i": 42,
+    "ans": "fret",
+    "hint": "发愁、担心"
+   },
+   {
+    "id": 85,
+    "i": 43,
+    "ans": "large",
+    "hint": "大体上、总的来说"
+   },
+   {
+    "id": 86,
+    "i": 43,
+    "ans": "evict",
+    "hint": "赶走、驱逐（房客）"
+   },
+   {
+    "id": 87,
+    "i": 43,
+    "ans": "pests",
+    "hint": "害虫、害兽"
+   },
+   {
+    "id": 88,
+    "i": 43,
+    "ans": "indulgence",
+    "hint": "放纵、纵容"
+   },
+   {
+    "id": 89,
+    "i": 44,
+    "ans": "retorted",
+    "hint": "反驳、回嘴"
+   },
+   {
+    "id": 90,
+    "i": 45,
+    "ans": "dampened",
+    "hint": "使（热情等）减弱"
+   },
+   {
+    "id": 91,
+    "i": 46,
+    "ans": "lousy",
+    "hint": "极差的，糟糕透的（口语）"
+   },
+   {
+    "id": 92,
+    "i": 47,
+    "ans": "laden",
+    "hint": "满载着、堆满"
+   }
+  ],
+  "breakdown": {
+   "en": "A café camera caught a fleeting image of a woman in a sun hat hurrying past, which seemed to give credibility to Daniel's theory that she was chasing the monkeys.",
+   "points": [
+    "主干：A café camera caught a fleeting image of a woman ...。",
+    "a woman in a sun hat hurrying past：in a sun hat 说明穿戴，hurrying past 是现在分词作后置定语。",
+    "which seemed to give credibility to ...：非限制性定语从句，which 指前面整件事（摄像头拍到了这个画面）。",
+    "Daniel's theory that she was chasing the monkeys：that 引导同位语从句，说明 theory 的具体内容。"
+   ]
+  }
+ }
+}

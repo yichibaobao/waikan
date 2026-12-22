@@ -1,0 +1,2041 @@
+{
+ "meta": {
+  "slug": "unit-5",
+  "date": "2026-12-21",
+  "deck": "Unit test 5. A Highland village fair with a wife-carrying race, a guinea pig stall and far too many unicorns, told with 114 expressions from articles 13–15.",
+  "short": "第 5 单元测试",
+  "tags": [
+   "单元测试",
+   "第 13–15 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 5 单元测试：用《For Better or for Worse》《Two's Company》《Horn of Plenty》三篇学过的 114 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，村子和人物都是虚构的。",
+  "pronounce": {
+   "Kilbrae": "Kil-bray",
+   "250": "two hundred and fifty",
+   "400": "four hundred"
+  },
+  "title": "Unicorns, guinea pigs and a race for two: a village fair north of the border"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Unicorns, guinea pigs and a race for two: a village fair north of the border",
+    "zh": "独角兽、豚鼠和一场两人比赛：苏格兰的一个乡村集市",
+    "notes": [
+     "north of the border：边界以北，英国人常用来指苏格兰。",
+     "a race for two：两个人一起参加的比赛。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "For one weekend every August, the sleepy Highland village of Kilbrae becomes one of the busiest places in Scotland.",
+    "zh": "每年八月有一个周末，高地上冷冷清清的基尔布雷村会变成苏格兰最热闹的地方之一。",
+    "notes": [
+     "the Highland village of Kilbrae：of 连接同位成分，“基尔布雷这个高地村庄”。",
+     "Highland：苏格兰高地的。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "This year, it staged something new.",
+    "zh": "今年，它办了点新花样。",
+    "notes": [
+     "stage：举办、组织（活动）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Thousands of visitors descend on the village for its summer games, a mix of sport, music and stalls crammed with things nobody needs.",
+    "zh": "成千上万的游客涌进村子参加夏季运动会，那里有体育比赛、音乐，还有塞满了没人需要的东西的小摊。",
+    "notes": [
+     "a mix of ...：同位语，解释 summer games 是什么。",
+     "stalls crammed with ...：过去分词短语修饰 stalls。",
+     "things nobody needs：省略了 that 的定语从句。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "The village has only 400 residents and struggles to accommodate the crowds.",
+    "zh": "村里只有四百个居民，很难容纳这么多人。",
+    "notes": [
+     "struggle to do：很难做到、费劲地做。",
+     "accommodate：容纳、提供住宿。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Traditionally, the games feature throwing heavy logs, tug of war and pipe bands.",
+    "zh": "按照传统，运动会的项目有扔大木头、拔河，还有风笛乐队表演。",
+    "notes": [
+     "feature：以……为特色、包含。",
+     "tug of war：拔河。",
+     "pipe band：风笛乐队。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Last year, the committee settled on an unusual addition: a wife-carrying race, borrowed from Finland.",
+    "zh": "去年，委员会定下了一个不寻常的新项目：从芬兰借来的背媳妇比赛。",
+    "notes": [
+     "settle on：（考虑后）选定。",
+     "addition：新增的东西。",
+     "borrowed from Finland：过去分词短语补充说明。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Its origins are anyone's guess.",
+    "zh": "它的起源谁也说不准。",
+    "notes": [
+     "origins 常用复数，表示“起源、来历”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Supposedly it comes from Finnish folklore, from tales of a bandit who raided villages and carried off women, though a more plausible story is that it began as a village joke.",
+    "zh": "据说它来自芬兰的民间传说，讲的是一个强盗洗劫村庄、抢走女人的故事；不过更说得通的说法是，它一开始只是个村里的玩笑。",
+    "notes": [
+     "Supposedly：据说，带一点怀疑的语气。",
+     "who raided ...：定语从句修饰 bandit。",
+     "though：不过，引出另一种说法。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Some locals scoffed at the idea, and a few purists called it undignified.",
+    "zh": "有些当地人对这个主意嗤之以鼻，还有几个坚持传统的人说它有失体面。",
+    "notes": [
+     "scoff at：嘲笑、嗤之以鼻。",
+     "call it + adj.：说它……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Others accused the committee of trying to cash in on a foreign craze.",
+    "zh": "也有人指责委员会想借一股外国热潮捞钱。",
+    "notes": [
+     "accuse sb of doing：指责某人做了……。",
+     "cash in on：利用……赚钱。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "For better or for worse, the race went ahead.",
+    "zh": "不管是好是坏，比赛还是照常举行了。",
+    "notes": [
+     "go ahead：（按计划）进行。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "There were twenty-two entrants, each a pair of would-be winners.",
+    "zh": "一共有二十二组参赛者，每组都是一对想拿冠军的搭档。",
+    "notes": [
+     "each a pair of ...：省略了 being，补充说明每个参赛者。",
+     "would-be：想要成为……的。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The course was only 250 metres long, but it included two obstacles: a log fence and a muddy pool.",
+    "zh": "赛道只有两百五十米长，但有两个障碍：一道木头栅栏和一个泥水坑。",
+    "notes": [
+     "冒号后面具体说明是哪两个障碍。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Most men opted for the “Estonian carry”, in which the wife hangs upside down on her husband's back and clasps his neck with her legs.",
+    "zh": "大多数男人选择了“爱沙尼亚背法”：妻子头朝下倒挂在丈夫背上，用双腿夹住他的脖子。",
+    "notes": [
+     "opt for：选择。",
+     "in which ...：介词 + which 引导定语从句，解释这种背法。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "This keeps the weight high and frees up the husband's hands for balance.",
+    "zh": "这样重心比较高，丈夫的双手也空了出来，可以保持平衡。",
+    "notes": [
+     "This 指前一句说的背法。",
+     "free up：腾出、空出。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Others simply slung their partners over one shoulder like a sack of potatoes.",
+    "zh": "其他人干脆像扛一袋土豆一样，把搭档往一边肩膀上一甩。",
+    "notes": [
+     "sling 的过去式是 slung。",
+     "like a sack of potatoes：像一袋土豆一样。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The pool was where things went wrong: weighed down by wet clothes, many runners failed to keep their footing.",
+    "zh": "问题出在泥水坑：衣服湿透变沉，很多选手站都站不稳。",
+    "notes": [
+     "where things went wrong：表语从句，“出问题的地方”。",
+     "weighed down by ...：过去分词短语表原因。",
+     "fail to do：没能做到。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The crowd cheered them on with gusto, and the runners lapped it up.",
+    "zh": "观众们兴高采烈地为他们加油，选手们也乐在其中。",
+    "notes": [
+     "cheer sb on：为某人加油。",
+     "lap it up：尽情享受（别人的关注、夸奖）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "A local farmer and his wife, the strongest contenders, dominated the race and shaved two seconds off last year's record.",
+    "zh": "当地一位农场主和他的妻子是最有力的争夺者，他们完全主宰了比赛，还把去年的纪录缩短了两秒。",
+    "notes": [
+     "the strongest contenders：同位语。",
+     "shave two seconds off ...：把……缩短两秒。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Their prize was the wife's weight in whisky, duly measured out on the farmer's own scales.",
+    "zh": "他们的奖品是和妻子体重一样重的威士忌，按规矩用农场主自己的秤称了出来。",
+    "notes": [
+     "the wife's weight in whisky：和妻子体重相等的威士忌。",
+     "duly measured out ...：过去分词短语补充说明，duly 表示“按照规定、如期地”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "On the podium, she joked that she had only been ballast, and that she was more of a bonus than a burden.",
+    "zh": "在领奖台上，她开玩笑说自己只是个配重，而且她是个奖励，不是负担。",
+    "notes": [
+     "两个 that 从句并列，都是 joked 的内容。",
+     "more of a A than a B：与其说是 B，不如说是 A。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Critics who called it a silly gimmick missed the point, the organisers say.",
+    "zh": "组织者说，那些把它当成无聊噱头的批评者没抓住要点。",
+    "notes": [
+     "who called it ...：定语从句修饰 Critics。",
+     "the organisers say 放在句末，是插入语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The race is a chance for everyone to let their hair down, and for couples to pull together.",
+    "zh": "这个比赛让大家有机会尽情放松，也让夫妻们齐心协力。",
+    "notes": [
+     "a chance for sb to do：让某人有机会做某事，后半句省略了 a chance。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Visitors often stereotype Highlanders as reserved; on race day, nobody was.",
+    "zh": "游客们常常有一种刻板印象，觉得高地人很内敛；可比赛那天，谁都不内敛。",
+    "notes": [
+     "stereotype A as B：认为 A 都是 B（刻板印象）。",
+     "nobody was：省略了 reserved。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "There are indeed plans for a spin-off event next year, in which wives will carry their husbands.",
+    "zh": "确实已经有了明年办衍生赛的计划，到时候换成妻子背丈夫。",
+    "notes": [
+     "There are indeed ...：确实有……。",
+     "in which ...：定语从句修饰 event。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Not far from the finish line, a woman named Fiona has spotted a gap in the market.",
+    "zh": "离终点线不远的地方，一个叫菲奥娜的女人发现了一个商机。",
+    "notes": [
+     "a woman named Fiona：named 是过去分词，“名叫……的”。",
+     "spot a gap in the market：发现市场空白、商机。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "She is a guinea pig breeder from Glasgow who rents out animals as companions.",
+    "zh": "她是格拉斯哥的豚鼠饲养员，专门出租小动物给别的宠物做伴。",
+    "notes": [
+     "guinea pig breeder：豚鼠饲养者，名词作定语。",
+     "rent out：出租。",
+     "as companions：作为伙伴。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "In Switzerland, animal welfare law says that guinea pigs must not be kept alone, because they need the company of their own kind.",
+    "zh": "在瑞士，动物福利法规定豚鼠不能单独饲养，因为它们需要同类陪伴。",
+    "notes": [
+     "must not be kept alone：不能被单独饲养，情态动词的被动。",
+     "the company of ...：……的陪伴，company 在这里不是“公司”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "A solitary guinea pig can look forlorn, become listless and withdrawn, and huddle in a corner, squeaking for attention.",
+    "zh": "一只孤零零的豚鼠会显得可怜巴巴，变得无精打采、孤僻，缩在角落里吱吱叫着求关注。",
+    "notes": [
+     "can 后面接三个并列动词：look、become、huddle。",
+     "squeaking for attention：现在分词作伴随状语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Scotland has no such rule, but Fiona feels a moral obligation to address the problem.",
+    "zh": "苏格兰没有这样的规定，但菲奥娜觉得自己在道义上有责任解决这个问题。",
+    "notes": [
+     "no such rule：没有这样的规定。",
+     "address the problem：处理、解决问题，address 是动词。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "When an owner's guinea pig dies, the bereaved partner can be paired with one of hers, which lives with it like a lodger.",
+    "zh": "主人的一只豚鼠死了，留下的那只可以和她的一只配成对，她的豚鼠就像房客一样住在那里。",
+    "notes": [
+     "the bereaved partner：失去伴侣的那一只。",
+     "which lives with it ...：非限制性定语从句，which 指 one of hers。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Because guinea pigs often outlive their partners, the service can prolong a happy old age.",
+    "zh": "因为豚鼠常常比伴侣活得久，这项服务能让它们幸福的晚年更长一些。",
+    "notes": [
+     "outlive：比……活得长。",
+     "prolong：延长。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "At the fair, she had six animals put up for adoption, and children flocked to see them.",
+    "zh": "在集市上，她拿出六只豚鼠供人领养，孩子们成群结队地跑去看。",
+    "notes": [
+     "have sth done：让某物被……，had six animals put up for adoption = 拿出六只供领养。",
+     "flock：成群结队地去。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Some visitors derided the scheme as animal care run amok, and one man even threatened to lodge a complaint with the organisers.",
+    "zh": "有些游客嘲笑这个项目是动物关怀过了头，有个男人甚至威胁要向组织者正式投诉。",
+    "notes": [
+     "deride A as B：嘲笑 A 是 B。",
+     "animal care run amok：过了头的动物关怀，run amok 作后置定语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Fiona countered that the real beneficiaries are the rodents themselves.",
+    "zh": "菲奥娜反驳说，真正的受益者是这些小啮齿动物自己。",
+    "notes": [
+     "counter that ...：反驳说……。",
+     "themselves 强调 rodents。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "She is meticulous: before an animal leaves, she scours its new home for cold draughts and loose wires.",
+    "zh": "她一丝不苟：每只豚鼠送走之前，她都会把新家仔仔细细地检查一遍，看有没有冷风和松掉的电线。",
+    "notes": [
+     "scour A for B：在 A 里彻底搜寻 B。",
+     "draught：（英式）穿堂风，美式拼作 draft。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Her solicitude strikes some people as faintly comic, but she is untroubled.",
+    "zh": "有些人觉得她这份关怀有点好笑，可她一点也不在意。",
+    "notes": [
+     "strike sb as ...：给某人……的印象。",
+     "faintly comic：有点好笑。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "“Two's company,” she says, which seemed a fitting motto for a weekend about couples.",
+    "zh": "“两个才叫伴，”她说。对一个关于“成双成对”的周末来说，这句话当座右铭再合适不过。",
+    "notes": [
+     "which 指前面她说的那句话。",
+     "a weekend about couples：以夫妻、成对为主题的周末。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The rest of the field was teeming with unicorns.",
+    "zh": "场地的其他地方到处都是独角兽。",
+    "notes": [
+     "the rest of ...：……的其余部分。",
+     "be teeming with：到处都是。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The unicorn is Scotland's national animal and emblem, and stallholders were hawking plush toys, mugs and T-shirts.",
+    "zh": "独角兽是苏格兰的国兽和象征，摊主们都在叫卖毛绒玩具、杯子和 T 恤。",
+    "notes": [
+     "stallholder：摊主。",
+     "hawk：兜售、沿街叫卖。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Children sported rainbow manes, and the most enterprising seller had minted chocolate coins with a unicorn rearing up on one side.",
+    "zh": "孩子们顶着彩虹色的鬃毛，最有生意头脑的那个摊主还专门做了巧克力金币，一面印着一只后腿直立的独角兽。",
+    "notes": [
+     "sport：（得意地）穿戴、顶着。",
+     "had minted：过去完成时，集市开始之前就做好了。",
+     "a unicorn rearing up：现在分词作后置定语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "By Sunday afternoon, the plush unicorns had all but sold out.",
+    "zh": "到周日下午，毛绒独角兽几乎卖光了。",
+    "notes": [
+     "all but：几乎（不是“除了……都”）。",
+     "sell out：卖光。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "On the royal coat of arms used in Scotland, the unicorn takes pride of place, and it wears a chain because, the old joke goes, it is too belligerent to be left unchecked.",
+    "zh": "在苏格兰使用的王室纹章上，独角兽占据着最显要的位置；它身上拴着锁链，老笑话说，那是因为它太好斗了，不拴住不行。",
+    "notes": [
+     "take pride of place：占据最显要的位置。",
+     "the old joke goes 是插入语。",
+     "too ... to be left unchecked：太……而不能放任不管。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "An old nursery rhyme even has the lion and the unicorn brawling for the crown.",
+    "zh": "一首古老的童谣里甚至唱到狮子和独角兽为了王冠打架。",
+    "notes": [
+     "have sb doing：（故事、歌里）描写某人在做……。",
+     "brawl for：为……打架。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Medieval bestiaries claimed that its horn could neutralise poison, and a “unicorn horn” could fetch more than its weight in gold.",
+    "zh": "中世纪的动物寓言集声称，它的角能解毒，一根“独角兽角”能卖出比同等重量的黄金还高的价钱。",
+    "notes": [
+     "claim that ...：声称。",
+     "fetch：卖得（某个价钱）。",
+     "its weight in gold：和它同重量的黄金。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "In fact, it was usually the tusk of a narwhal.",
+    "zh": "其实，那通常是一角鲸的长牙。",
+    "notes": [
+     "In fact：其实，用来纠正前面的说法。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Not everyone is a fan: some Scots are divided over whether such a whimsical creature is an apt symbol of national might.",
+    "zh": "并不是人人都喜欢：有些苏格兰人对这么一个异想天开的生物适不适合象征国家的力量意见不一。",
+    "notes": [
+     "Not everyone ...：部分否定，“并不是每个人都……”。",
+     "be divided over whether ...：在是否……上有分歧。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "One man said with a wry smile that he would happily trade in the unicorn for a stag.",
+    "zh": "有个男人带着苦笑说，他很乐意把独角兽换成一头雄鹿。",
+    "notes": [
+     "with a wry smile：带着苦笑。",
+     "trade in A for B：用 A 换 B。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "But the craze has not subsided, and tourist boards happily co-opt and champion the animal on their posters.",
+    "zh": "但这股热潮并没有减退，旅游局也乐于把这个动物拿来用，在海报上大力宣传。",
+    "notes": [
+     "the craze 指前面说的独角兽热潮。",
+     "co-opt and champion：两个动词共用宾语 the animal。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The beauty of a national animal that never existed, one organiser pointed out, is that it can never go extinct.",
+    "zh": "一位组织者指出，一个从来没存在过的国兽，好处就在于它永远不会灭绝。",
+    "notes": [
+     "The beauty of ... is that ...：……的好处在于……。",
+     "one organiser pointed out 是插入语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "For Kilbrae, the fair has become a horn of plenty: the village earns more in one weekend than in the rest of the year.",
+    "zh": "对基尔布雷来说，这个集市成了一只“丰饶之角”：村子一个周末挣的钱，比一年里其他时间加起来还多。",
+    "notes": [
+     "horn of plenty：丰饶之角，象征财富和丰收。",
+     "more in one weekend than in the rest of the year：比较的是两个时间段。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "swiss-guinea-pigs:46",
+    "m": [
+     "guinea pigs"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "scotland-unicorn:29",
+    "m": [
+     "north of the border"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "wife-carrying:2",
+    "m": [
+     "sleepy"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "wife-carrying:3",
+    "m": [
+     "staged"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "wife-carrying:4",
+    "m": [
+     "descend on"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "scotland-unicorn:10",
+    "m": [
+     "crammed with"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "scotland-unicorn:27",
+    "m": [
+     "accommodate"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "wife-carrying:17",
+    "m": [
+     "feature"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "scotland-unicorn:3",
+    "m": [
+     "settled on"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "wife-carrying:7",
+    "m": [
+     "origins"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "wife-carrying:14",
+    "m": [
+     "anyone's guess"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "wife-carrying:8",
+    "m": [
+     "Supposedly"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "wife-carrying:9",
+    "m": [
+     "folklore"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "wife-carrying:11",
+    "m": [
+     "tales"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "wife-carrying:12",
+    "m": [
+     "raided"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "scotland-unicorn:6",
+    "m": [
+     "plausible"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "wife-carrying:16",
+    "m": [
+     "scoffed"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "wife-carrying:37",
+    "m": [
+     "purists"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "wife-carrying:25",
+    "m": [
+     "undignified"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "wife-carrying:15",
+    "m": [
+     "cash in on"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "scotland-unicorn:40",
+    "m": [
+     "craze"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "wife-carrying:1",
+    "m": [
+     "For better or for worse"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "wife-carrying:31",
+    "m": [
+     "entrants"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "wife-carrying:10",
+    "m": [
+     "would-be"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "wife-carrying:18",
+    "m": [
+     "obstacles"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "wife-carrying:22",
+    "m": [
+     "opted for"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "wife-carrying:23",
+    "m": [
+     "upside down"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "wife-carrying:24",
+    "m": [
+     "clasps"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "wife-carrying:26",
+    "m": [
+     "frees up"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "wife-carrying:6",
+    "m": [
+     "slung"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "wife-carrying:20",
+    "m": [
+     "weighed down"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "wife-carrying:44",
+    "m": [
+     "keep their footing"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "wife-carrying:32",
+    "m": [
+     "cheered them on"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "wife-carrying:33",
+    "m": [
+     "with gusto"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "wife-carrying:34",
+    "m": [
+     "lapped it up"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "wife-carrying:35",
+    "m": [
+     "contenders"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "wife-carrying:27",
+    "m": [
+     "dominated"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "wife-carrying:36",
+    "m": [
+     "shaved"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "scotland-unicorn:28",
+    "m": [
+     "duly"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "wife-carrying:30",
+    "m": [
+     "podium"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "wife-carrying:21",
+    "m": [
+     "ballast"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "wife-carrying:29",
+    "m": [
+     "bonus"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "wife-carrying:28",
+    "m": [
+     "burden"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "wife-carrying:39",
+    "m": [
+     "missed the point"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "wife-carrying:40",
+    "m": [
+     "let their hair down"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "wife-carrying:43",
+    "m": [
+     "pull together"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "wife-carrying:41",
+    "m": [
+     "stereotype"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "wife-carrying:42",
+    "m": [
+     "reserved"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "wife-carrying:19",
+    "m": [
+     "indeed"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "wife-carrying:38",
+    "m": [
+     "spin-off"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "swiss-guinea-pigs:4",
+    "m": [
+     "spotted a gap in the market"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "swiss-guinea-pigs:22",
+    "m": [
+     "breeder"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "swiss-guinea-pigs:6",
+    "m": [
+     "animal welfare"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "swiss-guinea-pigs:7",
+    "m": [
+     "their own kind"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "swiss-guinea-pigs:8",
+    "m": [
+     "solitary"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "swiss-guinea-pigs:9",
+    "m": [
+     "forlorn"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "swiss-guinea-pigs:13",
+    "m": [
+     "listless"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "swiss-guinea-pigs:14",
+    "m": [
+     "withdrawn"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "swiss-guinea-pigs:12",
+    "m": [
+     "huddle"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "swiss-guinea-pigs:10",
+    "m": [
+     "squeaking"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "swiss-guinea-pigs:18",
+    "m": [
+     "obligation"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "swiss-guinea-pigs:29",
+    "m": [
+     "address"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "swiss-guinea-pigs:24",
+    "m": [
+     "bereaved"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "swiss-guinea-pigs:25",
+    "m": [
+     "paired with"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "swiss-guinea-pigs:26",
+    "m": [
+     "lodger"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "swiss-guinea-pigs:16",
+    "m": [
+     "outlive"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "swiss-guinea-pigs:17",
+    "m": [
+     "prolong"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "swiss-guinea-pigs:27",
+    "m": [
+     "put up for"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "swiss-guinea-pigs:32",
+    "m": [
+     "flocked"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "swiss-guinea-pigs:36",
+    "m": [
+     "derided"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "swiss-guinea-pigs:37",
+    "m": [
+     "run amok"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "swiss-guinea-pigs:42",
+    "m": [
+     "lodge a complaint"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "swiss-guinea-pigs:41",
+    "m": [
+     "countered"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "swiss-guinea-pigs:30",
+    "m": [
+     "beneficiaries"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "swiss-guinea-pigs:40",
+    "m": [
+     "rodents"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "swiss-guinea-pigs:5",
+    "m": [
+     "meticulous"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "swiss-guinea-pigs:20",
+    "m": [
+     "scours"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "swiss-guinea-pigs:31",
+    "m": [
+     "solicitude"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "swiss-guinea-pigs:28",
+    "m": [
+     "faintly"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "swiss-guinea-pigs:43",
+    "m": [
+     "untroubled"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "swiss-guinea-pigs:1",
+    "m": [
+     "Two's company"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "swiss-guinea-pigs:45",
+    "m": [
+     "fitting"
+    ]
+   },
+   {
+    "id": 83,
+    "ref": "scotland-unicorn:7",
+    "m": [
+     "teeming with"
+    ]
+   },
+   {
+    "id": 84,
+    "ref": "scotland-unicorn:2",
+    "m": [
+     "emblem"
+    ]
+   },
+   {
+    "id": 85,
+    "ref": "scotland-unicorn:23",
+    "m": [
+     "hawking"
+    ]
+   },
+   {
+    "id": 86,
+    "ref": "scotland-unicorn:11",
+    "m": [
+     "plush"
+    ]
+   },
+   {
+    "id": 87,
+    "ref": "scotland-unicorn:12",
+    "m": [
+     "sported"
+    ]
+   },
+   {
+    "id": 88,
+    "ref": "scotland-unicorn:13",
+    "m": [
+     "manes"
+    ]
+   },
+   {
+    "id": 89,
+    "ref": "scotland-unicorn:24",
+    "m": [
+     "enterprising"
+    ]
+   },
+   {
+    "id": 90,
+    "ref": "scotland-unicorn:25",
+    "m": [
+     "minted"
+    ]
+   },
+   {
+    "id": 91,
+    "ref": "scotland-unicorn:8",
+    "m": [
+     "rearing up"
+    ]
+   },
+   {
+    "id": 92,
+    "ref": "scotland-unicorn:17",
+    "m": [
+     "all but"
+    ]
+   },
+   {
+    "id": 93,
+    "ref": "scotland-unicorn:26",
+    "m": [
+     "coat of arms"
+    ]
+   },
+   {
+    "id": 94,
+    "ref": "scotland-unicorn:30",
+    "m": [
+     "pride of place"
+    ]
+   },
+   {
+    "id": 95,
+    "ref": "scotland-unicorn:41",
+    "m": [
+     "belligerent"
+    ]
+   },
+   {
+    "id": 96,
+    "ref": "scotland-unicorn:35",
+    "m": [
+     "unchecked"
+    ]
+   },
+   {
+    "id": 97,
+    "ref": "scotland-unicorn:36",
+    "m": [
+     "nursery rhyme"
+    ]
+   },
+   {
+    "id": 98,
+    "ref": "scotland-unicorn:37",
+    "m": [
+     "brawling"
+    ]
+   },
+   {
+    "id": 99,
+    "ref": "scotland-unicorn:16",
+    "m": [
+     "bestiaries"
+    ]
+   },
+   {
+    "id": 100,
+    "ref": "scotland-unicorn:19",
+    "m": [
+     "neutralise"
+    ]
+   },
+   {
+    "id": 101,
+    "ref": "scotland-unicorn:20",
+    "m": [
+     "fetch"
+    ]
+   },
+   {
+    "id": 102,
+    "ref": "scotland-unicorn:22",
+    "m": [
+     "tusk"
+    ]
+   },
+   {
+    "id": 103,
+    "ref": "scotland-unicorn:21",
+    "m": [
+     "narwhal"
+    ]
+   },
+   {
+    "id": 104,
+    "ref": "scotland-unicorn:31",
+    "m": [
+     "divided over"
+    ]
+   },
+   {
+    "id": 105,
+    "ref": "scotland-unicorn:14",
+    "m": [
+     "whimsical"
+    ]
+   },
+   {
+    "id": 106,
+    "ref": "scotland-unicorn:18",
+    "m": [
+     "apt"
+    ]
+   },
+   {
+    "id": 107,
+    "ref": "scotland-unicorn:32",
+    "m": [
+     "might"
+    ]
+   },
+   {
+    "id": 108,
+    "ref": "scotland-unicorn:33",
+    "m": [
+     "wry"
+    ]
+   },
+   {
+    "id": 109,
+    "ref": "scotland-unicorn:5",
+    "m": [
+     "trade in"
+    ]
+   },
+   {
+    "id": 110,
+    "ref": "scotland-unicorn:38",
+    "m": [
+     "subsided"
+    ]
+   },
+   {
+    "id": 111,
+    "ref": "scotland-unicorn:39",
+    "m": [
+     "co-opt"
+    ]
+   },
+   {
+    "id": 112,
+    "ref": "scotland-unicorn:43",
+    "m": [
+     "champion"
+    ]
+   },
+   {
+    "id": 113,
+    "ref": "scotland-unicorn:44",
+    "m": [
+     "go extinct"
+    ]
+   },
+   {
+    "id": 114,
+    "ref": "scotland-unicorn:1",
+    "m": [
+     "horn of plenty"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 0,
+    "ans": "guinea",
+    "hint": "豚鼠（荷兰猪）"
+   },
+   {
+    "id": 2,
+    "i": 0,
+    "ans": "border",
+    "hint": "边界以北（英国人指苏格兰）"
+   },
+   {
+    "id": 3,
+    "i": 1,
+    "ans": "sleepy",
+    "hint": "（地方）冷清的、安静的"
+   },
+   {
+    "id": 4,
+    "i": 2,
+    "ans": "staged",
+    "hint": "举办、组织（活动）"
+   },
+   {
+    "id": 5,
+    "i": 3,
+    "ans": "descend",
+    "hint": "（大批人）涌向、突然造访"
+   },
+   {
+    "id": 6,
+    "i": 3,
+    "ans": "crammed",
+    "hint": "塞满了"
+   },
+   {
+    "id": 7,
+    "i": 4,
+    "ans": "accommodate",
+    "hint": "容纳"
+   },
+   {
+    "id": 8,
+    "i": 5,
+    "ans": "feature",
+    "hint": "以……为特色、包含"
+   },
+   {
+    "id": 9,
+    "i": 6,
+    "ans": "settled",
+    "hint": "（考虑后）选定、决定"
+   },
+   {
+    "id": 10,
+    "i": 7,
+    "ans": "origins",
+    "hint": "起源、来历"
+   },
+   {
+    "id": 11,
+    "i": 7,
+    "ans": "anyone's",
+    "hint": "谁也说不准"
+   },
+   {
+    "id": 12,
+    "i": 8,
+    "ans": "Supposedly",
+    "hint": "据说、按说"
+   },
+   {
+    "id": 13,
+    "i": 8,
+    "ans": "folklore",
+    "hint": "民间传说、民俗"
+   },
+   {
+    "id": 14,
+    "i": 8,
+    "ans": "tales",
+    "hint": "故事、传说"
+   },
+   {
+    "id": 15,
+    "i": 8,
+    "ans": "raided",
+    "hint": "突袭、袭击"
+   },
+   {
+    "id": 16,
+    "i": 8,
+    "ans": "plausible",
+    "hint": "可信的、说得通的"
+   },
+   {
+    "id": 17,
+    "i": 9,
+    "ans": "scoffed",
+    "hint": "嘲笑、嗤之以鼻"
+   },
+   {
+    "id": 18,
+    "i": 9,
+    "ans": "purists",
+    "hint": "纯粹主义者、坚持传统的人"
+   },
+   {
+    "id": 19,
+    "i": 9,
+    "ans": "undignified",
+    "hint": "不体面的、有失尊严的"
+   },
+   {
+    "id": 20,
+    "i": 10,
+    "ans": "cash",
+    "hint": "利用……赚钱、从……中捞好处"
+   },
+   {
+    "id": 21,
+    "i": 10,
+    "ans": "craze",
+    "hint": "一时的狂热、热潮"
+   },
+   {
+    "id": 22,
+    "i": 11,
+    "ans": "better",
+    "hint": "无论好坏、不管怎样"
+   },
+   {
+    "id": 23,
+    "i": 12,
+    "ans": "entrants",
+    "hint": "参赛者"
+   },
+   {
+    "id": 24,
+    "i": 12,
+    "ans": "would-be",
+    "hint": "想要成为……的、未来的"
+   },
+   {
+    "id": 25,
+    "i": 13,
+    "ans": "obstacles",
+    "hint": "障碍、障碍物"
+   },
+   {
+    "id": 26,
+    "i": 14,
+    "ans": "opted",
+    "hint": "选择"
+   },
+   {
+    "id": 27,
+    "i": 14,
+    "ans": "upside",
+    "hint": "颠倒、倒挂"
+   },
+   {
+    "id": 28,
+    "i": 14,
+    "ans": "clasps",
+    "hint": "紧握、紧抱"
+   },
+   {
+    "id": 29,
+    "i": 15,
+    "ans": "frees",
+    "hint": "腾出、空出"
+   },
+   {
+    "id": 30,
+    "i": 16,
+    "ans": "slung",
+    "hint": "（随意地）挂、搭、甩"
+   },
+   {
+    "id": 31,
+    "i": 17,
+    "ans": "weighed",
+    "hint": "压住、使负重"
+   },
+   {
+    "id": 32,
+    "i": 17,
+    "ans": "footing",
+    "hint": "站稳脚跟"
+   },
+   {
+    "id": 33,
+    "i": 18,
+    "ans": "cheered",
+    "hint": "为……加油"
+   },
+   {
+    "id": 34,
+    "i": 18,
+    "ans": "gusto",
+    "hint": "兴致勃勃地、津津有味地"
+   },
+   {
+    "id": 35,
+    "i": 18,
+    "ans": "lapped",
+    "hint": "热切地接受、尽情享受"
+   },
+   {
+    "id": 36,
+    "i": 19,
+    "ans": "contenders",
+    "hint": "竞争者、有力的争夺者"
+   },
+   {
+    "id": 37,
+    "i": 19,
+    "ans": "dominated",
+    "hint": "主宰、称霸"
+   },
+   {
+    "id": 38,
+    "i": 19,
+    "ans": "shaved",
+    "hint": "（一点点）削减、刮掉"
+   },
+   {
+    "id": 39,
+    "i": 20,
+    "ans": "duly",
+    "hint": "适时地、如预期地"
+   },
+   {
+    "id": 40,
+    "i": 21,
+    "ans": "podium",
+    "hint": "领奖台"
+   },
+   {
+    "id": 41,
+    "i": 21,
+    "ans": "ballast",
+    "hint": "压舱物、配重"
+   },
+   {
+    "id": 42,
+    "i": 21,
+    "ans": "bonus",
+    "hint": "额外的好处"
+   },
+   {
+    "id": 43,
+    "i": 21,
+    "ans": "burden",
+    "hint": "负担、重担"
+   },
+   {
+    "id": 44,
+    "i": 22,
+    "ans": "missed",
+    "hint": "没抓住要点、误解重点"
+   },
+   {
+    "id": 45,
+    "i": 23,
+    "ans": "hair",
+    "hint": "放松、尽情玩乐"
+   },
+   {
+    "id": 46,
+    "i": 23,
+    "ans": "together",
+    "hint": "齐心协力"
+   },
+   {
+    "id": 47,
+    "i": 24,
+    "ans": "stereotype",
+    "hint": "对……有刻板印象"
+   },
+   {
+    "id": 48,
+    "i": 24,
+    "ans": "reserved",
+    "hint": "内敛的、矜持的"
+   },
+   {
+    "id": 49,
+    "i": 25,
+    "ans": "indeed",
+    "hint": "甚至、其实"
+   },
+   {
+    "id": 50,
+    "i": 25,
+    "ans": "spin-off",
+    "hint": "衍生作品、副产品"
+   },
+   {
+    "id": 51,
+    "i": 26,
+    "ans": "spotted",
+    "hint": "发现商机、发现市场空白"
+   },
+   {
+    "id": 52,
+    "i": 27,
+    "ans": "breeder",
+    "hint": "饲养者、育种人"
+   },
+   {
+    "id": 53,
+    "i": 28,
+    "ans": "welfare",
+    "hint": "动物福利"
+   },
+   {
+    "id": 54,
+    "i": 28,
+    "ans": "kind",
+    "hint": "同类"
+   },
+   {
+    "id": 55,
+    "i": 29,
+    "ans": "solitary",
+    "hint": "独自的、孤零零的"
+   },
+   {
+    "id": 56,
+    "i": 29,
+    "ans": "forlorn",
+    "hint": "孤苦伶仃的、可怜的"
+   },
+   {
+    "id": 57,
+    "i": 29,
+    "ans": "listless",
+    "hint": "无精打采的"
+   },
+   {
+    "id": 58,
+    "i": 29,
+    "ans": "withdrawn",
+    "hint": "孤僻的、不爱说话的"
+   },
+   {
+    "id": 59,
+    "i": 29,
+    "ans": "huddle",
+    "hint": "挤成一团、蜷缩"
+   },
+   {
+    "id": 60,
+    "i": 29,
+    "ans": "squeaking",
+    "hint": "吱吱叫"
+   },
+   {
+    "id": 61,
+    "i": 30,
+    "ans": "obligation",
+    "hint": "义务、责任"
+   },
+   {
+    "id": 62,
+    "i": 30,
+    "ans": "address",
+    "hint": "处理、解决（问题）"
+   },
+   {
+    "id": 63,
+    "i": 31,
+    "ans": "bereaved",
+    "hint": "丧失亲人的"
+   },
+   {
+    "id": 64,
+    "i": 31,
+    "ans": "paired",
+    "hint": "使配成对"
+   },
+   {
+    "id": 65,
+    "i": 31,
+    "ans": "lodger",
+    "hint": "房客、寄宿者"
+   },
+   {
+    "id": 66,
+    "i": 32,
+    "ans": "outlive",
+    "hint": "比……活得长"
+   },
+   {
+    "id": 67,
+    "i": 32,
+    "ans": "prolong",
+    "hint": "延长"
+   },
+   {
+    "id": 68,
+    "i": 33,
+    "ans": "put",
+    "hint": "拿出来（出售、出租等）"
+   },
+   {
+    "id": 69,
+    "i": 33,
+    "ans": "flocked",
+    "hint": "（鸟、羊）群"
+   },
+   {
+    "id": 70,
+    "i": 34,
+    "ans": "derided",
+    "hint": "嘲笑、嘲弄"
+   },
+   {
+    "id": 71,
+    "i": 34,
+    "ans": "amok",
+    "hint": "失控、横冲直撞"
+   },
+   {
+    "id": 72,
+    "i": 34,
+    "ans": "complaint",
+    "hint": "正式提出投诉"
+   },
+   {
+    "id": 73,
+    "i": 35,
+    "ans": "countered",
+    "hint": "反驳"
+   },
+   {
+    "id": 74,
+    "i": 35,
+    "ans": "beneficiaries",
+    "hint": "受益者"
+   },
+   {
+    "id": 75,
+    "i": 35,
+    "ans": "rodents",
+    "hint": "啮齿动物"
+   },
+   {
+    "id": 76,
+    "i": 36,
+    "ans": "meticulous",
+    "hint": "一丝不苟的、极其细致的"
+   },
+   {
+    "id": 77,
+    "i": 36,
+    "ans": "scours",
+    "hint": "彻底搜寻"
+   },
+   {
+    "id": 78,
+    "i": 37,
+    "ans": "solicitude",
+    "hint": "关切、关怀（正式）"
+   },
+   {
+    "id": 79,
+    "i": 37,
+    "ans": "faintly",
+    "hint": "略微、有点儿"
+   },
+   {
+    "id": 80,
+    "i": 37,
+    "ans": "untroubled",
+    "hint": "不受困扰的、无所谓的"
+   },
+   {
+    "id": 81,
+    "i": 38,
+    "ans": "company",
+    "hint": "两个才叫伴（俗语）"
+   },
+   {
+    "id": 82,
+    "i": 38,
+    "ans": "fitting",
+    "hint": "恰当的、合适的"
+   },
+   {
+    "id": 83,
+    "i": 39,
+    "ans": "teeming",
+    "hint": "充满、到处都是"
+   },
+   {
+    "id": 84,
+    "i": 40,
+    "ans": "emblem",
+    "hint": "象征、标志"
+   },
+   {
+    "id": 85,
+    "i": 40,
+    "ans": "hawking",
+    "hint": "兜售、沿街叫卖"
+   },
+   {
+    "id": 86,
+    "i": 40,
+    "ans": "plush",
+    "hint": "毛绒的"
+   },
+   {
+    "id": 87,
+    "i": 41,
+    "ans": "sported",
+    "hint": "（得意地）穿戴、顶着"
+   },
+   {
+    "id": 88,
+    "i": 41,
+    "ans": "manes",
+    "hint": "鬃毛"
+   },
+   {
+    "id": 89,
+    "i": 41,
+    "ans": "enterprising",
+    "hint": "有进取心的、会动脑筋做生意的"
+   },
+   {
+    "id": 90,
+    "i": 41,
+    "ans": "minted",
+    "hint": "铸造（硬币）"
+   },
+   {
+    "id": 91,
+    "i": 41,
+    "ans": "rearing",
+    "hint": "（马等）用后腿直立"
+   },
+   {
+    "id": 92,
+    "i": 42,
+    "ans": "all",
+    "hint": "几乎"
+   },
+   {
+    "id": 93,
+    "i": 43,
+    "ans": "arms",
+    "hint": "纹章"
+   },
+   {
+    "id": 94,
+    "i": 43,
+    "ans": "pride",
+    "hint": "最显要的位置"
+   },
+   {
+    "id": 95,
+    "i": 43,
+    "ans": "belligerent",
+    "hint": "好斗的、挑衅的"
+   },
+   {
+    "id": 96,
+    "i": 43,
+    "ans": "unchecked",
+    "hint": "不受约束的、未加控制的"
+   },
+   {
+    "id": 97,
+    "i": 44,
+    "ans": "nursery",
+    "hint": "童谣、儿歌"
+   },
+   {
+    "id": 98,
+    "i": 44,
+    "ans": "brawling",
+    "hint": "打架、斗殴"
+   },
+   {
+    "id": 99,
+    "i": 45,
+    "ans": "bestiaries",
+    "hint": "（中世纪的）动物寓言集"
+   },
+   {
+    "id": 100,
+    "i": 45,
+    "ans": "neutralise",
+    "hint": "使失效、中和"
+   },
+   {
+    "id": 101,
+    "i": 45,
+    "ans": "fetch",
+    "hint": "卖得（价钱）"
+   },
+   {
+    "id": 102,
+    "i": 46,
+    "ans": "tusk",
+    "hint": "（象、野猪等的）长牙"
+   },
+   {
+    "id": 103,
+    "i": 46,
+    "ans": "narwhal",
+    "hint": "一角鲸"
+   },
+   {
+    "id": 104,
+    "i": 47,
+    "ans": "divided",
+    "hint": "在……上意见分歧"
+   },
+   {
+    "id": 105,
+    "i": 47,
+    "ans": "whimsical",
+    "hint": "异想天开的、古怪有趣的"
+   },
+   {
+    "id": 106,
+    "i": 47,
+    "ans": "apt",
+    "hint": "恰当的、贴切的"
+   },
+   {
+    "id": 107,
+    "i": 47,
+    "ans": "might",
+    "hint": "力量、威力"
+   },
+   {
+    "id": 108,
+    "i": 48,
+    "ans": "wry",
+    "hint": "带讽刺幽默的、苦笑的"
+   },
+   {
+    "id": 109,
+    "i": 48,
+    "ans": "trade",
+    "hint": "以旧换新、用……换"
+   },
+   {
+    "id": 110,
+    "i": 49,
+    "ans": "subsided",
+    "hint": "平息、减退"
+   },
+   {
+    "id": 111,
+    "i": 49,
+    "ans": "co-opt",
+    "hint": "把……拿来为己所用"
+   },
+   {
+    "id": 112,
+    "i": 49,
+    "ans": "champion",
+    "hint": "拥护、捍卫"
+   },
+   {
+    "id": 113,
+    "i": 50,
+    "ans": "extinct",
+    "hint": "灭绝"
+   },
+   {
+    "id": 114,
+    "i": 51,
+    "ans": "plenty",
+    "hint": "丰饶之角（象征富足）"
+   }
+  ],
+  "breakdown": {
+   "en": "On the royal coat of arms used in Scotland, the unicorn takes pride of place, and it wears a chain because, the old joke goes, it is too belligerent to be left unchecked.",
+   "points": [
+    "主干：On the royal coat of arms ..., the unicorn takes pride of place, and it wears a chain because ...。",
+    "used in Scotland：过去分词短语修饰 coat of arms。",
+    "because 后面插入了 the old joke goes（老笑话是这么说的），把原因说成是一个玩笑。",
+    "too belligerent to be left unchecked：too ... to do 表示“太……而不能……”；be left unchecked = 被放任不管。"
+   ]
+  }
+ }
+}

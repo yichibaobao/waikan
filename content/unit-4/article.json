@@ -1,0 +1,1646 @@
+{
+ "meta": {
+  "slug": "unit-4",
+  "date": "2026-12-21",
+  "deck": "Unit test 4. A Dutch canal town tries Singapore's rules and Germany's Sundays, told with 92 expressions from articles 10–12.",
+  "short": "第 4 单元测试",
+  "tags": [
+   "单元测试",
+   "第 10–12 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 4 单元测试：用《Gone Fishing, for Bicycles》《A Sticky Situation》《Hush, It's Sunday》三篇学过的 92 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，小镇和人物都是虚构的。",
+  "pronounce": {
+   "Veldam": "Vel-dahm",
+   "de Vries": "duh Vreess",
+   "6,000": "six thousand"
+  },
+  "title": "Spotless by Sunday? A canal town tries to tidy itself up"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Spotless by Sunday? A canal town tries to tidy itself up",
+    "zh": "周日前一尘不染？一个运河小镇想把自己收拾干净",
+    "notes": [
+     "标题用问句，暗示这个目标可能实现不了。",
+     "tidy up：收拾整齐，tidy itself up = 把自己收拾干净。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "When a new mayor promised to make Veldam the cleanest town in the Netherlands, her plans raised eyebrows.",
+    "zh": "新镇长承诺要把费尔丹变成荷兰最干净的小镇，她的计划让不少人侧目。",
+    "notes": [
+     "make A + B：使 A 成为 B。",
+     "raise eyebrows：令人惊讶、引人侧目。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "Six months on, the town finds itself in a sticky situation.",
+    "zh": "六个月过去了，小镇发现自己陷入了一个棘手的局面。",
+    "notes": [
+     "Six months on：六个月后，on 表示“往后”。",
+     "find oneself in ...：发现自己处于……的境地。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Veldam is a small town of bridges and narrow waterways, where bicycles outnumber people two to one.",
+    "zh": "费尔丹是个小镇，到处是桥和窄窄的水道，自行车的数量是人口的两倍。",
+    "notes": [
+     "a town of bridges and ...：一个满是桥和……的小镇，of 表示特征。",
+     "two to one：二比一。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Tourists glide past in boats, dip their fingers in the murky water and take photos of battered old bikes chained to every railing.",
+    "zh": "游客们坐着船滑过，把手指伸进浑浊的水里，给锁在每一根栏杆上的破旧老自行车拍照。",
+    "notes": [
+     "三个动词 glide、dip、take 共用主语 Tourists。",
+     "chained to every railing：过去分词短语修饰 bikes。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Every spring, a council crane hauls out the year's catch: a tangle of dripping frames, shopping trolleys and the odd wreck of a scooter.",
+    "zh": "每年春天，镇上的吊车都会把这一年的“渔获”拖上来：一团湿淋淋、缠在一起的车架，购物车，偶尔还有一辆报废的小摩托。",
+    "notes": [
+     "haul out：拖出来。",
+     "catch 在这里是幽默说法，把捞自行车比作打鱼。",
+     "the odd ...：偶尔出现的、零星的。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "How they end up there is a matter of debate: some are stolen and dumped, while others are thrown in by pranksters after a night out.",
+    "zh": "它们怎么会跑到水里，至今众说纷纭：有些是被偷了以后扔掉的，有些是恶作剧的人晚上出去玩完扔进去的。",
+    "notes": [
+     "How they end up there 是主语从句，谓语用单数 is。",
+     "while：而（表对比）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "The wreckage is piled on the quay, fastened under a net and taken to a depot, where most of it is scrapped or recycled.",
+    "zh": "这些残骸被堆在码头上，用网罩住固定好，再运到一个仓库，大部分在那里报废或者回收。",
+    "notes": [
+     "三个被动的过去分词 piled、fastened、taken 共用 is。",
+     "where 引导非限制性定语从句，修饰 depot。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "For locals, it is an unremarkable routine; for visitors, it is quite a spectacle.",
+    "zh": "对当地人来说，这是平淡无奇的例行公事；对游客来说，这可是一大奇观。",
+    "notes": [
+     "分号前后对比：For locals ... ; for visitors ...。",
+     "quite a + 名词：相当了不起的……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Last year the town elected a new mayor, Anna de Vries, who prides herself on running a tidy home and an even more orderly office.",
+    "zh": "去年镇上选出了一位新镇长安娜·德弗里斯，她一向以把家里收拾得整整齐齐、把办公室管得更井井有条为荣。",
+    "notes": [
+     "who prides herself on ...：非限制性定语从句。",
+     "even more：更加。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "She had just returned from a work trip to Singapore, and she was delighted by what she had seen: spotless streets, stairwells without graffiti and not a single piece of gum on the pavement.",
+    "zh": "她刚从新加坡出差回来，对在那里看到的一切非常满意：一尘不染的街道，没有涂鸦的楼梯间，人行道上一块口香糖都没有。",
+    "notes": [
+     "had returned / had seen：过去完成时，都发生在她提出计划之前。",
+     "冒号后面列举她看到的东西。",
+     "pavement：（英式）人行道。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Her reasoning was simple: if Singapore could regulate its way to clean streets, so could Veldam.",
+    "zh": "她的理由很简单：如果新加坡能靠立规矩变干净，费尔丹也能。",
+    "notes": [
+     "regulate its way to ...：靠管理一步步达到……，“动词 + one's way to”表示通过某种方式达到。",
+     "so could Veldam：倒装，“费尔丹也能”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The town spends a fortune every year on cleaners who scrape old gum off the bridges.",
+    "zh": "镇上每年要花一大笔钱，请清洁工把桥上的旧口香糖刮掉。",
+    "notes": [
+     "spend money on sb/sth：在……上花钱。",
+     "scrape A off B：把 A 从 B 上刮掉。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "According to most accounts, the last straw came when vandals pushed gum into the locks of the town hall doors.",
+    "zh": "据大多数说法，压垮骆驼的最后一根稻草是有人搞破坏，把口香糖塞进了镇政府大门的锁眼里。",
+    "notes": [
+     "the last straw came when ...：当……的时候，终于忍无可忍了。",
+     "town hall：镇政府、市政厅。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "So the mayor proposed three new rules: a ban on selling chewing gum, a fine for leaving bikes on bridges, and a “quiet Sunday” law borrowed from Germany.",
+    "zh": "于是镇长提出了三条新规定：禁止卖口香糖，把自行车停在桥上要罚款，还有一条从德国借来的“安静周日”法。",
+    "notes": [
+     "a ban on doing：禁止做某事。",
+     "borrowed from Germany：过去分词短语修饰 law。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Under the third rule, shops on the high street would close on Sundays, and residents would be asked not to mow the lawn or drill holes.",
+    "zh": "按照第三条规定，主街上的商店周日要关门，居民也会被要求不要割草、不要钻孔。",
+    "notes": [
+     "Under the rule：按照这条规定。",
+     "would 表示设想中的情况，规定还没通过。",
+     "be asked not to do：被要求不要做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "In Germany, the logic goes, Sunday is sacred: a day set aside for rest, family and long walks.",
+    "zh": "照德国人的逻辑，周日是神圣的：这一天是专门留出来休息、陪家人和长距离散步的。",
+    "notes": [
+     "the logic goes 是插入语，“按照这种逻辑”。",
+     "a day set aside for ...：过去分词短语修饰 a day。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Neighbours there have been known to complain about the clatter of bottles going into a recycling bin, or a washing machine spinning too loudly.",
+    "zh": "那里的邻居有时候会抱怨瓶子扔进回收箱的哐啷声，或者洗衣机甩干的声音太响。",
+    "notes": [
+     "have been known to do：（有时）会……、曾经……过。",
+     "bottles going into ...：动名词复合结构，“瓶子被扔进……”。",
+     "a washing machine spinning ...：现在分词作后置定语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Some Germans grumble about the rules, but most wouldn't have it any other way.",
+    "zh": "有些德国人会抱怨这些规定，但大多数人就喜欢这样。",
+    "notes": [
+     "most = most Germans。",
+     "wouldn't have it any other way：不想要别的样子，就喜欢现在这样。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The mayor hoped that Veldam, too, would come to love its quiet Sundays.",
+    "zh": "镇长希望费尔丹也能慢慢爱上安静的周日。",
+    "notes": [
+     "too 放在主语后面，用逗号隔开，“……也”。",
+     "come to do：渐渐变得……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The reaction was mixed, to say the least.",
+    "zh": "说得轻一点，大家的反应褒贬不一。",
+    "notes": [
+     "mixed：好坏参半的。",
+     "to say the least：至少可以这么说，往往表示实际情况更严重。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Retailers were furious, because the high street does a roaring trade on Sundays, when tourists arrive by the boatload.",
+    "zh": "零售商们气坏了，因为主街周日生意最红火，游客成船成船地来。",
+    "notes": [
+     "when 引导非限制性定语从句，修饰 Sundays。",
+     "by the boatload：一船一船地，形容人很多。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Closing that day, they argued, would deprive them of half their income.",
+    "zh": "他们说，那天关门会让他们损失一半的收入。",
+    "notes": [
+     "Closing that day 是动名词短语作主语。",
+     "they argued 是插入语。",
+     "deprive sb of sth：剥夺某人的某物。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "To their surprise, the shop workers' trade union sided with the mayor, forming an unlikely alliance.",
+    "zh": "让他们意外的是，店员工会站到了镇长一边，结成了一个谁也没想到的联盟。",
+    "notes": [
+     "To their surprise：让他们吃惊的是。",
+     "forming ...：现在分词表示结果。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Workers could finally spend a weekend with their children, and the union called the plan a much-needed uplift.",
+    "zh": "店员们终于可以陪孩子过周末了，工会说这个计划是一次急需的提振。",
+    "notes": [
+     "call A B：把 A 称作 B。",
+     "much-needed：急需的。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Young people, on the other hand, called it a nanny state idea and the mayor hopelessly fussy.",
+    "zh": "而年轻人说这是“保姆式政府”的点子，还说镇长挑剔得无可救药。",
+    "notes": [
+     "on the other hand：另一方面，表对比。",
+     "called it ... and the mayor ...：后半句省略了 called。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Within a week, someone had vandalised a poster of her by sticking chewing gum on her nose.",
+    "zh": "不到一个星期，就有人把口香糖粘在她的海报鼻子上，毁了这张海报。",
+    "notes": [
+     "had vandalised：过去完成时，“（一周之内）就已经……”。",
+     "by doing：通过……的方式。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "There was also a myth to correct: Singapore never banned chewing gum itself, only its sale and import.",
+    "zh": "还有一个误解需要纠正：新加坡从来没有禁止嚼口香糖本身，禁的只是买卖和进口。",
+    "notes": [
+     "a myth to correct：不定式作后置定语，“一个需要纠正的说法”。",
+     "only its sale and import：省略了 banned。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Older residents were mostly unbothered; for their part, they had lost the habit of chewing gum decades ago.",
+    "zh": "年纪大的居民大多无所谓；就他们而言，几十年前就不嚼口香糖了。",
+    "notes": [
+     "for their part：就他们而言。",
+     "lose the habit of doing：不再有做某事的习惯。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Their indifference did not help the mayor's cause.",
+    "zh": "他们的漠不关心对镇长的事业毫无帮助。",
+    "notes": [
+     "cause：这里是“事业、目标”，不是“原因”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Six months later, the plan has stalled.",
+    "zh": "六个月后，这个计划停滞不前了。",
+    "notes": [
+     "stall：停顿、陷入僵局。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The council has voted to loosen the Sunday rule so that shops may open in the afternoon, and the gum ban shows little sign of getting through.",
+    "zh": "镇议会投票放宽了周日的规定，商店下午可以开门；而禁售口香糖的规定几乎没有通过的迹象。",
+    "notes": [
+     "so that：以便、这样一来。",
+     "get through：（法案）获得通过。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The mayor has not relented: she says the gum problem is persistent, and that a few rules are part of the deal if you want clean streets.",
+    "zh": "镇长没有让步：她说口香糖问题一直解决不了，想要干净的街道，就得接受几条规矩。",
+    "notes": [
+     "she says 后面有两个 that 从句并列，第一个省略了 that。",
+     "part of the deal：（不得不接受的）条件之一。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Her critics find her focus on gum baffling, and they say the real headache is the bikes.",
+    "zh": "批评她的人觉得她盯着口香糖不放让人莫名其妙，他们说真正让人头疼的是自行车。",
+    "notes": [
+     "find + 宾语 + 形容词：觉得……很……。",
+     "focus on sth：对……的关注。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Even the new multi-storey bike park by the station, reputedly the biggest in the region, is full by nine every morning.",
+    "zh": "就连车站旁新建的多层自行车停车场，据说是这一带最大的，每天早上不到九点就停满了。",
+    "notes": [
+     "reputedly the biggest in the region：插入成分，补充说明停车场。",
+     "by nine：九点之前。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Most stolen bikes can be traced back to one bridge near the station, which is precisely why the police have made it the target of a new campaign.",
+    "zh": "大多数被偷的自行车都能追查到车站附近的一座桥，正因为如此，警方把它定为新一轮行动的重点。",
+    "notes": [
+     "can be traced back to：能追溯到、追查到。",
+     "which is precisely why ...：这正是……的原因，which 指前面整句话。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Either way, the mayor seems as determined as ever.",
+    "zh": "不管怎样，镇长看起来还是和以前一样坚决。",
+    "notes": [
+     "Either way：无论哪种情况。",
+     "as determined as ever：一如既往地坚决。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "She is punctual, productive and completely unsentimental about tradition.",
+    "zh": "她守时、高效，对传统一点也不感情用事。",
+    "notes": [
+     "三个形容词并列作表语。",
+     "be unsentimental about sth：对……不感情用事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "On Sunday mornings, though, she lingers over breakfast like everyone else, and the canals go quiet, eerily so, apart from the soft hush of the water.",
+    "zh": "不过到了周日早上，她也和大家一样慢悠悠地吃早餐；运河安静下来，安静得有点出奇，只剩下流水轻柔的沙沙声。",
+    "notes": [
+     "though 放在句中，表示“不过”。",
+     "eerily so：so 代替前面的 quiet，“安静得出奇”。",
+     "apart from：除了……之外。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Some locals see those mornings as a reminder of what the town could be.",
+    "zh": "有些当地人把那些早晨看作一种提醒，提醒他们这个小镇可以变成什么样。",
+    "notes": [
+     "see A as B：把 A 看作 B。",
+     "what the town could be：名词性从句，作 of 的宾语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Real change, she insists, is only a matter of time, and her opponents are still chewing on that idea.",
+    "zh": "她坚持说，真正的改变只是时间问题，而反对她的人还在琢磨这句话。",
+    "notes": [
+     "she insists 是插入语。",
+     "chew on：仔细琢磨，这里还和口香糖（chewing gum）开了个双关的玩笑。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "singapore-gum:6",
+    "m": [
+     "raised eyebrows"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "singapore-gum:1",
+    "m": [
+     "a sticky situation"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "canal-bikes:3",
+    "m": [
+     "waterways"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "canal-bikes:4",
+    "m": [
+     "outnumber"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "canal-bikes:5",
+    "m": [
+     "glide"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "canal-bikes:6",
+    "m": [
+     "dip"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "canal-bikes:7",
+    "m": [
+     "murky"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "canal-bikes:22",
+    "m": [
+     "battered"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "canal-bikes:2",
+    "m": [
+     "hauls"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "canal-bikes:1",
+    "m": [
+     "catch"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "canal-bikes:8",
+    "m": [
+     "tangle"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "canal-bikes:9",
+    "m": [
+     "dripping"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "canal-bikes:19",
+    "m": [
+     "wreck"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "canal-bikes:14",
+    "m": [
+     "end up"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "canal-bikes:15",
+    "m": [
+     "a matter of debate"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "canal-bikes:16",
+    "m": [
+     "dumped"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "canal-bikes:17",
+    "m": [
+     "pranksters"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "canal-bikes:18",
+    "m": [
+     "a night out"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "canal-bikes:11",
+    "m": [
+     "wreckage"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "canal-bikes:12",
+    "m": [
+     "piled"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "canal-bikes:10",
+    "m": [
+     "fastened"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "canal-bikes:28",
+    "m": [
+     "depot"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "canal-bikes:30",
+    "m": [
+     "scrapped"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "canal-bikes:31",
+    "m": [
+     "recycled"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "canal-bikes:36",
+    "m": [
+     "unremarkable"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "canal-bikes:35",
+    "m": [
+     "routine"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "canal-bikes:34",
+    "m": [
+     "spectacle"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "singapore-gum:16",
+    "m": [
+     "prides herself on"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "singapore-gum:17",
+    "m": [
+     "orderly"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "canal-bikes:33",
+    "m": [
+     "delighted"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "singapore-gum:27",
+    "m": [
+     "spotless"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "singapore-gum:10",
+    "m": [
+     "stairwells"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "singapore-gum:7",
+    "m": [
+     "reasoning"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "singapore-gum:18",
+    "m": [
+     "regulate"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "singapore-gum:8",
+    "m": [
+     "spends a fortune"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "singapore-gum:9",
+    "m": [
+     "scrape"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "singapore-gum:12",
+    "m": [
+     "According to most accounts"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "singapore-gum:11",
+    "m": [
+     "the last straw"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "singapore-gum:13",
+    "m": [
+     "vandals"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "german-sundays:7",
+    "m": [
+     "high street"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "german-sundays:19",
+    "m": [
+     "mow"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "german-sundays:20",
+    "m": [
+     "drill"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "german-sundays:22",
+    "m": [
+     "the logic goes"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "german-sundays:30",
+    "m": [
+     "sacred"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "german-sundays:3",
+    "m": [
+     "set aside"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "german-sundays:23",
+    "m": [
+     "have been known to"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "german-sundays:21",
+    "m": [
+     "clatter"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "german-sundays:24",
+    "m": [
+     "spinning"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "german-sundays:2",
+    "m": [
+     "grumble"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "german-sundays:4",
+    "m": [
+     "wouldn't have it any other way"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "german-sundays:33",
+    "m": [
+     "come to"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "german-sundays:25",
+    "m": [
+     "Retailers"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "german-sundays:15",
+    "m": [
+     "does a roaring trade"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "german-sundays:14",
+    "m": [
+     "deprive them of"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "german-sundays:32",
+    "m": [
+     "To their surprise"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "german-sundays:29",
+    "m": [
+     "trade union"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "german-sundays:31",
+    "m": [
+     "sided with"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "german-sundays:28",
+    "m": [
+     "unlikely alliance"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "german-sundays:12",
+    "m": [
+     "uplift"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "singapore-gum:23",
+    "m": [
+     "nanny state"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "singapore-gum:24",
+    "m": [
+     "fussy"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "singapore-gum:40",
+    "m": [
+     "vandalised"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "singapore-gum:32",
+    "m": [
+     "myth"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "singapore-gum:25",
+    "m": [
+     "unbothered"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "singapore-gum:34",
+    "m": [
+     "for their part"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "singapore-gum:36",
+    "m": [
+     "lost the habit"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "singapore-gum:35",
+    "m": [
+     "indifference"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "singapore-gum:14",
+    "m": [
+     "stalled"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "german-sundays:26",
+    "m": [
+     "loosen"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "singapore-gum:3",
+    "m": [
+     "shows little sign of"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "singapore-gum:4",
+    "m": [
+     "relented"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "singapore-gum:31",
+    "m": [
+     "persistent"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "singapore-gum:22",
+    "m": [
+     "part of the deal"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "singapore-gum:5",
+    "m": [
+     "baffling"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "canal-bikes:25",
+    "m": [
+     "headache"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "canal-bikes:26",
+    "m": [
+     "multi-storey"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "canal-bikes:27",
+    "m": [
+     "reputedly"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "canal-bikes:29",
+    "m": [
+     "traced back to"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "canal-bikes:23",
+    "m": [
+     "precisely"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "canal-bikes:24",
+    "m": [
+     "target"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "singapore-gum:41",
+    "m": [
+     "Either way"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "german-sundays:40",
+    "m": [
+     "as ever"
+    ]
+   },
+   {
+    "id": 83,
+    "ref": "german-sundays:39",
+    "m": [
+     "punctual"
+    ]
+   },
+   {
+    "id": 84,
+    "ref": "german-sundays:38",
+    "m": [
+     "productive"
+    ]
+   },
+   {
+    "id": 85,
+    "ref": "canal-bikes:37",
+    "m": [
+     "unsentimental"
+    ]
+   },
+   {
+    "id": 86,
+    "ref": "german-sundays:35",
+    "m": [
+     "lingers over"
+    ]
+   },
+   {
+    "id": 87,
+    "ref": "german-sundays:36",
+    "m": [
+     "go quiet"
+    ]
+   },
+   {
+    "id": 88,
+    "ref": "german-sundays:8",
+    "m": [
+     "eerily"
+    ]
+   },
+   {
+    "id": 89,
+    "ref": "german-sundays:1",
+    "m": [
+     "hush"
+    ]
+   },
+   {
+    "id": 90,
+    "ref": "german-sundays:37",
+    "m": [
+     "reminder"
+    ]
+   },
+   {
+    "id": 91,
+    "ref": "canal-bikes:38",
+    "m": [
+     "a matter of time"
+    ]
+   },
+   {
+    "id": 92,
+    "ref": "singapore-gum:38",
+    "m": [
+     "chewing on"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 1,
+    "ans": "eyebrows",
+    "hint": "引人侧目、令人惊讶"
+   },
+   {
+    "id": 2,
+    "i": 2,
+    "ans": "situation",
+    "hint": "棘手的局面、尴尬的处境"
+   },
+   {
+    "id": 3,
+    "i": 3,
+    "ans": "waterways",
+    "hint": "水道、航道"
+   },
+   {
+    "id": 4,
+    "i": 3,
+    "ans": "outnumber",
+    "hint": "在数量上超过"
+   },
+   {
+    "id": 5,
+    "i": 4,
+    "ans": "glide",
+    "hint": "滑行、滑翔"
+   },
+   {
+    "id": 6,
+    "i": 4,
+    "ans": "dip",
+    "hint": "浸、蘸"
+   },
+   {
+    "id": 7,
+    "i": 4,
+    "ans": "murky",
+    "hint": "浑浊的"
+   },
+   {
+    "id": 8,
+    "i": 4,
+    "ans": "battered",
+    "hint": "破旧的、饱经磨损的"
+   },
+   {
+    "id": 9,
+    "i": 5,
+    "ans": "hauls",
+    "hint": "（用力）拖、拉"
+   },
+   {
+    "id": 10,
+    "i": 5,
+    "ans": "catch",
+    "hint": "捕获物、渔获"
+   },
+   {
+    "id": 11,
+    "i": 5,
+    "ans": "tangle",
+    "hint": "缠结的一团"
+   },
+   {
+    "id": 12,
+    "i": 5,
+    "ans": "dripping",
+    "hint": "滴着水的、湿淋淋的"
+   },
+   {
+    "id": 13,
+    "i": 5,
+    "ans": "wreck",
+    "hint": "残骸"
+   },
+   {
+    "id": 14,
+    "i": 6,
+    "ans": "end",
+    "hint": "最终（到某处、处于某种状态）"
+   },
+   {
+    "id": 15,
+    "i": 6,
+    "ans": "matter",
+    "hint": "有争议的问题"
+   },
+   {
+    "id": 16,
+    "i": 6,
+    "ans": "dumped",
+    "hint": "倾倒、随意丢弃"
+   },
+   {
+    "id": 17,
+    "i": 6,
+    "ans": "pranksters",
+    "hint": "爱恶作剧的人"
+   },
+   {
+    "id": 18,
+    "i": 6,
+    "ans": "night",
+    "hint": "晚上出去玩（吃饭、喝酒、聚会）"
+   },
+   {
+    "id": 19,
+    "i": 7,
+    "ans": "wreckage",
+    "hint": "残骸、碎片"
+   },
+   {
+    "id": 20,
+    "i": 7,
+    "ans": "piled",
+    "hint": "堆放"
+   },
+   {
+    "id": 21,
+    "i": 7,
+    "ans": "fastened",
+    "hint": "系牢、扣紧、锁上"
+   },
+   {
+    "id": 22,
+    "i": 7,
+    "ans": "depot",
+    "hint": "仓库"
+   },
+   {
+    "id": 23,
+    "i": 7,
+    "ans": "scrapped",
+    "hint": "报废、当废品处理"
+   },
+   {
+    "id": 24,
+    "i": 7,
+    "ans": "recycled",
+    "hint": "回收利用"
+   },
+   {
+    "id": 25,
+    "i": 8,
+    "ans": "unremarkable",
+    "hint": "平淡无奇的、不起眼的"
+   },
+   {
+    "id": 26,
+    "i": 8,
+    "ans": "routine",
+    "hint": "例行公事、惯例"
+   },
+   {
+    "id": 27,
+    "i": 8,
+    "ans": "spectacle",
+    "hint": "景象、奇观"
+   },
+   {
+    "id": 28,
+    "i": 9,
+    "ans": "herself",
+    "hint": "以……为荣、为……而自豪"
+   },
+   {
+    "id": 29,
+    "i": 9,
+    "ans": "orderly",
+    "hint": "整齐的、有秩序的"
+   },
+   {
+    "id": 30,
+    "i": 10,
+    "ans": "delighted",
+    "hint": "非常高兴的"
+   },
+   {
+    "id": 31,
+    "i": 10,
+    "ans": "spotless",
+    "hint": "一尘不染的、非常干净的"
+   },
+   {
+    "id": 32,
+    "i": 10,
+    "ans": "stairwells",
+    "hint": "楼梯井、楼梯间"
+   },
+   {
+    "id": 33,
+    "i": 11,
+    "ans": "reasoning",
+    "hint": "推理、理由"
+   },
+   {
+    "id": 34,
+    "i": 11,
+    "ans": "regulate",
+    "hint": "管理、规范、调节"
+   },
+   {
+    "id": 35,
+    "i": 12,
+    "ans": "fortune",
+    "hint": "花一大笔钱"
+   },
+   {
+    "id": 36,
+    "i": 12,
+    "ans": "scrape",
+    "hint": "刮掉"
+   },
+   {
+    "id": 37,
+    "i": 13,
+    "ans": "According",
+    "hint": "据大多数说法"
+   },
+   {
+    "id": 38,
+    "i": 13,
+    "ans": "straw",
+    "hint": "压垮骆驼的最后一根稻草、忍无可忍"
+   },
+   {
+    "id": 39,
+    "i": 13,
+    "ans": "vandals",
+    "hint": "故意破坏公物的人"
+   },
+   {
+    "id": 40,
+    "i": 15,
+    "ans": "street",
+    "hint": "（英式）主街、商业街"
+   },
+   {
+    "id": 41,
+    "i": 15,
+    "ans": "mow",
+    "hint": "割（草）"
+   },
+   {
+    "id": 42,
+    "i": 15,
+    "ans": "drill",
+    "hint": "钻（孔）"
+   },
+   {
+    "id": 43,
+    "i": 16,
+    "ans": "logic",
+    "hint": "按照这种逻辑、照这个道理"
+   },
+   {
+    "id": 44,
+    "i": 16,
+    "ans": "sacred",
+    "hint": "神圣的"
+   },
+   {
+    "id": 45,
+    "i": 16,
+    "ans": "aside",
+    "hint": "留出、拨出（时间、钱）"
+   },
+   {
+    "id": 46,
+    "i": 17,
+    "ans": "known",
+    "hint": "（有时）会……、曾经……过"
+   },
+   {
+    "id": 47,
+    "i": 17,
+    "ans": "clatter",
+    "hint": "哐啷声、咔嗒声"
+   },
+   {
+    "id": 48,
+    "i": 17,
+    "ans": "spinning",
+    "hint": "旋转"
+   },
+   {
+    "id": 49,
+    "i": 18,
+    "ans": "grumble",
+    "hint": "抱怨、发牢骚"
+   },
+   {
+    "id": 50,
+    "i": 18,
+    "ans": "wouldn't",
+    "hint": "就喜欢这样、不想要别的样子"
+   },
+   {
+    "id": 51,
+    "i": 19,
+    "ans": "come",
+    "hint": "渐渐……、终于……"
+   },
+   {
+    "id": 52,
+    "i": 21,
+    "ans": "Retailers",
+    "hint": "零售商"
+   },
+   {
+    "id": 53,
+    "i": 21,
+    "ans": "roaring",
+    "hint": "生意兴隆"
+   },
+   {
+    "id": 54,
+    "i": 22,
+    "ans": "deprive",
+    "hint": "剥夺、使失去"
+   },
+   {
+    "id": 55,
+    "i": 23,
+    "ans": "surprise",
+    "hint": "颇出乎某人意料"
+   },
+   {
+    "id": 56,
+    "i": 23,
+    "ans": "trade",
+    "hint": "工会"
+   },
+   {
+    "id": 57,
+    "i": 23,
+    "ans": "sided",
+    "hint": "站在……一边、支持"
+   },
+   {
+    "id": 58,
+    "i": 23,
+    "ans": "unlikely",
+    "hint": "意想不到的联盟"
+   },
+   {
+    "id": 59,
+    "i": 24,
+    "ans": "uplift",
+    "hint": "提升、振奋"
+   },
+   {
+    "id": 60,
+    "i": 25,
+    "ans": "nanny",
+    "hint": "保姆式国家（管得太多的政府）"
+   },
+   {
+    "id": 61,
+    "i": 25,
+    "ans": "fussy",
+    "hint": "挑剔的、过分讲究的"
+   },
+   {
+    "id": 62,
+    "i": 26,
+    "ans": "vandalised",
+    "hint": "故意破坏（公物、他人财物）"
+   },
+   {
+    "id": 63,
+    "i": 27,
+    "ans": "myth",
+    "hint": "神话"
+   },
+   {
+    "id": 64,
+    "i": 28,
+    "ans": "unbothered",
+    "hint": "不在意的、无所谓的"
+   },
+   {
+    "id": 65,
+    "i": 28,
+    "ans": "part",
+    "hint": "就某人而言"
+   },
+   {
+    "id": 66,
+    "i": 28,
+    "ans": "habit",
+    "hint": "不再有这个习惯"
+   },
+   {
+    "id": 67,
+    "i": 29,
+    "ans": "indifference",
+    "hint": "漠不关心、冷淡"
+   },
+   {
+    "id": 68,
+    "i": 30,
+    "ans": "stalled",
+    "hint": "停顿、熄火"
+   },
+   {
+    "id": 69,
+    "i": 31,
+    "ans": "loosen",
+    "hint": "放松、放宽"
+   },
+   {
+    "id": 70,
+    "i": 31,
+    "ans": "little",
+    "hint": "几乎没有……的迹象"
+   },
+   {
+    "id": 71,
+    "i": 32,
+    "ans": "relented",
+    "hint": "让步、松口"
+   },
+   {
+    "id": 72,
+    "i": 32,
+    "ans": "persistent",
+    "hint": "持续的、顽固的"
+   },
+   {
+    "id": 73,
+    "i": 32,
+    "ans": "deal",
+    "hint": "（不得不接受的）一部分条件"
+   },
+   {
+    "id": 74,
+    "i": 33,
+    "ans": "baffling",
+    "hint": "令人费解的、莫名其妙的"
+   },
+   {
+    "id": 75,
+    "i": 33,
+    "ans": "headache",
+    "hint": "头疼"
+   },
+   {
+    "id": 76,
+    "i": 34,
+    "ans": "multi-storey",
+    "hint": "多层的（楼房、停车场）"
+   },
+   {
+    "id": 77,
+    "i": 34,
+    "ans": "reputedly",
+    "hint": "据说、普遍认为"
+   },
+   {
+    "id": 78,
+    "i": 35,
+    "ans": "traced",
+    "hint": "追溯到、追查到"
+   },
+   {
+    "id": 79,
+    "i": 35,
+    "ans": "precisely",
+    "hint": "恰恰、正是"
+   },
+   {
+    "id": 80,
+    "i": 35,
+    "ans": "target",
+    "hint": "目标"
+   },
+   {
+    "id": 81,
+    "i": 36,
+    "ans": "Either",
+    "hint": "不管怎样（两种情况都一样）"
+   },
+   {
+    "id": 82,
+    "i": 36,
+    "ans": "ever",
+    "hint": "一如既往地……"
+   },
+   {
+    "id": 83,
+    "i": 37,
+    "ans": "punctual",
+    "hint": "准时的、守时的"
+   },
+   {
+    "id": 84,
+    "i": 37,
+    "ans": "productive",
+    "hint": "有成效的、高产的"
+   },
+   {
+    "id": 85,
+    "i": 37,
+    "ans": "unsentimental",
+    "hint": "不感情用事的、务实的"
+   },
+   {
+    "id": 86,
+    "i": 38,
+    "ans": "lingers",
+    "hint": "在……上逗留、慢慢享受"
+   },
+   {
+    "id": 87,
+    "i": 38,
+    "ans": "quiet",
+    "hint": "变安静、沉默下来"
+   },
+   {
+    "id": 88,
+    "i": 38,
+    "ans": "eerily",
+    "hint": "怪异地、阴森地"
+   },
+   {
+    "id": 89,
+    "i": 38,
+    "ans": "hush",
+    "hint": "嘘（叫人安静）"
+   },
+   {
+    "id": 90,
+    "i": 39,
+    "ans": "reminder",
+    "hint": "提醒（的东西）"
+   },
+   {
+    "id": 91,
+    "i": 40,
+    "ans": "matter",
+    "hint": "时间问题、迟早的事"
+   },
+   {
+    "id": 92,
+    "i": 40,
+    "ans": "chewing",
+    "hint": "嚼"
+   }
+  ],
+  "breakdown": {
+   "en": "Every spring, a council crane hauls out the year's catch: a tangle of dripping frames, shopping trolleys and the odd wreck of a scooter.",
+   "points": [
+    "主干：Every spring, a council crane hauls out the year's catch。",
+    "冒号后面是 catch 的具体内容：a tangle of dripping frames, shopping trolleys and the odd wreck of a scooter，三项并列。",
+    "a tangle of dripping frames：一团湿淋淋缠在一起的车架，tangle 是名词“缠结的一团”。",
+    "the odd + 名词：偶尔出现的、零星的……，不是“奇怪的”。"
+   ]
+  }
+ }
+}

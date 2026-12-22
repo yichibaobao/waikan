@@ -1,0 +1,1497 @@
+{
+ "meta": {
+  "slug": "unit-2",
+  "date": "2026-12-21",
+  "deck": "Unit test 2. A seaside café owner takes on the gulls, told with 82 expressions from articles 4–6.",
+  "short": "第 2 单元测试",
+  "tags": [
+   "单元测试",
+   "第 4–6 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 2 单元测试：用《Eyes on the Chips》《Mind the Elves》《Strumming Thin Air》三篇学过的 82 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，人物和咖啡馆是虚构的。",
+  "pronounce": {
+   "Penrose": "Pen-rose"
+  },
+  "title": "Chips, gulls and a little magic: one summer at a seaside café"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "Chips, gulls and a little magic: one summer at a seaside café",
+    "zh": "薯条、海鸥和一点点魔法：一家海边咖啡馆的夏天",
+    "notes": [
+     "标题用三样东西并列，后面用冒号点出地点和时间。",
+     "seaside：海边（多指度假的地方），这里作定语修饰 café。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "On the Cornish coast, a café owner has spent ten years at her wits' end.",
+    "zh": "在康沃尔海岸，一位咖啡馆老板已经束手无策了整整十年。",
+    "notes": [
+     "Cornish：康沃尔的（英格兰西南角的郡）。",
+     "at one's wits' end：束手无策；has spent ten years at her wits' end 是夸张说法，“十年来一直拿它们没办法”。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "This summer, she finally came up with a plan.",
+    "zh": "今年夏天，她终于想出了一个办法。",
+    "notes": [
+     "come up with：想出（主意、办法）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Every morning at seven, Mary Penrose opens the doors of her café on the edge of the harbour.",
+    "zh": "每天早上七点，玛丽·彭罗斯打开她那家开在港口边上的咖啡馆的门。",
+    "notes": [
+     "on the edge of：在……的边上。",
+     "harbour：港口（英式拼写，美式 harbor）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "By eight, the first gulls are sitting on the railings, keeping an eye on every customer who walks in.",
+    "zh": "到八点，第一批海鸥已经蹲在栏杆上，盯着每一个走进来的客人。",
+    "notes": [
+     "By eight：到八点为止。",
+     "keeping an eye on ...：现在分词短语作伴随状语，“一边盯着……”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "They are bold, cheeky and very, very fast.",
+    "zh": "它们胆子大、脸皮厚，而且速度快得惊人。",
+    "notes": [
+     "三个形容词并列；very, very 重复，口语里加强语气。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "The moment a tourist starts to unwrap a pasty, a bird will swoop down and make off with it in a flash.",
+    "zh": "游客刚开始拆开一个康沃尔馅饼，就会有一只鸟俯冲下来，转眼间叼着它跑了。",
+    "notes": [
+     "The moment ...：一……就……，相当于 as soon as。",
+     "pasty：康沃尔馅饼（半月形的肉馅酥饼）。",
+     "will 在这里表示习惯性动作，“总会……”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Children shriek, parents retreat indoors, and the same little drama plays out a dozen times a day.",
+    "zh": "孩子们尖叫，家长们退回室内，同样的小闹剧一天要上演十几次。",
+    "notes": [
+     "三个短句并列，节奏很快，模仿现场的混乱。",
+     "a dozen times a day：一天十几次。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Mary says the birds are not villains but opportunists.",
+    "zh": "玛丽说，这些鸟不是坏蛋，而是善于抓机会的家伙。",
+    "notes": [
+     "not A but B：不是 A 而是 B。",
+     "villain：反派、坏人。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Fishing boats used to throw their waste into the harbour for the gulls to pick through, but the fleet has dwindled, and free food is no longer easy to come by.",
+    "zh": "以前渔船会把废料扔进港口，让海鸥翻找吃，可如今船队越来越小，免费的食物不再那么容易弄到了。",
+    "notes": [
+     "used to do：过去常常做（现在不了）。",
+     "for the gulls to pick through：for + 名词 + to do，表示“让……去做”。",
+     "fleet：船队。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "So they have adapted, and now they scavenge wherever food is left lying around.",
+    "zh": "于是它们适应了新环境，如今哪里有随手乱放的食物，它们就去哪里捡。",
+    "notes": [
+     "wherever：无论在哪里。",
+     "be left lying around：被随手扔在那儿没人管。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Some have even moved inland, where rubbish bins fill up with takeaway boxes every weekend.",
+    "zh": "有些甚至搬到了内陆，那里的垃圾桶每个周末都塞满了外卖盒。",
+    "notes": [
+     "where 引导非限制性定语从句，修饰 inland 所指的地方。",
+     "rubbish bin：（英式）垃圾桶，美式是 trash can。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "A minority of gulls, Mary believes, have simply learned that they can get away with anything.",
+    "zh": "玛丽认为，有一小部分海鸥只不过是学会了：干什么都不会受惩罚。",
+    "notes": [
+     "Mary believes 是插入语。",
+     "a minority of ... 后面接复数名词，动词用复数 have。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Over the years, she has tried everything from plastic owls to loud music to scare them off.",
+    "zh": "这些年来，她什么办法都试过了，从塑料猫头鹰到大声放音乐，就为了把它们吓跑。",
+    "notes": [
+     "everything from A to B：从 A 到 B 什么都……。",
+     "to scare them off：不定式表示目的；代词要放在 scare 和 off 中间。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Each trick worked for about a week, until the birds caught on.",
+    "zh": "每一招都只管用一个星期左右，直到海鸥们回过味儿来。",
+    "notes": [
+     "until：直到……（为止）。",
+     "catch on：明白过来、识破。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The council once threatened to fine anyone caught feeding them, but such rules are hard to justify when the gulls themselves are in decline across the country.",
+    "zh": "镇议会曾经威胁要罚款给任何被抓到喂海鸥的人，可是全国的海鸥数量本身都在减少，这样的规定很难站得住脚。",
+    "notes": [
+     "council：（地方）议会、政府。",
+     "anyone caught feeding them：caught feeding them 是过去分词短语作后置定语，“被抓到在喂它们的人”。",
+     "such rules：这样的规定。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Strangely, the species is struggling even as it seems to thrive in seaside towns.",
+    "zh": "奇怪的是，这个物种整体上处境艰难，而在海边小镇上却似乎过得风生水起。",
+    "notes": [
+     "Strangely：奇怪的是，修饰整个句子。",
+     "even as：正当……的时候，强调两件相反的事同时发生。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "This summer, when all else failed, Mary turned to local lore.",
+    "zh": "今年夏天，在其他办法都不管用之后，玛丽求助于本地的民间传说。",
+    "notes": [
+     "when all else failed：其他办法都失败的时候，这里用过去时。",
+     "turn to：求助于、转向。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Her grandmother used to say that the gulls were guardians of the harbour, a story passed down through generations of fishermen.",
+    "zh": "她外婆以前常说，海鸥是港口的守护者，这个说法在一代代渔民中流传了下来。",
+    "notes": [
+     "a story passed down ...：同位语，补充说明前面那句话；passed down 是过去分词作定语。",
+     "generations of fishermen：一代又一代的渔民。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Disturb their nests, the old tale went, and they would take offence and bring storms.",
+    "zh": "老故事里说，谁要是打扰它们的巢，它们就会生气，招来风暴。",
+    "notes": [
+     "祈使句 + and：如果……就……。",
+     "the old tale went：老故事是这么说的，go 在这里是“（故事、说法）这样讲”。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Mary does not believe in curses, but she swears the birds remember faces.",
+    "zh": "玛丽不相信诅咒，但她发誓说这些鸟记得人脸。",
+    "notes": [
+     "believe in：相信……存在。",
+     "swear (that) ...：发誓说、断言……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "“I can't rule it out,” she says with a shrug. “Better safe than sorry.”",
+    "zh": "“我没法排除这种可能，”她耸耸肩说，“小心总没错。”",
+    "notes": [
+     "rule it out：排除这种可能，代词 it 放中间。",
+     "with a shrug：耸着肩。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "So instead of fighting the gulls, she has become cautious, and even a little diplomatic.",
+    "zh": "所以她不再跟海鸥对着干，而是变得小心谨慎，甚至有点讲究外交手腕了。",
+    "notes": [
+     "instead of doing：不做……而是……。",
+     "diplomatic：有外交手腕的、圆滑的。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "She has rerouted the outdoor queue so that it no longer passes under the gulls' favourite chimney, sparing customers the worst of the attacks.",
+    "zh": "她把室外排队的路线改了道，不再经过海鸥最爱的那根烟囱底下，让客人们免受最猛烈的袭击。",
+    "notes": [
+     "so that：以便、为了。",
+     "sparing customers the worst ...：现在分词表示结果；spare sb sth = 让某人免受某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "A teenage waiter now acts as a kind of mediator, walking between the tables with a water spray and a broom.",
+    "zh": "一个十几岁的服务生现在充当某种“调解人”，拿着喷水壶和扫帚在桌子之间走来走去。",
+    "notes": [
+     "act as：充当。",
+     "walking ...：现在分词作伴随状语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Her strangest idea, though, is an air guitar contest on the beach, held every Friday by design at the hour when the gulls are hungriest.",
+    "zh": "不过，她最奇怪的点子是在海滩上办空气吉他比赛，故意安排在每周五海鸥最饿的那个时段。",
+    "notes": [
+     "though 放在句中，表示“不过”。",
+     "held every Friday ...：过去分词短语修饰 contest。",
+     "the hour when ...：when 引导定语从句修饰 hour。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Contestants strum guitars made of thin air, leap off picnic tables and pull faces at the crowd, and the roaring applause sends the birds flying.",
+    "zh": "参赛者弹着用空气做的吉他，从野餐桌上一跃而下，冲观众做鬼脸，雷鸣般的掌声把海鸥都吓飞了。",
+    "notes": [
+     "四个动词 strum、leap、pull 共用主语 Contestants。",
+     "send sb/sth doing：使……（突然）做某事，sends the birds flying = 把鸟吓得飞走。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The stakes are low — the winner gets free chips for a week — but that is part of the charm.",
+    "zh": "比赛的输赢无关紧要，冠军只能得到一个星期的免费薯条，但这正是它的魅力所在。",
+    "notes": [
+     "破折号中间是插入的解释。",
+     "part of the charm：魅力的一部分、魅力所在。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Local teenagers dress up as rock stars to show off their moves, while pensioners compete for the title with conviction.",
+    "zh": "本地的青少年打扮成摇滚明星来炫耀舞步，退休老人们则满怀信念地争夺冠军头衔。",
+    "notes": [
+     "dress up as：打扮成。",
+     "while：而（表对比）。",
+     "pensioner：（英式）领养老金的人、退休老人。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Mary's nephew, who took up air guitar last year, says the secret is stage presence: you have to convince people that the imaginary guitar is real.",
+    "zh": "玛丽的外甥去年开始玩空气吉他，他说秘诀在于台风：你得让大家相信那把想象中的吉他是真的。",
+    "notes": [
+     "who took up ...：非限制性定语从句。",
+     "冒号后面解释 the secret 是什么。",
+     "convince sb that ...：让某人相信……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "“In other words, it's acting,” says Mary, though her nephew would beg to differ.",
+    "zh": "“换句话说，这就是演戏，”玛丽说，不过她外甥可不这么认为。",
+    "notes": [
+     "though 引导让步，补充一个相反的看法。",
+     "would beg to differ：（要是问他的话）他会表示不同意，would 表示推测。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "After ten minutes of jumping, most players are out of breath, and some wake up with sore shoulders the next day.",
+    "zh": "跳了十分钟以后，大多数选手都上气不接下气，有些人第二天醒来肩膀还是酸痛的。",
+    "notes": [
+     "ten minutes of jumping：十分钟的蹦跳。",
+     "wake up with ...：醒来时有……（症状）。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "It all looks absurd, of course, but it is harmless, and in a town where most shops close at five, visitors find it refreshing.",
+    "zh": "当然，这一切看起来很荒唐，但它无伤大雅；在一个大部分商店五点就关门的小镇上，游客们觉得这很新鲜。",
+    "notes": [
+     "of course 插在句中。",
+     "where most shops close at five：定语从句修饰 town。",
+     "find it + adj.：觉得它……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Judging by the numbers, the plan works: fewer pasties are stolen on Fridays than on any other day.",
+    "zh": "从数字来看，这个办法管用：周五被抢走的馅饼比其他任何一天都少。",
+    "notes": [
+     "Judging by ...：从……来判断，放在句首。",
+     "fewer ... than on any other day：比较级 + than any other，表示最高级的意思。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "The café has brought in more money this summer than in any year since it opened, partly because the contest has become a local fixture.",
+    "zh": "这家咖啡馆今年夏天的收入比开张以来任何一年都多，部分原因是这个比赛已经成了本地的固定节目。",
+    "notes": [
+     "bring in：带来（收入）。",
+     "since it opened：自开张以来，主句用现在完成时。",
+     "partly because：部分是因为。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "The gulls are wary of the noise, but they have not given up altogether.",
+    "zh": "海鸥们对这些噪音有所提防，但它们并没有彻底放弃。",
+    "notes": [
+     "be wary of：对……有戒心。",
+     "not ... altogether：并没有完全……，部分否定。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Every few minutes, one will approach, hesitate and fly away again.",
+    "zh": "每隔几分钟就会有一只飞过来，犹豫一下，又飞走了。",
+    "notes": [
+     "Every few minutes：每隔几分钟。",
+     "one = one gull。",
+     "will 表示习惯性动作。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Mary has learned never to look them in the eye.",
+    "zh": "玛丽已经学会了，千万不要直视它们的眼睛。",
+    "notes": [
+     "learn (never) to do：学会（不要）做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "“Some days I think they're winning,” she says. “Whether or not that's true, this place could do with a bit of peace and quiet.”",
+    "zh": "“有时候我觉得是它们赢了，”她说，“不管是不是真的，这地方确实需要一点清静。”",
+    "notes": [
+     "Some days：有些日子、有时候。",
+     "Whether or not ...：不管是否……。",
+     "could do with sth：很需要某物。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "seagulls:1",
+    "m": [
+     "seaside"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "seagulls:20",
+    "m": [
+     "wits' end"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "seagulls:25",
+    "m": [
+     "came up with"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "iceland-elves:4",
+    "m": [
+     "on the edge of"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "seagulls:37",
+    "m": [
+     "keeping an eye on"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "seagulls:2",
+    "m": [
+     "bold"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "seagulls:11",
+    "m": [
+     "cheeky"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "seagulls:5",
+    "m": [
+     "unwrap"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "seagulls:6",
+    "m": [
+     "swoop down"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "seagulls:7",
+    "m": [
+     "make off with"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "seagulls:4",
+    "m": [
+     "in a flash"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "seagulls:8",
+    "m": [
+     "shriek"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "seagulls:9",
+    "m": [
+     "retreat"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "seagulls:10",
+    "m": [
+     "plays out"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "seagulls:40",
+    "m": [
+     "opportunists"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "seagulls:13",
+    "m": [
+     "pick through"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "seagulls:14",
+    "m": [
+     "dwindled"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "seagulls:18",
+    "m": [
+     "easy to come by"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "seagulls:17",
+    "m": [
+     "adapted"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "seagulls:12",
+    "m": [
+     "scavenge"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "seagulls:41",
+    "m": [
+     "lying around"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "seagulls:16",
+    "m": [
+     "inland"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "seagulls:15",
+    "m": [
+     "fill up with"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "seagulls:34",
+    "m": [
+     "A minority of"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "seagulls:19",
+    "m": [
+     "get away with"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "seagulls:21",
+    "m": [
+     "everything from"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "seagulls:23",
+    "m": [
+     "scare them off"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "seagulls:24",
+    "m": [
+     "caught on"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "seagulls:22",
+    "m": [
+     "fine"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "seagulls:45",
+    "m": [
+     "hard to justify"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "seagulls:42",
+    "m": [
+     "in decline"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "seagulls:43",
+    "m": [
+     "even as"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "seagulls:44",
+    "m": [
+     "thrive"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "seagulls:46",
+    "m": [
+     "when all else failed"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "iceland-elves:7",
+    "m": [
+     "lore"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "iceland-elves:8",
+    "m": [
+     "passed down"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "iceland-elves:10",
+    "m": [
+     "Disturb"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "iceland-elves:9",
+    "m": [
+     "take offence"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "iceland-elves:41",
+    "m": [
+     "believe in"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "iceland-elves:11",
+    "m": [
+     "swears"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "iceland-elves:12",
+    "m": [
+     "rule it out"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "iceland-elves:13",
+    "m": [
+     "shrug"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "iceland-elves:14",
+    "m": [
+     "Better safe than sorry"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "iceland-elves:15",
+    "m": [
+     "cautious"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "iceland-elves:17",
+    "m": [
+     "rerouted"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "iceland-elves:18",
+    "m": [
+     "sparing"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "iceland-elves:20",
+    "m": [
+     "mediator"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "air-guitar:4",
+    "m": [
+     "by design"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "air-guitar:1",
+    "m": [
+     "strum"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "air-guitar:2",
+    "m": [
+     "thin air"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "air-guitar:8",
+    "m": [
+     "leap"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "air-guitar:9",
+    "m": [
+     "pull faces"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "air-guitar:7",
+    "m": [
+     "roaring"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "air-guitar:5",
+    "m": [
+     "stakes"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "air-guitar:6",
+    "m": [
+     "charm"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "air-guitar:21",
+    "m": [
+     "dress up"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "air-guitar:22",
+    "m": [
+     "show off"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "air-guitar:12",
+    "m": [
+     "compete for"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "air-guitar:19",
+    "m": [
+     "with conviction"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "air-guitar:29",
+    "m": [
+     "took up"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "air-guitar:16",
+    "m": [
+     "stage presence"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "air-guitar:18",
+    "m": [
+     "convince"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "air-guitar:15",
+    "m": [
+     "imaginary"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "air-guitar:17",
+    "m": [
+     "In other words"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "air-guitar:23",
+    "m": [
+     "beg to differ"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "air-guitar:27",
+    "m": [
+     "out of breath"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "air-guitar:40",
+    "m": [
+     "sore"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "air-guitar:32",
+    "m": [
+     "absurd"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "air-guitar:31",
+    "m": [
+     "harmless"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "air-guitar:33",
+    "m": [
+     "refreshing"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "air-guitar:41",
+    "m": [
+     "Judging by"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "iceland-elves:39",
+    "m": [
+     "brought in"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "iceland-elves:38",
+    "m": [
+     "partly because"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "air-guitar:11",
+    "m": [
+     "fixture"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "seagulls:31",
+    "m": [
+     "wary of"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "seagulls:29",
+    "m": [
+     "given up"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "seagulls:30",
+    "m": [
+     "altogether"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "seagulls:27",
+    "m": [
+     "approach"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "seagulls:28",
+    "m": [
+     "hesitate"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "seagulls:47",
+    "m": [
+     "look them in the eye"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "iceland-elves:40",
+    "m": [
+     "Whether or not"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "iceland-elves:42",
+    "m": [
+     "could do with"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 0,
+    "ans": "seaside",
+    "hint": "海边、海滨（多指度假地）"
+   },
+   {
+    "id": 2,
+    "i": 1,
+    "ans": "wits'",
+    "hint": "束手无策、急得没办法"
+   },
+   {
+    "id": 3,
+    "i": 2,
+    "ans": "came",
+    "hint": "想出（主意、办法）"
+   },
+   {
+    "id": 4,
+    "i": 3,
+    "ans": "edge",
+    "hint": "在……的边上"
+   },
+   {
+    "id": 5,
+    "i": 4,
+    "ans": "keeping",
+    "hint": "看着、留意"
+   },
+   {
+    "id": 6,
+    "i": 5,
+    "ans": "bold",
+    "hint": "大胆的"
+   },
+   {
+    "id": 7,
+    "i": 5,
+    "ans": "cheeky",
+    "hint": "厚脸皮的、调皮放肆的"
+   },
+   {
+    "id": 8,
+    "i": 6,
+    "ans": "unwrap",
+    "hint": "拆开（包装）"
+   },
+   {
+    "id": 9,
+    "i": 6,
+    "ans": "swoop",
+    "hint": "（鸟）俯冲下来"
+   },
+   {
+    "id": 10,
+    "i": 6,
+    "ans": "make",
+    "hint": "拿了……就跑、偷走"
+   },
+   {
+    "id": 11,
+    "i": 6,
+    "ans": "flash",
+    "hint": "一瞬间、转眼之间"
+   },
+   {
+    "id": 12,
+    "i": 7,
+    "ans": "shriek",
+    "hint": "尖叫"
+   },
+   {
+    "id": 13,
+    "i": 7,
+    "ans": "retreat",
+    "hint": "撤退、退到（安全处）"
+   },
+   {
+    "id": 14,
+    "i": 7,
+    "ans": "plays",
+    "hint": "（事情）发生、上演"
+   },
+   {
+    "id": 15,
+    "i": 8,
+    "ans": "opportunists",
+    "hint": "投机者、善于抓机会的人"
+   },
+   {
+    "id": 16,
+    "i": 9,
+    "ans": "through",
+    "hint": "在……里翻找"
+   },
+   {
+    "id": 17,
+    "i": 9,
+    "ans": "dwindled",
+    "hint": "逐渐减少"
+   },
+   {
+    "id": 18,
+    "i": 9,
+    "ans": "easy",
+    "hint": "容易弄到"
+   },
+   {
+    "id": 19,
+    "i": 10,
+    "ans": "adapted",
+    "hint": "适应"
+   },
+   {
+    "id": 20,
+    "i": 10,
+    "ans": "scavenge",
+    "hint": "捡食、翻找（剩余物）"
+   },
+   {
+    "id": 21,
+    "i": 10,
+    "ans": "around",
+    "hint": "被随手乱放"
+   },
+   {
+    "id": 22,
+    "i": 11,
+    "ans": "inland",
+    "hint": "在内陆、往内陆"
+   },
+   {
+    "id": 23,
+    "i": 11,
+    "ans": "fill",
+    "hint": "被……填满"
+   },
+   {
+    "id": 24,
+    "i": 12,
+    "ans": "minority",
+    "hint": "……中的少数"
+   },
+   {
+    "id": 25,
+    "i": 12,
+    "ans": "away",
+    "hint": "做了（坏事）而没受惩罚"
+   },
+   {
+    "id": 26,
+    "i": 13,
+    "ans": "everything",
+    "hint": "从 A 到 B 什么都……"
+   },
+   {
+    "id": 27,
+    "i": 13,
+    "ans": "scare",
+    "hint": "把……吓跑"
+   },
+   {
+    "id": 28,
+    "i": 14,
+    "ans": "caught",
+    "hint": "明白过来"
+   },
+   {
+    "id": 29,
+    "i": 15,
+    "ans": "fine",
+    "hint": "罚款"
+   },
+   {
+    "id": 30,
+    "i": 15,
+    "ans": "justify",
+    "hint": "很难说得过去、很难找到理由"
+   },
+   {
+    "id": 31,
+    "i": 15,
+    "ans": "decline",
+    "hint": "在衰退、在减少"
+   },
+   {
+    "id": 32,
+    "i": 16,
+    "ans": "even",
+    "hint": "正当……的时候（表对比）"
+   },
+   {
+    "id": 33,
+    "i": 16,
+    "ans": "thrive",
+    "hint": "兴旺、长得好"
+   },
+   {
+    "id": 34,
+    "i": 17,
+    "ans": "failed",
+    "hint": "其他办法都不管用时"
+   },
+   {
+    "id": 35,
+    "i": 17,
+    "ans": "lore",
+    "hint": "（民间）传说、口耳相传的知识"
+   },
+   {
+    "id": 36,
+    "i": 18,
+    "ans": "passed",
+    "hint": "传下来、传给后代"
+   },
+   {
+    "id": 37,
+    "i": 19,
+    "ans": "Disturb",
+    "hint": "打扰"
+   },
+   {
+    "id": 38,
+    "i": 19,
+    "ans": "offence",
+    "hint": "生气、觉得被冒犯"
+   },
+   {
+    "id": 39,
+    "i": 20,
+    "ans": "believe",
+    "hint": "相信……存在"
+   },
+   {
+    "id": 40,
+    "i": 20,
+    "ans": "swears",
+    "hint": "发誓、断言"
+   },
+   {
+    "id": 41,
+    "i": 21,
+    "ans": "rule",
+    "hint": "排除（可能性）"
+   },
+   {
+    "id": 42,
+    "i": 21,
+    "ans": "shrug",
+    "hint": "耸肩（表示不知道或无所谓）"
+   },
+   {
+    "id": 43,
+    "i": 21,
+    "ans": "Better",
+    "hint": "小心总比后悔好、宁可谨慎"
+   },
+   {
+    "id": 44,
+    "i": 22,
+    "ans": "cautious",
+    "hint": "谨慎的、小心的"
+   },
+   {
+    "id": 45,
+    "i": 23,
+    "ans": "rerouted",
+    "hint": "改道、改变路线"
+   },
+   {
+    "id": 46,
+    "i": 23,
+    "ans": "sparing",
+    "hint": "使免受（伤害）"
+   },
+   {
+    "id": 47,
+    "i": 24,
+    "ans": "mediator",
+    "hint": "调解人"
+   },
+   {
+    "id": 48,
+    "i": 25,
+    "ans": "design",
+    "hint": "故意地、有意为之"
+   },
+   {
+    "id": 49,
+    "i": 26,
+    "ans": "strum",
+    "hint": "（用手指）扫弦、弹拨"
+   },
+   {
+    "id": 50,
+    "i": 26,
+    "ans": "thin",
+    "hint": "稀薄的空气"
+   },
+   {
+    "id": 51,
+    "i": 26,
+    "ans": "leap",
+    "hint": "跳、跃"
+   },
+   {
+    "id": 52,
+    "i": 26,
+    "ans": "faces",
+    "hint": "做鬼脸"
+   },
+   {
+    "id": 53,
+    "i": 26,
+    "ans": "roaring",
+    "hint": "轰鸣的、喧闹的"
+   },
+   {
+    "id": 54,
+    "i": 27,
+    "ans": "stakes",
+    "hint": "（成败的）利害、赌注"
+   },
+   {
+    "id": 55,
+    "i": 27,
+    "ans": "charm",
+    "hint": "魅力、吸引力"
+   },
+   {
+    "id": 56,
+    "i": 28,
+    "ans": "dress",
+    "hint": "打扮、盛装"
+   },
+   {
+    "id": 57,
+    "i": 28,
+    "ans": "show",
+    "hint": "炫耀、卖弄"
+   },
+   {
+    "id": 58,
+    "i": 28,
+    "ans": "compete",
+    "hint": "争夺、为……而竞争"
+   },
+   {
+    "id": 59,
+    "i": 28,
+    "ans": "conviction",
+    "hint": "满怀信念地、坚定地"
+   },
+   {
+    "id": 60,
+    "i": 29,
+    "ans": "took",
+    "hint": "开始从事（爱好、运动）"
+   },
+   {
+    "id": 61,
+    "i": 29,
+    "ans": "presence",
+    "hint": "台风、舞台魅力"
+   },
+   {
+    "id": 62,
+    "i": 29,
+    "ans": "convince",
+    "hint": "使相信、说服"
+   },
+   {
+    "id": 63,
+    "i": 29,
+    "ans": "imaginary",
+    "hint": "想象中的、虚构的"
+   },
+   {
+    "id": 64,
+    "i": 30,
+    "ans": "words",
+    "hint": "换句话说、也就是说"
+   },
+   {
+    "id": 65,
+    "i": 30,
+    "ans": "differ",
+    "hint": "恕难苟同、我不这么认为"
+   },
+   {
+    "id": 66,
+    "i": 31,
+    "ans": "breath",
+    "hint": "上气不接下气、气喘吁吁"
+   },
+   {
+    "id": 67,
+    "i": 31,
+    "ans": "sore",
+    "hint": "疼痛的、酸痛的"
+   },
+   {
+    "id": 68,
+    "i": 32,
+    "ans": "absurd",
+    "hint": "荒唐的、荒谬可笑的"
+   },
+   {
+    "id": 69,
+    "i": 32,
+    "ans": "harmless",
+    "hint": "无害的、无恶意的"
+   },
+   {
+    "id": 70,
+    "i": 32,
+    "ans": "refreshing",
+    "hint": "令人耳目一新的"
+   },
+   {
+    "id": 71,
+    "i": 33,
+    "ans": "Judging",
+    "hint": "从……来看、根据……判断"
+   },
+   {
+    "id": 72,
+    "i": 34,
+    "ans": "brought",
+    "hint": "带来（收入）"
+   },
+   {
+    "id": 73,
+    "i": 34,
+    "ans": "because",
+    "hint": "部分是因为"
+   },
+   {
+    "id": 74,
+    "i": 34,
+    "ans": "fixture",
+    "hint": "固定节目、常设活动"
+   },
+   {
+    "id": 75,
+    "i": 35,
+    "ans": "wary",
+    "hint": "对……有戒心、提防"
+   },
+   {
+    "id": 76,
+    "i": 35,
+    "ans": "given",
+    "hint": "放弃"
+   },
+   {
+    "id": 77,
+    "i": 35,
+    "ans": "altogether",
+    "hint": "完全、彻底"
+   },
+   {
+    "id": 78,
+    "i": 36,
+    "ans": "approach",
+    "hint": "靠近、接近"
+   },
+   {
+    "id": 79,
+    "i": 36,
+    "ans": "hesitate",
+    "hint": "犹豫"
+   },
+   {
+    "id": 80,
+    "i": 37,
+    "ans": "eye",
+    "hint": "直视某人的眼睛"
+   },
+   {
+    "id": 81,
+    "i": 38,
+    "ans": "Whether",
+    "hint": "不管是否……"
+   },
+   {
+    "id": 82,
+    "i": 38,
+    "ans": "could",
+    "hint": "很需要、要是有……就好了"
+   }
+  ],
+  "breakdown": {
+   "en": "The council once threatened to fine anyone caught feeding them, but such rules are hard to justify when the gulls themselves are in decline across the country.",
+   "points": [
+    "主干：The council once threatened to fine anyone ..., but such rules are hard to justify when ...。",
+    "anyone caught feeding them：过去分词短语 caught feeding them 修饰 anyone，be caught doing = 被抓到在做……。",
+    "but 后面是转折：such rules are hard to justify（这样的规定很难站得住脚）。",
+    "when the gulls themselves are in decline：when 在这里带一点“既然、考虑到”的意思；themselves 强调“海鸥本身”。"
+   ]
+  }
+ }
+}

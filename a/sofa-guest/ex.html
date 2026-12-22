@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Guest on the Sofa · 例句默写纸 · 外刊精读</title><style>
+:root{--bg:#FFF8F1;--fg:#3B2F2A;--muted:#8C7B71;--line:#E9D8CA;--accent:#3F86D6;--soft:#E4F0FC;--surface:#fff}
+html[data-lang="ko"]{--accent:#E8618F;--soft:#FDE6EF} html[data-lang="ja"]{--accent:#3F9E6C;--soft:#DFF3E7} html[data-lang="yue"]{--accent:#D9693A;--soft:#FCE9DE}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.in{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.back{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.btn,.prev{appearance:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;line-height:1.2;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn{border:0;background:var(--accent);color:#fff} .prev{border:2px solid var(--line);background:var(--surface);color:var(--muted);padding:6px 14px;font-size:13px}
+h1{margin:6px 0 2px;font-weight:800;font-size:24px;line-height:1.3} h2{margin:0 0 6px;font-size:18px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px;padding:12px 14px;background:var(--surface);border-radius:16px}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600}
+.sheet{background:var(--surface);border-radius:16px;padding:16px 18px}
+.blk{margin:0 0 6px;color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.04em}
+.q{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.zh{margin:0;font-size:15.5px;line-height:1.6} .zh b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 13px ui-monospace,Menlo,monospace}
+.hint{display:none;margin:2px 0 0 1.9em;color:var(--muted);font-size:12.5px}
+.hints .hint{display:block}
+.ln{height:30px;margin-left:1.9em;border-bottom:1px solid #C9B8AA}
+.gap{height:8px}
+.ans{margin-top:22px}
+.noans .ans{display:none}
+.a{margin:0 0 6px;font:400 15px/1.55 Georgia,'Times New Roman',serif} .a b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.a .r{display:block;margin-left:2.2em;color:var(--muted);font:400 12.5px/1.5 ui-rounded,system-ui,sans-serif}
+.foot{margin:12px 0 0;color:var(--muted);font-size:12.5px}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff} .in{max-width:none;padding:0} .noprint{display:none!important}
+  h1{font-size:16px;margin:0} .sub{font-size:9.5px;margin:0 0 6px}
+  .sheet{padding:0;border-radius:0}
+  .zh{font-size:11.5px} .zh b{font-size:10px} .hint{font-size:9.5px}
+  .q{margin:0 0 7px} .ln{height:8.5mm;border-bottom-color:#999}
+  .ans{margin-top:0;break-before:page;page-break-before:always}
+  h2{font-size:14px} .a{font-size:11px;margin:0 0 3px} .a b{font-size:9px} .a .r{font-size:9.5px}
+  .foot{display:none}
+}
+
+.sheet{counter-reset:q}
+.it{break-inside:avoid;page-break-inside:avoid;margin:0 0 8px;counter-increment:q}
+.zh2{margin:0;font-size:14.5px;line-height:1.55}
+.zh2::before,.a::before{display:inline-block;min-width:2em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.zh2::before{content:counter(q)}
+.cl{margin:2px 0 0 2em;font:400 15px/1.9 Georgia,'Times New Roman',serif}
+.cl u{display:inline-block;min-width:5em;border-bottom:1px solid #777;text-decoration:none;color:transparent}
+.it .ln{margin-left:2em}
+.m-cloze .ln,.m-sent .cl{display:none}
+.one .e1{display:none}
+.list{counter-reset:a}
+.a{counter-increment:a} .a::before{content:counter(a)}
+#mm{position:absolute;left:-9999px;top:0;width:1px;height:277mm}
+.tip{margin:0 0 12px;color:var(--muted);font-size:13px}
+/* print: explicit pages (div.pg) each with two (or three) side-by-side columns (div.col); the script fills them in order and
+   picks the largest type that fits. No CSS multi-column: Safari/WebKit lays columns out wrongly when printing. */
+@page{size:A4;margin:10mm}
+body.printing{background:#fff}
+.printing .in{width:186mm;max-width:none;padding:0;margin:0 auto;line-height:1.35}
+.printing .top,.printing .ctl,.printing .foot,.printing .tip,.printing .sheet,.printing .in > h1,.printing .in > .sub{display:none}
+.pages{display:none}
+.printing .pages{display:block}
+.pg{break-after:page;page-break-after:always;overflow:hidden}
+.pg:last-child{break-after:auto;page-break-after:auto}
+@media screen{.printing .pg{margin-bottom:10mm;padding-bottom:8mm;border-bottom:1px dashed #999}}
+.pg h1{font-size:1.5em;margin:0} .pg .sub{font-size:.85em;margin:0 0 .5em}
+.cols{display:flex;gap:5mm;align-items:flex-start}
+.col{flex:1 1 0;min-width:0;overflow:hidden}
+.col + .col{border-left:.3pt solid #ccc;padding-left:2.5mm}
+.pg .it{margin:0 0 .5em}
+.pg .zh2{font-size:1em;line-height:1.3} .pg .zh2::before,.pg .a::before{font-size:.85em}
+.pg .cl{font-size:1.05em;line-height:1.85;margin:0 0 0 2em}
+.pg .it .ln{height:2.3em;margin-left:2em;border-bottom:.4pt solid #888}
+.pg h2{font-size:1.2em;margin:0 0 .3em}
+.pg .a{font-size:1em;margin:0 0 .25em} .pg .a .r{font-size:.85em}
+.pg .zh2::before{content:attr(data-n)} .pg .a::before{content:attr(data-n)}
+@media print{.noprint{display:none!important}}
+</style></head><body class="m-sent"><div class="in"><div class="top noprint"><a class="back" href="./#words">‹ 回到文章</a><span><a class="prev" href="list.html">单词表</a> <button class="prev" type="button" id="prevBtn">预览打印效果</button> <button class="btn" type="button" id="printBtn">打印 / 存成 PDF</button></span></div><h1>The Guest on the Sofa · 例句默写纸</h1><p class="sub">2026-12-23 · 生词例句 · 看中文写出英文例句（或填出空着的词），写完再看最后的答案。　姓名 ________　日期 ________</p><div class="ctl noprint"><label><input type="radio" name="mode" value="sent"> 整句默写（看中文写整句）</label><label><input type="radio" name="mode" value="cloze"> 挖空填词（句子里空出生词）</label><label><input type="checkbox" id="one"> 每个词只要 1 句</label><label><input type="checkbox" id="withans"> 附答案（另起一页）</label></div><p class="tip noprint">打印：点“预览打印效果”→“打印”，打印设置里选“双面打印”。默写占一张纸的正反两面，答案在第三页（单独一张）。</p><div class="sheet"><div class="qs" id="qs1"><div class="it e0"><p class="zh2">我们放了杀虫烟雾弹，一整天没回家。</p><p class="cl">We set off a <u>bug bomb</u> and stayed out of the house all day.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">去年夏天这套公寓熏了两次虫。</p><p class="cl">The flat was <u>bug-bombed</u> twice last summer.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">你今晚可以睡我们家沙发。</p><p class="cl">You can <u>crash</u> on our sofa tonight.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他没赶上末班车，就在朋友家借住了一晚。</p><p class="cl">He missed the last train and <u>crashed at</u> a friend's place.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">抱歉没接到你电话，我完全忘了。</p><p class="cl">Sorry I missed your call — I totally <u>spaced</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我走神了，会议有一半没听进去。</p><p class="cl">I <u>spaced out</u> and missed half of the meeting.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们要跟公公婆婆一起过新年。</p><p class="cl">We're spending New Year with my <u>in-laws</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她和婆家人相处得很好。</p><p class="cl">She gets on well with her <u>in-laws</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这周末能帮我喂一下猫吗？</p><p class="cl">Can you <u>do me a solid</u> and feed my cat this weekend?</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我车坏的时候，他真是帮了我大忙。</p><p class="cl">He really <u>did me a solid</u> when my car broke down.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">菜要凉了，快吃吧！</p><p class="cl">The food's getting cold, so <u>dig in</u>!</p><div class="ln"></div></div><div class="it e1"><p class="zh2">披萨一到，我们全都大吃起来。</p><p class="cl">We all <u>dug in</u> as soon as the pizza arrived.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">快来坐下，汤可要凉了！</p><p class="cl">Come to the table — this soup is <u>not getting any hotter</u>!</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">趁现在去旅行吧，我们可不会越来越年轻。</p><p class="cl">Let's travel now; we're <u>not getting any younger</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">绿茶富含多酚。</p><p class="cl">Green tea is rich in <u>polyphenols</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">红酒里含有来自葡萄皮的多酚。</p><p class="cl">Red wine contains <u>polyphenols</u> from grape skins.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">橙子籽里有很多发苦的柠檬苦素。</p><p class="cl">Orange seeds are full of bitter <u>limonoids</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">科学家在研究柠檬苦素在人体内如何起作用。</p><p class="cl">Scientists are studying how <u>limonoids</u> act in the body.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">问问能不能打折又没坏处。</p><p class="cl">It <u>can&#x27;t hurt</u> to ask for a discount.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">再多练一点也没坏处。</p><p class="cl">A little more practice <u>wouldn&#x27;t hurt</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">做之前把土豆发绿的部分切掉。</p><p class="cl">Cut the <u>green parts</u> off the potatoes before cooking.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">这道汤只用葱绿的部分。</p><p class="cl">Use only the <u>green parts</u> of the onions for this soup.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">冰块用完了请把冰格加满水。</p><p class="cl">Please fill the <u>ice tray</u> when you've used the last cube.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我用冰格把喝剩的咖啡冻起来。</p><p class="cl">I freeze leftover coffee in an <u>ice tray</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">就价格来说，小一点的那套公寓更好。</p><p class="cl"><u>In terms of</u> price, the smaller flat is better.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这两座城市大小差不多。</p><p class="cl">The two cities are similar <u>in terms of</u> size.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们相遇纯属偶然。</p><p class="cl">We met by <u>pure</u> chance.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这枚戒指是纯金的。</p><p class="cl">The ring is made of <u>pure</u> gold.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">乐评人称赞了这支乐队的演奏功力。</p><p class="cl">Critics praised the band's <u>musicianship</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">扎实的音乐功底需要多年练习。</p><p class="cl">Good <u>musicianship</u> takes years of practice.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">持械抢劫是重罪。</p><p class="cl">Armed robbery is a <u>felony</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他被控两项重罪。</p><p class="cl">He was charged with two <u>felonies</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">案子最后以查封两套房产告终。</p><p class="cl">The case ended with the <u>asset seizure</u> of two houses.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">公司变卖资产还债。</p><p class="cl">The company sold its <u>assets</u> to pay its debts.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">很抱歉让你受这份罪。</p><p class="cl">I'm sorry to <u>put</u> you through this <u>ordeal</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">人质们向记者讲述了他们的苦难经历。</p><p class="cl">The hostages described their <u>ordeal</u> to reporters.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">他毒瘾上头，在街上冲所有人大吼。</p><p class="cl">He was <u>tweaking</u> and shouting at everyone in the street.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我只需要把设计稍微调整一下。</p><p class="cl">I just need to <u>tweak</u> the design a little.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">再多的道歉也无法挽回这些损失。</p><p class="cl"><u>No amount of</u> apologies will undo the damage.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">再多的咖啡也不会让我爱上周一的早晨。</p><p class="cl"><u>No amount of</u> coffee will make me enjoy Monday mornings.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">那份工作帮她改变了人生。</p><p class="cl">The job helped her <u>turn her life around</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">新经理一年就让公司扭亏为盈。</p><p class="cl">The new manager <u>turned the company around</u> in a year.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">那场拳赛在付费点播频道播出。</p><p class="cl">The fight is on a <u>pay-per-view</u> channel.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们付费点播看了那场演唱会。</p><p class="cl">We watched the concert on <u>pay-per-view</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我把妈妈的号码设成了快速拨号。</p><p class="cl">I have my mum on <u>speed dial</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">把我设成快速拨号，需要帮忙时好找我。</p><p class="cl">Put me on your <u>speed dial</u> in case you need help.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">很多人愿意为有机食品多花钱。</p><p class="cl">Many people <u>pay a premium</u> for organic food.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我今年的车险保费涨了。</p><p class="cl">My car insurance <u>premium</u> went up this year.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">修理花了我两千块。</p><p class="cl">The repairs cost me two <u>grand</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他一个月大约挣五千。</p><p class="cl">He makes about five <u>grand</u> a month.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他们出价五万，我们还价六万。</p><p class="cl">They offered 50,000, so we made a <u>counteroffer</u> of 60,000.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">老板提出新的条件挽留她。</p><p class="cl">Her boss made a <u>counteroffer</u> to stop her leaving.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">你干吗把这些破烂都堆在车库里？</p><p class="cl">Why do you keep all this <u>crap</u> in the garage?</p><div class="ln"></div></div><div class="it e1"><p class="zh2">别信那些鬼话。</p><p class="cl">Don't believe that <u>crap</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">房租太高了，能通融一下吗？</p><p class="cl">The rent is too high. Can you <u>give me a break</u>?</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我工作一整天了，需要休息一下。</p><p class="cl">I've been working all day and I <u>need a break</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这家店在清理旧库存。</p><p class="cl">The shop is selling off its old <u>inventory</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们把公寓里的所有东西列了份清单。</p><p class="cl">We made an <u>inventory</u> of everything in the flat.</p><div class="ln"></div></div></div><div class="ans"><h2>答案（例句原文，生词加粗）</h2><div class="list"><p class="a e0">We set off a <strong>bug bomb</strong> and stayed out of the house all day.</p><p class="a e1">The flat was <strong>bug-bombed</strong> twice last summer.</p><p class="a e0">You can <strong>crash</strong> on our sofa tonight.</p><p class="a e1">He missed the last train and <strong>crashed at</strong> a friend's place.</p><p class="a e0">Sorry I missed your call — I totally <strong>spaced</strong>.</p><p class="a e1">I <strong>spaced out</strong> and missed half of the meeting.</p><p class="a e0">We're spending New Year with my <strong>in-laws</strong>.</p><p class="a e1">She gets on well with her <strong>in-laws</strong>.</p><p class="a e0">Can you <strong>do me a solid</strong> and feed my cat this weekend?</p><p class="a e1">He really <strong>did me a solid</strong> when my car broke down.</p><p class="a e0">The food's getting cold, so <strong>dig in</strong>!</p><p class="a e1">We all <strong>dug in</strong> as soon as the pizza arrived.</p><p class="a e0">Come to the table — this soup is <strong>not getting any hotter</strong>!</p><p class="a e1">Let's travel now; we're <strong>not getting any younger</strong>.</p><p class="a e0">Green tea is rich in <strong>polyphenols</strong>.</p><p class="a e1">Red wine contains <strong>polyphenols</strong> from grape skins.</p><p class="a e0">Orange seeds are full of bitter <strong>limonoids</strong>.</p><p class="a e1">Scientists are studying how <strong>limonoids</strong> act in the body.</p><p class="a e0">It <strong>can&#x27;t hurt</strong> to ask for a discount.</p><p class="a e1">A little more practice <strong>wouldn&#x27;t hurt</strong>.</p><p class="a e0">Cut the <strong>green parts</strong> off the potatoes before cooking.</p><p class="a e1">Use only the <strong>green parts</strong> of the onions for this soup.</p><p class="a e0">Please fill the <strong>ice tray</strong> when you've used the last cube.</p><p class="a e1">I freeze leftover coffee in an <strong>ice tray</strong>.</p><p class="a e0"><strong>In terms of</strong> price, the smaller flat is better.</p><p class="a e1">The two cities are similar <strong>in terms of</strong> size.</p><p class="a e0">We met by <strong>pure</strong> chance.</p><p class="a e1">The ring is made of <strong>pure</strong> gold.</p><p class="a e0">Critics praised the band's <strong>musicianship</strong>.</p><p class="a e1">Good <strong>musicianship</strong> takes years of practice.</p><p class="a e0">Armed robbery is a <strong>felony</strong>.</p><p class="a e1">He was charged with two <strong>felonies</strong>.</p><p class="a e0">The case ended with the <strong>asset seizure</strong> of two houses.</p><p class="a e1">The company sold its <strong>assets</strong> to pay its debts.</p><p class="a e0">I'm sorry to <strong>put</strong> you through this <strong>ordeal</strong>.</p><p class="a e1">The hostages described their <strong>ordeal</strong> to reporters.</p><p class="a e0">He was <strong>tweaking</strong> and shouting at everyone in the street.</p><p class="a e1">I just need to <strong>tweak</strong> the design a little.</p><p class="a e0"><strong>No amount of</strong> apologies will undo the damage.</p><p class="a e1"><strong>No amount of</strong> coffee will make me enjoy Monday mornings.</p><p class="a e0">The job helped her <strong>turn her life around</strong>.</p><p class="a e1">The new manager <strong>turned the company around</strong> in a year.</p><p class="a e0">The fight is on a <strong>pay-per-view</strong> channel.</p><p class="a e1">We watched the concert on <strong>pay-per-view</strong>.</p><p class="a e0">I have my mum on <strong>speed dial</strong>.</p><p class="a e1">Put me on your <strong>speed dial</strong> in case you need help.</p><p class="a e0">Many people <strong>pay a premium</strong> for organic food.</p><p class="a e1">My car insurance <strong>premium</strong> went up this year.</p><p class="a e0">The repairs cost me two <strong>grand</strong>.</p><p class="a e1">He makes about five <strong>grand</strong> a month.</p><p class="a e0">They offered 50,000, so we made a <strong>counteroffer</strong> of 60,000.</p><p class="a e1">Her boss made a <strong>counteroffer</strong> to stop her leaving.</p><p class="a e0">Why do you keep all this <strong>crap</strong> in the garage?</p><p class="a e1">Don't believe that <strong>crap</strong>.</p><p class="a e0">The rent is too high. Can you <strong>give me a break</strong>?</p><p class="a e1">I've been working all day and I <strong>need a break</strong>.</p><p class="a e0">The shop is selling off its old <strong>inventory</strong>.</p><p class="a e1">We made an <strong>inventory</strong> of everything in the flat.</p></div></div></div><p class="foot">选项会记住，下次打开还是这样。</p></div><div id="mm"></div><script>
+/* 例句默写纸. Options: 整句默写 / 挖空填词, one example per word, answers. Print (or 预览): the exercise is split over two pages
+   (front and back of one sheet) with the largest type that fits, page 1 filled first; the answers follow on a new page. If even
+   two pages are not enough, one example per word is used (and the preview says so). */
+(function(){
+  var b = document.body, root = document.documentElement, key = 'wk-ex-print', st = {mode:'sent', one:false, ans:true};
+  try { var r = JSON.parse(localStorage.getItem(key) || 'null'); if (r) st = {mode:r.mode === 'cloze' ? 'cloze' : 'sent', one:!!r.one, ans:r.ans !== false}; } catch (e) {}
+  var M = document.querySelectorAll('input[name=mode]'), one = document.getElementById('one'), ans = document.getElementById('withans');
+  function draw(){
+    b.classList.toggle('m-sent', st.mode === 'sent'); b.classList.toggle('m-cloze', st.mode === 'cloze');
+    b.classList.toggle('one', st.one); b.classList.toggle('noans', !st.ans);
+    M.forEach(function(x){ x.checked = x.value === st.mode; }); one.checked = st.one; ans.checked = st.ans;
+  }
+  function save(){ try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} }
+  M.forEach(function(x){ x.addEventListener('change', function(){ st.mode = x.value; save(); draw(); }); });
+  one.addEventListener('change', function(){ st.one = one.checked; save(); draw(); });
+  ans.addEventListener('change', function(){ st.ans = ans.checked; save(); draw(); });
+
+  /* print layout: copies of the visible items are laid into explicit pages and columns (measured on screen in mm-sized boxes) */
+  var inn = document.querySelector('.in'), pages = document.createElement('div'); pages.className = 'pages'; inn.appendChild(pages);
+  var SPARE = 0.95, auto1 = false, over = false, preview = false;
+  function H(){ return document.getElementById('mm').getBoundingClientRect().height * SPARE; }
+  function visible(sel){ return [].slice.call(document.querySelectorAll(sel)).filter(function(x){ return getComputedStyle(x).display !== 'none'; }); }
+  /* lay `els` (clones) into pages of `ncol` columns at font size fs; returns the number of pages used */
+  function layout(els, ncol, fs, head, maxPages){
+    pages.innerHTML = '';
+    var pgNo = 0, pg, cols, ci, avail;
+    function newPage(){
+      pg = document.createElement('div'); pg.className = 'pg'; pg.style.fontSize = fs + 'px'; pages.appendChild(pg);
+      if (pgNo === 0 && head) pg.appendChild(head.cloneNode(true));
+      var row = document.createElement('div'); row.className = 'cols'; pg.appendChild(row);
+      cols = []; for (var c = 0; c < ncol; c++){ var d = document.createElement('div'); d.className = 'col'; row.appendChild(d); cols.push(d); }
+      avail = H() - (row.getBoundingClientRect().top - pg.getBoundingClientRect().top);
+      ci = 0; pgNo++;
+    }
+    newPage();
+    for (var k = 0; k < els.length; k++){
+      var el = els[k]; cols[ci].appendChild(el);
+      if (cols[ci].scrollHeight > avail && cols[ci].children.length > 1){     /* full: move it to the next column / page */
+        cols[ci].removeChild(el);
+        if (++ci >= ncol){ if (pgNo >= maxPages) return 99; newPage(); }
+        cols[ci].appendChild(el);
+      }
+    }
+    return pgNo;
+  }
+  function clones(sel, attr){
+    var n = 0;
+    return visible(sel).map(function(x){ var c = x.cloneNode(true); n++; var t = c.querySelector(attr) || c; t.setAttribute('data-n', n); return c; });
+  }
+  var ansPage = null;
+  function header(){ var d = document.createElement('div'); d.appendChild(document.querySelector('h1').cloneNode(true)); d.appendChild(document.querySelector('.sub').cloneNode(true)); return d; }
+  function fitEx(){
+    var head = header();
+    var cols = st.mode === 'cloze' ? [2, 3] : [2];
+    for (var c = 0; c < cols.length; c++)
+      for (var f = 14; f >= 7.5; f -= 0.25){ var els = clones('#qs1 .it', '.zh2'); if (layout(els, cols[c], f, head, 2) <= 2) return true; }
+    return false;
+  }
+  function fitAns(){
+    var exPages = [].slice.call(pages.children);
+    var h2 = document.querySelector('.ans h2');
+    for (var f = 12; f >= 6; f -= 0.25){
+      var els = clones('.ans .a', '.a');
+      var keep = document.createDocumentFragment(); exPages.forEach(function(p){ keep.appendChild(p); });
+      var n = layout(els, 2, f, h2, 1);
+      var ap = pages.firstChild;
+      pages.insertBefore(keep, ap);
+      if (n <= 1) return;
+      pages.removeChild(ap);
+    }
+  }
+  function tipText(){
+    var t = document.getElementById('ptip'); if (!t) return;
+    t.textContent = over ? '这课词太多，两面也放不下，会多出一页。' : auto1 ? '两句放不下两面，已自动改成每个词 1 句。' : '';
+    t.style.display = t.textContent ? '' : 'none';
+  }
+  function fit(){
+    b.classList.add('printing'); auto1 = over = false;
+    if (!fitEx()){
+      if (!st.one){ b.classList.add('one'); auto1 = true; }
+      if (!fitEx()){ over = true; layout(clones('#qs1 .it', '.zh2'), st.mode === 'cloze' ? 3 : 2, 7.5, header(), 9); }
+    }
+    if (st.ans) fitAns();
+    tipText();
+  }
+  function clear(){ b.classList.remove('printing'); pages.innerHTML = ''; if (auto1){ auto1 = false; draw(); } }
+  window.addEventListener('beforeprint', function(){ if (!preview) fit(); });
+  window.addEventListener('afterprint', function(){ if (!preview) clear(); });
+  document.getElementById('prevBtn').addEventListener('click', function(){
+    preview = true; fit();
+    var old = document.getElementById('pbar'); if (old) old.remove();
+    var bar = document.createElement('div'); bar.className = 'noprint'; bar.id = 'pbar';
+    bar.style.cssText = 'position:fixed;top:10px;right:10px;z-index:9;display:flex;gap:6px;align-items:center';
+    bar.innerHTML = '<span id="ptip" style="font-size:12px;color:#8C7B71;background:#fff;padding:4px 8px;border-radius:8px"></span><button class="prev" type="button">退出预览</button> <button class="btn" type="button">打印 / 存成 PDF</button>';
+    bar.children[1].onclick = function(){ preview = false; clear(); bar.remove(); };
+    bar.children[2].onclick = function(){ window.print(); };
+    document.body.appendChild(bar);
+    tipText();
+    window.scrollTo(0, 0);
+  });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+  draw();
+})();
+</script></body></html>
