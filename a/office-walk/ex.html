@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Office That Went for a Walk · 例句默写纸 · 外刊精读</title><style>
+:root{--bg:#FFF8F1;--fg:#3B2F2A;--muted:#8C7B71;--line:#E9D8CA;--accent:#3F86D6;--soft:#E4F0FC;--surface:#fff}
+html[data-lang="ko"]{--accent:#E8618F;--soft:#FDE6EF} html[data-lang="ja"]{--accent:#3F9E6C;--soft:#DFF3E7} html[data-lang="yue"]{--accent:#D9693A;--soft:#FCE9DE}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.in{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.back{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.btn,.prev{appearance:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;line-height:1.2;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn{border:0;background:var(--accent);color:#fff} .prev{border:2px solid var(--line);background:var(--surface);color:var(--muted);padding:6px 14px;font-size:13px}
+h1{margin:6px 0 2px;font-weight:800;font-size:24px;line-height:1.3} h2{margin:0 0 6px;font-size:18px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px;padding:12px 14px;background:var(--surface);border-radius:16px}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600}
+.sheet{background:var(--surface);border-radius:16px;padding:16px 18px}
+.blk{margin:0 0 6px;color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.04em}
+.q{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.zh{margin:0;font-size:15.5px;line-height:1.6} .zh b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 13px ui-monospace,Menlo,monospace}
+.hint{display:none;margin:2px 0 0 1.9em;color:var(--muted);font-size:12.5px}
+.hints .hint{display:block}
+.ln{height:30px;margin-left:1.9em;border-bottom:1px solid #C9B8AA}
+.gap{height:8px}
+.ans{margin-top:22px}
+.noans .ans{display:none}
+.a{margin:0 0 6px;font:400 15px/1.55 Georgia,'Times New Roman',serif} .a b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.a .r{display:block;margin-left:2.2em;color:var(--muted);font:400 12.5px/1.5 ui-rounded,system-ui,sans-serif}
+.foot{margin:12px 0 0;color:var(--muted);font-size:12.5px}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff} .in{max-width:none;padding:0} .noprint{display:none!important}
+  h1{font-size:16px;margin:0} .sub{font-size:9.5px;margin:0 0 6px}
+  .sheet{padding:0;border-radius:0}
+  .zh{font-size:11.5px} .zh b{font-size:10px} .hint{font-size:9.5px}
+  .q{margin:0 0 7px} .ln{height:8.5mm;border-bottom-color:#999}
+  .ans{margin-top:0;break-before:page;page-break-before:always}
+  h2{font-size:14px} .a{font-size:11px;margin:0 0 3px} .a b{font-size:9px} .a .r{font-size:9.5px}
+  .foot{display:none}
+}
+
+.sheet{counter-reset:q}
+.it{break-inside:avoid;page-break-inside:avoid;margin:0 0 8px;counter-increment:q}
+.zh2{margin:0;font-size:14.5px;line-height:1.55}
+.zh2::before,.a::before{display:inline-block;min-width:2em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.zh2::before{content:counter(q)}
+.cl{margin:2px 0 0 2em;font:400 15px/1.9 Georgia,'Times New Roman',serif}
+.cl u{display:inline-block;min-width:5em;border-bottom:1px solid #777;text-decoration:none;color:transparent}
+.it .ln{margin-left:2em}
+.m-cloze .ln,.m-sent .cl{display:none}
+.one .e1{display:none}
+.list{counter-reset:a}
+.a{counter-increment:a} .a::before{content:counter(a)}
+#mm{position:absolute;left:-9999px;top:0;width:1px;height:277mm}
+.tip{margin:0 0 12px;color:var(--muted);font-size:13px}
+/* print: explicit pages (div.pg) each with two (or three) side-by-side columns (div.col); the script fills them in order and
+   picks the largest type that fits. No CSS multi-column: Safari/WebKit lays columns out wrongly when printing. */
+@page{size:A4;margin:10mm}
+body.printing{background:#fff}
+.printing .in{width:186mm;max-width:none;padding:0;margin:0 auto;line-height:1.35}
+.printing .top,.printing .ctl,.printing .foot,.printing .tip,.printing .sheet,.printing .in > h1,.printing .in > .sub{display:none}
+.pages{display:none}
+.printing .pages{display:block}
+.pg{break-after:page;page-break-after:always;overflow:hidden}
+.pg:last-child{break-after:auto;page-break-after:auto}
+@media screen{.printing .pg{margin-bottom:10mm;padding-bottom:8mm;border-bottom:1px dashed #999}}
+.pg h1{font-size:1.5em;margin:0} .pg .sub{font-size:.85em;margin:0 0 .5em}
+.cols{display:flex;gap:5mm;align-items:flex-start}
+.col{flex:1 1 0;min-width:0;overflow:hidden}
+.col + .col{border-left:.3pt solid #ccc;padding-left:2.5mm}
+.pg .it{margin:0 0 .5em}
+.pg .zh2{font-size:1em;line-height:1.3} .pg .zh2::before,.pg .a::before{font-size:.85em}
+.pg .cl{font-size:1.05em;line-height:1.85;margin:0 0 0 2em}
+.pg .it .ln{height:2.3em;margin-left:2em;border-bottom:.4pt solid #888}
+.pg h2{font-size:1.2em;margin:0 0 .3em}
+.pg .a{font-size:1em;margin:0 0 .25em} .pg .a .r{font-size:.85em}
+.pg .zh2::before{content:attr(data-n)} .pg .a::before{content:attr(data-n)}
+@media print{.noprint{display:none!important}}
+</style></head><body class="m-sent"><div class="in"><div class="top noprint"><a class="back" href="./#words">‹ 回到文章</a><span><a class="prev" href="list.html">单词表</a> <button class="prev" type="button" id="prevBtn">预览打印效果</button> <button class="btn" type="button" id="printBtn">打印 / 存成 PDF</button></span></div><h1>The Office That Went for a Walk · 例句默写纸</h1><p class="sub">2026-12-24 · 生词例句 · 看中文写出英文例句（或填出空着的词），写完再看最后的答案。　姓名 ________　日期 ________</p><div class="ctl noprint"><label><input type="radio" name="mode" value="sent"> 整句默写（看中文写整句）</label><label><input type="radio" name="mode" value="cloze"> 挖空填词（句子里空出生词）</label><label><input type="checkbox" id="one"> 每个词只要 1 句</label><label><input type="checkbox" id="withans"> 附答案（另起一页）</label></div><p class="tip noprint">打印：点“预览打印效果”→“打印”，打印设置里选“双面打印”。默写占一张纸的正反两面，答案在第三页（单独一张）。</p><div class="sheet"><div class="qs" id="qs1"><div class="it e0"><p class="zh2">上班族常常过着久坐不动的生活。</p><p class="cl">Office workers often lead a <u>sedentary</u> lifestyle.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">久坐的工作可能对腰背不好。</p><p class="cl">A <u>sedentary</u> job can be bad for your back.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">由于网络普及，很少有人买地图了。</p><p class="cl">Because of the <u>prevalence</u> of the internet, few people buy maps.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">这种病的发病率正在下降。</p><p class="cl">The <u>prevalence</u> of the disease is falling.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们的导游是个活泼的女士，话说个不停。</p><p class="cl">Our guide was a <u>vivacious</u> woman who never stopped talking.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">他喜欢上了她活泼的性格。</p><p class="cl">He fell for her <u>vivacious</u> personality.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">市长很有个人魅力，但没什么主意。</p><p class="cl">The mayor has great <u>charisma</u> but few ideas.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">好老师不一定非得有感召力。</p><p class="cl">Good teachers don't always need <u>charisma</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我这一周工作忙得不可开交。</p><p class="cl">I've had a <u>hectic</u> week at work.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她的日程很满，但总能抽出时间看书。</p><p class="cl">She has a <u>hectic</u> schedule but always finds time to read.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">这所大学将开展一项睡眠研究。</p><p class="cl">The university will <u>undertake</u> a study of sleep.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他答应六月前还清这笔钱。</p><p class="cl">He <u>undertook</u> to pay the money back by June.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">安静的图书馆有利于学习。</p><p class="cl">A quiet library is <u>conducive to</u> learning.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">明亮的屏幕不利于睡个好觉。</p><p class="cl">Bright screens are not <u>conducive to</u> sleeping well.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">新桥将促进两镇之间的贸易。</p><p class="cl">The new bridge will <u>facilitate</u> trade between the two towns.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">科技能促进学习，但无法取代老师。</p><p class="cl">Technology can <u>facilitate</u> learning, but it cannot replace teachers.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">她很享受挑战。</p><p class="cl">She <u>relishes</u> a challenge.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他津津有味地吃着面条。</p><p class="cl">He ate the noodles <u>with relish</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">一些反对者认为机场会太吵。</p><p class="cl">Some <u>objectors</u> argue that the airport will be too noisy.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">会上只有一个人反对。</p><p class="cl">There was only one <u>objector</u> at the meeting.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">有些人主张家庭作业是浪费时间。</p><p class="cl">Some people <u>contend</u> that homework is a waste of time.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">公司声称自己的产品是安全的。</p><p class="cl">The company <u>contends</u> that its products are safe.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">影评人认为这部电影太长了。</p><p class="cl">Critics <u>opined</u> that the film was too long.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他喜欢对自己一窍不通的事发表高见。</p><p class="cl">He likes to <u>opine</u> on subjects he knows nothing about.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">两个方案各有优点。</p><p class="cl">Both plans have their <u>merits</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她的想法有可取之处，但花费太高。</p><p class="cl">Her idea has <u>merit</u>, but it would cost too much.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他坚称自己从没见过那封信。</p><p class="cl">He <u>asserted</u> that he had never seen the letter.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">报告断言这条河是干净的。</p><p class="cl">The report <u>asserts</u> that the river is clean.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">无良商贩占游客的便宜。</p><p class="cl"><u>Unscrupulous</u> sellers take advantage of tourists.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这项法律保护租客不受无良房东的侵害。</p><p class="cl">The law protects tenants from <u>unscrupulous</u> landlords.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">手术前医生需要征得你的同意。</p><p class="cl">Doctors need your <u>consent</u> before the operation.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她父母终于同意了这次旅行。</p><p class="cl">Her parents finally <u>consented</u> to the trip.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她是一位非常正直的政治家。</p><p class="cl">She is a politician of great <u>integrity</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">没有人怀疑他的正直。</p><p class="cl">Nobody doubts his <u>integrity</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">现在回想起来，我当时应该接受那份工作。</p><p class="cl"><u>In retrospect</u>, I should have taken the job.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">事后看来，那是个严重的错误。</p><p class="cl">It was, <u>in retrospect</u>, a terrible mistake.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们力求一周内回复每封信。</p><p class="cl">We <u>strive</u> to answer every letter within a week.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">运动员追求完美。</p><p class="cl">Athletes <u>strive</u> for perfection.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">学语言需要时间和毅力。</p><p class="cl">Learning a language takes time and <u>persistence</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她的坚持终于有了回报。</p><p class="cl">Her <u>persistence</u> finally paid off.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这一发现对医生意义重大。</p><p class="cl">This discovery is <u>of great significance</u> to doctors.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">这个日期对我没什么意义。</p><p class="cl">The date is <u>of little significance</u> to me.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">做志愿者让她有满足感。</p><p class="cl">Volunteering gives her a <u>sense of fulfilment</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他在教书中找到了满足感。</p><p class="cl">He found <u>fulfilment</u> in teaching.</p><div class="ln"></div></div></div><div class="ans"><h2>答案（例句原文，生词加粗）</h2><div class="list"><p class="a e0">Office workers often lead a <strong>sedentary</strong> lifestyle.</p><p class="a e1">A <strong>sedentary</strong> job can be bad for your back.</p><p class="a e0">Because of the <strong>prevalence</strong> of the internet, few people buy maps.</p><p class="a e1">The <strong>prevalence</strong> of the disease is falling.</p><p class="a e0">Our guide was a <strong>vivacious</strong> woman who never stopped talking.</p><p class="a e1">He fell for her <strong>vivacious</strong> personality.</p><p class="a e0">The mayor has great <strong>charisma</strong> but few ideas.</p><p class="a e1">Good teachers don't always need <strong>charisma</strong>.</p><p class="a e0">I've had a <strong>hectic</strong> week at work.</p><p class="a e1">She has a <strong>hectic</strong> schedule but always finds time to read.</p><p class="a e0">The university will <strong>undertake</strong> a study of sleep.</p><p class="a e1">He <strong>undertook</strong> to pay the money back by June.</p><p class="a e0">A quiet library is <strong>conducive to</strong> learning.</p><p class="a e1">Bright screens are not <strong>conducive to</strong> sleeping well.</p><p class="a e0">The new bridge will <strong>facilitate</strong> trade between the two towns.</p><p class="a e1">Technology can <strong>facilitate</strong> learning, but it cannot replace teachers.</p><p class="a e0">She <strong>relishes</strong> a challenge.</p><p class="a e1">He ate the noodles <strong>with relish</strong>.</p><p class="a e0">Some <strong>objectors</strong> argue that the airport will be too noisy.</p><p class="a e1">There was only one <strong>objector</strong> at the meeting.</p><p class="a e0">Some people <strong>contend</strong> that homework is a waste of time.</p><p class="a e1">The company <strong>contends</strong> that its products are safe.</p><p class="a e0">Critics <strong>opined</strong> that the film was too long.</p><p class="a e1">He likes to <strong>opine</strong> on subjects he knows nothing about.</p><p class="a e0">Both plans have their <strong>merits</strong>.</p><p class="a e1">Her idea has <strong>merit</strong>, but it would cost too much.</p><p class="a e0">He <strong>asserted</strong> that he had never seen the letter.</p><p class="a e1">The report <strong>asserts</strong> that the river is clean.</p><p class="a e0"><strong>Unscrupulous</strong> sellers take advantage of tourists.</p><p class="a e1">The law protects tenants from <strong>unscrupulous</strong> landlords.</p><p class="a e0">Doctors need your <strong>consent</strong> before the operation.</p><p class="a e1">Her parents finally <strong>consented</strong> to the trip.</p><p class="a e0">She is a politician of great <strong>integrity</strong>.</p><p class="a e1">Nobody doubts his <strong>integrity</strong>.</p><p class="a e0"><strong>In retrospect</strong>, I should have taken the job.</p><p class="a e1">It was, <strong>in retrospect</strong>, a terrible mistake.</p><p class="a e0">We <strong>strive</strong> to answer every letter within a week.</p><p class="a e1">Athletes <strong>strive</strong> for perfection.</p><p class="a e0">Learning a language takes time and <strong>persistence</strong>.</p><p class="a e1">Her <strong>persistence</strong> finally paid off.</p><p class="a e0">This discovery is <strong>of great significance</strong> to doctors.</p><p class="a e1">The date is <strong>of little significance</strong> to me.</p><p class="a e0">Volunteering gives her a <strong>sense of fulfilment</strong>.</p><p class="a e1">He found <strong>fulfilment</strong> in teaching.</p></div></div></div><p class="foot">选项会记住，下次打开还是这样。</p></div><div id="mm"></div><script>
+/* 例句默写纸. Options: 整句默写 / 挖空填词, one example per word, answers. Print (or 预览): the exercise is split over two pages
+   (front and back of one sheet) with the largest type that fits, page 1 filled first; the answers follow on a new page. If even
+   two pages are not enough, one example per word is used (and the preview says so). */
+(function(){
+  var b = document.body, root = document.documentElement, key = 'wk-ex-print', st = {mode:'sent', one:false, ans:true};
+  try { var r = JSON.parse(localStorage.getItem(key) || 'null'); if (r) st = {mode:r.mode === 'cloze' ? 'cloze' : 'sent', one:!!r.one, ans:r.ans !== false}; } catch (e) {}
+  var M = document.querySelectorAll('input[name=mode]'), one = document.getElementById('one'), ans = document.getElementById('withans');
+  function draw(){
+    b.classList.toggle('m-sent', st.mode === 'sent'); b.classList.toggle('m-cloze', st.mode === 'cloze');
+    b.classList.toggle('one', st.one); b.classList.toggle('noans', !st.ans);
+    M.forEach(function(x){ x.checked = x.value === st.mode; }); one.checked = st.one; ans.checked = st.ans;
+  }
+  function save(){ try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} }
+  M.forEach(function(x){ x.addEventListener('change', function(){ st.mode = x.value; save(); draw(); }); });
+  one.addEventListener('change', function(){ st.one = one.checked; save(); draw(); });
+  ans.addEventListener('change', function(){ st.ans = ans.checked; save(); draw(); });
+
+  /* print layout: copies of the visible items are laid into explicit pages and columns (measured on screen in mm-sized boxes) */
+  var inn = document.querySelector('.in'), pages = document.createElement('div'); pages.className = 'pages'; inn.appendChild(pages);
+  var SPARE = 0.95, auto1 = false, over = false, preview = false;
+  function H(){ return document.getElementById('mm').getBoundingClientRect().height * SPARE; }
+  function visible(sel){ return [].slice.call(document.querySelectorAll(sel)).filter(function(x){ return getComputedStyle(x).display !== 'none'; }); }
+  /* lay `els` (clones) into pages of `ncol` columns at font size fs; returns the number of pages used */
+  function layout(els, ncol, fs, head, maxPages){
+    pages.innerHTML = '';
+    var pgNo = 0, pg, cols, ci, avail;
+    function newPage(){
+      pg = document.createElement('div'); pg.className = 'pg'; pg.style.fontSize = fs + 'px'; pages.appendChild(pg);
+      if (pgNo === 0 && head) pg.appendChild(head.cloneNode(true));
+      var row = document.createElement('div'); row.className = 'cols'; pg.appendChild(row);
+      cols = []; for (var c = 0; c < ncol; c++){ var d = document.createElement('div'); d.className = 'col'; row.appendChild(d); cols.push(d); }
+      avail = H() - (row.getBoundingClientRect().top - pg.getBoundingClientRect().top);
+      ci = 0; pgNo++;
+    }
+    newPage();
+    for (var k = 0; k < els.length; k++){
+      var el = els[k]; cols[ci].appendChild(el);
+      if (cols[ci].scrollHeight > avail && cols[ci].children.length > 1){     /* full: move it to the next column / page */
+        cols[ci].removeChild(el);
+        if (++ci >= ncol){ if (pgNo >= maxPages) return 99; newPage(); }
+        cols[ci].appendChild(el);
+      }
+    }
+    return pgNo;
+  }
+  function clones(sel, attr){
+    var n = 0;
+    return visible(sel).map(function(x){ var c = x.cloneNode(true); n++; var t = c.querySelector(attr) || c; t.setAttribute('data-n', n); return c; });
+  }
+  var ansPage = null;
+  function header(){ var d = document.createElement('div'); d.appendChild(document.querySelector('h1').cloneNode(true)); d.appendChild(document.querySelector('.sub').cloneNode(true)); return d; }
+  function fitEx(){
+    var head = header();
+    var cols = st.mode === 'cloze' ? [2, 3] : [2];
+    for (var c = 0; c < cols.length; c++)
+      for (var f = 14; f >= 7.5; f -= 0.25){ var els = clones('#qs1 .it', '.zh2'); if (layout(els, cols[c], f, head, 2) <= 2) return true; }
+    return false;
+  }
+  function fitAns(){
+    var exPages = [].slice.call(pages.children);
+    var h2 = document.querySelector('.ans h2');
+    for (var f = 12; f >= 6; f -= 0.25){
+      var els = clones('.ans .a', '.a');
+      var keep = document.createDocumentFragment(); exPages.forEach(function(p){ keep.appendChild(p); });
+      var n = layout(els, 2, f, h2, 1);
+      var ap = pages.firstChild;
+      pages.insertBefore(keep, ap);
+      if (n <= 1) return;
+      pages.removeChild(ap);
+    }
+  }
+  function tipText(){
+    var t = document.getElementById('ptip'); if (!t) return;
+    t.textContent = over ? '这课词太多，两面也放不下，会多出一页。' : auto1 ? '两句放不下两面，已自动改成每个词 1 句。' : '';
+    t.style.display = t.textContent ? '' : 'none';
+  }
+  function fit(){
+    b.classList.add('printing'); auto1 = over = false;
+    if (!fitEx()){
+      if (!st.one){ b.classList.add('one'); auto1 = true; }
+      if (!fitEx()){ over = true; layout(clones('#qs1 .it', '.zh2'), st.mode === 'cloze' ? 3 : 2, 7.5, header(), 9); }
+    }
+    if (st.ans) fitAns();
+    tipText();
+  }
+  function clear(){ b.classList.remove('printing'); pages.innerHTML = ''; if (auto1){ auto1 = false; draw(); } }
+  window.addEventListener('beforeprint', function(){ if (!preview) fit(); });
+  window.addEventListener('afterprint', function(){ if (!preview) clear(); });
+  document.getElementById('prevBtn').addEventListener('click', function(){
+    preview = true; fit();
+    var old = document.getElementById('pbar'); if (old) old.remove();
+    var bar = document.createElement('div'); bar.className = 'noprint'; bar.id = 'pbar';
+    bar.style.cssText = 'position:fixed;top:10px;right:10px;z-index:9;display:flex;gap:6px;align-items:center';
+    bar.innerHTML = '<span id="ptip" style="font-size:12px;color:#8C7B71;background:#fff;padding:4px 8px;border-radius:8px"></span><button class="prev" type="button">退出预览</button> <button class="btn" type="button">打印 / 存成 PDF</button>';
+    bar.children[1].onclick = function(){ preview = false; clear(); bar.remove(); };
+    bar.children[2].onclick = function(){ window.print(); };
+    document.body.appendChild(bar);
+    tipText();
+    window.scrollTo(0, 0);
+  });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+  draw();
+})();
+</script></body></html>

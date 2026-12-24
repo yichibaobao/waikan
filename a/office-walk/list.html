@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Office That Went for a Walk · 单词表 · 外刊精读</title><style>
+:root{--bg:#FFF8F1;--fg:#3B2F2A;--muted:#8C7B71;--line:#F2E3D6;--accent:#3F86D6;--soft:#E4F0FC;--surface:#fff;--surface-2:#FBEFE4}
+html[data-lang="ko"]{--accent:#E8618F;--soft:#FDE6EF} html[data-lang="ja"]{--accent:#3F9E6C;--soft:#DFF3E7} html[data-lang="yue"]{--accent:#D9693A;--soft:#FCE9DE}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.in{max-width:820px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 56px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.back{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.btn{appearance:none;border:0;border-radius:999px;padding:8px 16px;background:var(--accent);color:#fff;font-weight:700;font-size:14px;line-height:1.2;font-family:inherit;cursor:pointer}
+h1{margin:6px 0 2px;font-weight:800;font-size:26px;line-height:1.3} .sub{margin:0 0 18px;color:var(--muted);font-size:13.5px}
+.w{padding:14px 16px;margin-bottom:10px;background:var(--surface);border-radius:18px;box-shadow:0 8px 24px -16px rgba(122,84,58,.35);break-inside:avoid;page-break-inside:avoid}
+.h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.n{min-width:1.6em;color:var(--muted);font:700 13px/1 ui-monospace,Menlo,monospace}
+.e{font-weight:800;font-size:19px;line-height:1.35} .p{color:var(--accent);font-weight:500;font-size:15px;letter-spacing:.02em} .z{font-weight:600}
+.ps{padding:0 7px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:11.5px;line-height:1.7}
+.f{margin:2px 0 0 2.2em;color:var(--muted);font-size:13.5px} .f b{color:var(--fg)} .f .fp{color:var(--accent)} .f i{font-style:normal;color:var(--accent);font-weight:700;font-size:12px}
+.d{margin:2px 0 0 2.2em;font-style:italic;font-size:14px} .c{margin:2px 0 0 2.2em;color:var(--muted);font-size:13px} .c b{color:var(--fg)}
+.tag{padding:0 8px;border-radius:999px;background:var(--soft);color:var(--accent);font-weight:700;font-size:11px;line-height:1.7}
+ol{margin:8px 0 0;padding-left:1.6em} li{margin:4px 0} li b{color:var(--accent)} .r,.t{display:block;color:var(--muted);font-size:13.5px} .r{letter-spacing:.01em}
+.prev{appearance:none;border:2px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--surface);color:var(--muted);font-weight:700;font-size:13px;font-family:inherit;cursor:pointer}
+#mm{position:absolute;left:-9999px;top:0;width:1px;height:277mm}
+/* print layout (printing, or the 预览 buttons): A4, columns, small type; the script picks the largest size that fits one or two pages */
+@page{size:A4;margin:10mm}
+body.printing{background:#fff}
+.printing .in{width:190mm;max-width:none;padding:0;margin:0 auto;line-height:1.32}
+.printing .top,.printing .tip,.printing .sheet,.printing .in > h1,.printing .in > .sub{display:none}
+.pages{display:none} .printing .pages{display:block}
+.pg{break-after:page;page-break-after:always;overflow:hidden} .pg:last-child{break-after:auto;page-break-after:auto}
+@media screen{.printing .pg{margin-bottom:10mm;padding-bottom:8mm;border-bottom:1px dashed #999}}
+.cols{display:flex;gap:4mm;align-items:flex-start} .col{flex:1 1 0;min-width:0;overflow:hidden} .col + .col{border-left:.3pt solid #ccc;padding-left:2mm}
+.printing h1{font-size:1.5em;margin:0} .printing .sub{font-size:.9em;margin:0 0 .6em}
+.printing .w{background:none;box-shadow:none;border-radius:0;padding:0 0 .35em;margin:0 0 .35em;border-bottom:0.3pt solid #ddd}
+.printing .e{font-size:1.15em} .printing .p,.printing .z{font-size:1em} .printing .n{font-size:.9em;min-width:1.4em}
+.printing .tag{font-size:.8em}
+.printing .d,.printing .c{font-size:.92em;margin:.1em 0 0 1.3em}
+.printing.no-cf .c,.printing.no-def .d{display:none}
+.tip{margin:0 0 14px;color:var(--muted);font-size:13px}
+.printing .tip{display:none}
+.printing ol{margin:.15em 0 0;padding-left:1.3em} .printing li{margin:0}
+.printing .r,.printing .t{display:inline;font-size:.92em} .printing .r::before,.printing .t::before{content:" · "}
+@media print{.noprint,.top{display:none}}
+</style></head><body><div class="in"><div class="top noprint"><a class="back" href="./">‹ 回到文章</a><span><button class="prev" type="button" id="prev2">预览正反两页</button> <button class="prev" type="button" id="prev">预览一页纸</button> <a class="prev" href="check.html" style="text-decoration:none">✅ 背单词打卡表</a> <a class="prev" href="ex.html" style="text-decoration:none">✍️ 例句默写纸</a> <a class="prev" href="trans.html" style="text-decoration:none">🖨 回译练习纸</a> <button class="btn" type="button" id="printBtn">打印 / 存成 PDF</button></span></div><p class="tip noprint">打印正反两页：先点“预览正反两页”，再点“打印”，在打印设置里选“双面打印”（长边翻转）。</p><h1>The Office That Went for a Walk · 单词表</h1><p class="sub">2026-12-24 · 22 个词 · 每个词两个例句。音标为英式（DJ）音标，由程序生成，以录音为准。</p><div class="sheet"><div class="w"><div class="h"><span class="n">1</span><span class="e">sedentary</span><span class="p">/ˈsedəntri/</span><span class="ps">adj.</span><span class="z">久坐不动的</span></div><div class="d">involving a lot of sitting and very little exercise</div><div class="c">辨析：↔ <b>active</b> 活跃的，常运动的</div><ol><li>Office workers often lead a <b>sedentary</b> lifestyle.<span class="t">上班族常常过着久坐不动的生活。</span></li><li>A <b>sedentary</b> job can be bad for your back.<span class="t">久坐的工作可能对腰背不好。</span></li></ol></div><div class="w"><div class="h"><span class="n">2</span><span class="e">prevalence</span><span class="p">/ˈprevələns/</span><span class="ps">n.</span><span class="z">普遍（程度），盛行</span></div><div class="f">词形：<b>prevalent</b> <span class="fp">/ˈprevələnt/</span> <i>adj.</i> 普遍的，盛行的；<b>prevail</b> <span class="fp">/prɪˈveɪl/</span> <i>v.</i> 盛行；占上风</div><div class="d">how common something is in a place or at a time</div><ol><li>Because of the <b>prevalence</b> of the internet, few people buy maps.<span class="t">由于网络普及，很少有人买地图了。</span></li><li>The <b>prevalence</b> of the disease is falling.<span class="t">这种病的发病率正在下降。</span></li></ol></div><div class="w"><div class="h"><span class="n">3</span><span class="e">vivacious</span><span class="p">/vɪˈveɪʃəs/</span><span class="ps">adj.</span><span class="z">活泼的，充满活力的</span></div><div class="f">词形：<b>vivacity</b> <span class="fp">/vɪˈvæsəti/</span> <i>n.</i> 活泼，生气</div><div class="d">full of life and energy in an attractive way</div><ol><li>Our guide was a <b>vivacious</b> woman who never stopped talking.<span class="t">我们的导游是个活泼的女士，话说个不停。</span></li><li>He fell for her <b>vivacious</b> personality.<span class="t">他喜欢上了她活泼的性格。</span></li></ol></div><div class="w"><div class="h"><span class="n">4</span><span class="e">charisma</span><span class="p">/kəˈrɪzmə/</span><span class="ps">n.</span><span class="z">个人魅力，感召力</span></div><div class="f">词形：<b>charismatic</b> <span class="fp">/ˌkærɪzˈmætɪk/</span> <i>adj.</i> 有魅力的，有感召力的</div><div class="d">a natural power to attract and influence people</div><ol><li>The mayor has great <b>charisma</b> but few ideas.<span class="t">市长很有个人魅力，但没什么主意。</span></li><li>Good teachers don't always need <b>charisma</b>.<span class="t">好老师不一定非得有感召力。</span></li></ol></div><div class="w"><div class="h"><span class="n">5</span><span class="e">hectic</span><span class="p">/ˈhektɪk/</span><span class="ps">adj.</span><span class="z">忙乱的，忙得不可开交的</span></div><div class="d">very busy and full of rushed activity</div><ol><li>I've had a <b>hectic</b> week at work.<span class="t">我这一周工作忙得不可开交。</span></li><li>She has a <b>hectic</b> schedule but always finds time to read.<span class="t">她的日程很满，但总能抽出时间看书。</span></li></ol></div><div class="w"><div class="h"><span class="n">6</span><span class="e">undertake</span><span class="p">/ˌʌndəˈteɪk/</span><span class="ps">v.</span><span class="z">承担，从事；答应（做某事）</span></div><div class="f">词形：<b>undertaking</b> <span class="fp">/ˌʌndəˈteɪkɪŋ/</span> <i>n.</i> （艰巨的）任务，事业</div><div class="d">to agree to do something, or to start work on something large or difficult</div><ol><li>The university will <b>undertake</b> a study of sleep.<span class="t">这所大学将开展一项睡眠研究。</span></li><li>He <b>undertook</b> to pay the money back by June.<span class="t">他答应六月前还清这笔钱。</span></li></ol></div><div class="w"><div class="h"><span class="n">7</span><span class="e">conducive</span><span class="p">/kənˈdjuːsɪv/</span><span class="ps">adj.</span><span class="z">有助于……的，有利于……的</span></div><div class="d">making it easy for something to happen</div><div class="c">辨析：≠ <b>beneficial</b> 有益的</div><ol><li>A quiet library is <b>conducive to</b> learning.<span class="t">安静的图书馆有利于学习。</span></li><li>Bright screens are not <b>conducive to</b> sleeping well.<span class="t">明亮的屏幕不利于睡个好觉。</span></li></ol></div><div class="w"><div class="h"><span class="n">8</span><span class="e">facilitate</span><span class="p">/fəˈsɪlɪteɪt/</span><span class="ps">v.</span><span class="z">促进；使……更容易</span></div><div class="f">词形：<b>facilitator</b> <span class="fp">/fəˈsɪlɪteɪtə/</span> <i>n.</i> 主持人，协助者；<b>facility</b> <span class="fp">/fəˈsɪləti/</span> <i>n.</i> 设施，设备</div><div class="d">to make an action or a process easier</div><ol><li>The new bridge will <b>facilitate</b> trade between the two towns.<span class="t">新桥将促进两镇之间的贸易。</span></li><li>Technology can <b>facilitate</b> learning, but it cannot replace teachers.<span class="t">科技能促进学习，但无法取代老师。</span></li></ol></div><div class="w"><div class="h"><span class="n">9</span><span class="e">relish</span><span class="p">/ˈrelɪʃ/</span><span class="ps">v.</span><span class="z">享受，津津有味地做</span></div><div class="d">to enjoy something very much</div><ol><li>She <b>relishes</b> a challenge.<span class="t">她很享受挑战。</span></li><li>He ate the noodles <b>with relish</b>.<span class="t">他津津有味地吃着面条。</span></li></ol></div><div class="w"><div class="h"><span class="n">10</span><span class="e">objector</span><span class="p">/əbˈdʒektə/</span><span class="ps">n.</span><span class="z">反对者</span></div><div class="f">词形：<b>object</b> <span class="fp">/əbˈdʒekt/</span> <i>v.</i> 反对（object to sth）；<b>objection</b> <span class="fp">/əbˈdʒekʃən/</span> <i>n.</i> 反对，异议</div><div class="d">a person who says that they do not agree with a plan or idea</div><ol><li>Some <b>objectors</b> argue that the airport will be too noisy.<span class="t">一些反对者认为机场会太吵。</span></li><li>There was only one <b>objector</b> at the meeting.<span class="t">会上只有一个人反对。</span></li></ol></div><div class="w"><div class="h"><span class="n">11</span><span class="e">contend</span><span class="p">/kənˈtend/</span><span class="ps">v.</span><span class="z">主张，声称</span></div><div class="f">词形：<b>contention</b> <span class="fp">/kənˈtenʃən/</span> <i>n.</i> 论点；争论；<b>contender</b> <span class="fp">/kənˈtendə/</span> <i>n.</i> 竞争者</div><div class="d">to say that something is true, especially when others disagree</div><ol><li>Some people <b>contend</b> that homework is a waste of time.<span class="t">有些人主张家庭作业是浪费时间。</span></li><li>The company <b>contends</b> that its products are safe.<span class="t">公司声称自己的产品是安全的。</span></li></ol></div><div class="w"><div class="h"><span class="n">12</span><span class="e">opine</span><span class="p">/əʊˈpaɪn/</span><span class="ps">v.</span><span class="z">（正式或幽默）发表意见，认为</span></div><div class="f">词形：<b>opinion</b> <span class="fp">/əˈpɪnjən/</span> <i>n.</i> 意见，看法</div><div class="d">(formal) to say what your opinion is</div><ol><li>Critics <b>opined</b> that the film was too long.<span class="t">影评人认为这部电影太长了。</span></li><li>He likes to <b>opine</b> on subjects he knows nothing about.<span class="t">他喜欢对自己一窍不通的事发表高见。</span></li></ol></div><div class="w"><div class="h"><span class="n">13</span><span class="e">merit</span><span class="p">/ˈmerɪt/</span><span class="ps">n.</span><span class="z">价值，优点；可取之处</span></div><div class="d">a good quality that makes something worth considering</div><div class="c">辨析：≈ <b>advantage</b> 优势，有利条件</div><ol><li>Both plans have their <b>merits</b>.<span class="t">两个方案各有优点。</span></li><li>Her idea has <b>merit</b>, but it would cost too much.<span class="t">她的想法有可取之处，但花费太高。</span></li></ol></div><div class="w"><div class="h"><span class="n">14</span><span class="e">assert</span><span class="p">/əˈsɜːt/</span><span class="ps">v.</span><span class="z">断言，坚称</span></div><div class="f">词形：<b>assertion</b> <span class="fp">/əˈsɜːʃən/</span> <i>n.</i> 断言；<b>assertive</b> <span class="fp">/əˈsɜːtɪv/</span> <i>adj.</i> 有主见的，坚定自信的</div><div class="d">to say firmly that something is true</div><ol><li>He <b>asserted</b> that he had never seen the letter.<span class="t">他坚称自己从没见过那封信。</span></li><li>The report <b>asserts</b> that the river is clean.<span class="t">报告断言这条河是干净的。</span></li></ol></div><div class="w"><div class="h"><span class="n">15</span><span class="e">unscrupulous</span><span class="p">/ʌnˈskruːpjələs/</span><span class="ps">adj.</span><span class="z">不择手段的，无良的</span></div><div class="f">词形：<b>scruples</b> <span class="fp">/ˈskruːpəlz/</span> <i>n.</i> 道德顾虑，良心上的不安；<b>scrupulous</b> <span class="fp">/ˈskruːpjələs/</span> <i>adj.</i> 一丝不苟的；有良心的</div><div class="d">willing to do dishonest or unfair things to get what you want</div><ol><li><b>Unscrupulous</b> sellers take advantage of tourists.<span class="t">无良商贩占游客的便宜。</span></li><li>The law protects tenants from <b>unscrupulous</b> landlords.<span class="t">这项法律保护租客不受无良房东的侵害。</span></li></ol></div><div class="w"><div class="h"><span class="n">16</span><span class="e">consent</span><span class="p">/kənˈsent/</span><span class="ps">n.</span><span class="z">同意，许可</span></div><div class="d">permission for something to happen</div><ol><li>Doctors need your <b>consent</b> before the operation.<span class="t">手术前医生需要征得你的同意。</span></li><li>Her parents finally <b>consented</b> to the trip.<span class="t">她父母终于同意了这次旅行。</span></li></ol></div><div class="w"><div class="h"><span class="n">17</span><span class="e">integrity</span><span class="p">/ɪnˈteɡrəti/</span><span class="ps">n.</span><span class="z">正直，诚信</span></div><div class="d">the quality of being honest and doing what is right</div><ol><li>She is a politician of great <b>integrity</b>.<span class="t">她是一位非常正直的政治家。</span></li><li>Nobody doubts his <b>integrity</b>.<span class="t">没有人怀疑他的正直。</span></li></ol></div><div class="w"><div class="h"><span class="n">18</span><span class="e">in retrospect</span><span class="p">/ɪn ˈretrəspekt/</span><span class="ps">短语</span><span class="z">回想起来，事后看来</span></div><div class="f">词形：<b>retrospective</b> <span class="fp">/ˌretrəˈspektɪv/</span> <i>adj.</i> 回顾的</div><div class="d">thinking about something in the past, often seeing it differently now</div><ol><li><b>In retrospect</b>, I should have taken the job.<span class="t">现在回想起来，我当时应该接受那份工作。</span></li><li>It was, <b>in retrospect</b>, a terrible mistake.<span class="t">事后看来，那是个严重的错误。</span></li></ol></div><div class="w"><div class="h"><span class="n">19</span><span class="e">strive</span><span class="p">/straɪv/</span><span class="ps">v.</span><span class="z">努力，力求</span></div><div class="d">to try very hard for a long time to achieve something</div><ol><li>We <b>strive</b> to answer every letter within a week.<span class="t">我们力求一周内回复每封信。</span></li><li>Athletes <b>strive</b> for perfection.<span class="t">运动员追求完美。</span></li></ol></div><div class="w"><div class="h"><span class="n">20</span><span class="e">persistence</span><span class="p">/pəˈsɪstəns/</span><span class="ps">n.</span><span class="z">坚持不懈，毅力</span></div><div class="f">词形：<b>persist</b> <span class="fp">/pəˈsɪst/</span> <i>v.</i> 坚持（persist in doing）；持续存在；<b>persistent</b> <span class="fp">/pəˈsɪstənt/</span> <i>adj.</i> 坚持不懈的；持续的</div><div class="d">the quality of continuing to try even when something is difficult</div><ol><li>Learning a language takes time and <b>persistence</b>.<span class="t">学语言需要时间和毅力。</span></li><li>Her <b>persistence</b> finally paid off.<span class="t">她的坚持终于有了回报。</span></li></ol></div><div class="w"><div class="h"><span class="n">21</span><span class="e">of great significance</span><span class="p">/ɒv ɡreɪt sɪɡˈnɪfɪkəns/</span><span class="ps">短语</span><span class="z">意义重大，非常重要</span></div><div class="f">词形：<b>significant</b> <span class="fp">/sɪɡˈnɪfɪkənt/</span> <i>adj.</i> 重要的；显著的；<b>signify</b> <span class="fp">/ˈsɪɡnɪfaɪ/</span> <i>v.</i> 表示，意味着</div><div class="d">very important or meaningful</div><ol><li>This discovery is <b>of great significance</b> to doctors.<span class="t">这一发现对医生意义重大。</span></li><li>The date is <b>of little significance</b> to me.<span class="t">这个日期对我没什么意义。</span></li></ol></div><div class="w"><div class="h"><span class="n">22</span><span class="e">fulfilment</span><span class="p">/fʊlˈfɪlmənt/</span><span class="ps">n.</span><span class="z">满足感，成就感；实现</span></div><div class="f">词形：<b>fulfil</b> <span class="fp">/fʊlˈfɪl/</span> <i>v.</i> 实现；履行；<b>fulfilling</b> <span class="fp">/fʊlˈfɪlɪŋ/</span> <i>adj.</i> 让人有成就感的</div><div class="d">a feeling of satisfaction from doing something meaningful</div><ol><li>Volunteering gives her a <b>sense of fulfilment</b>.<span class="t">做志愿者让她有满足感。</span></li><li>He found <b>fulfilment</b> in teaching.<span class="t">他在教书中找到了满足感。</span></li></ol></div></div></div><div id="mm"></div><script>
+/* print layouts. 正反两页 (default): the list on two A4 pages, page 1 filled first, with the largest type that fits;
+   一页纸: everything on one A4 page. The words are copied into explicit pages with side-by-side columns (no CSS multi-column:
+   Safari/WebKit lays those out wrongly when printing). If a list still does not fit at the smallest size, the 辨析 line and
+   then the English definition are left out. The chosen layout is remembered and also used by the browser's own print command. */
+(function(){
+  var body = document.body, inn = document.querySelector('.in'), sheet = document.querySelector('.sheet');
+  var pages = document.createElement('div'); pages.className = 'pages'; inn.appendChild(pages);
+  var KEY = 'wk-list-mode', mode = 'two';
+  try { mode = localStorage.getItem(KEY) === 'one' ? 'one' : 'two'; } catch (e) {}
+  var SPARE = 0.94;
+  function H(){ return document.getElementById('mm').getBoundingClientRect().height * SPARE; }
+  function header(){ var d = document.createElement('div'); d.appendChild(document.querySelector('h1').cloneNode(true)); d.appendChild(document.querySelector('.sub').cloneNode(true)); return d; }
+  function layout(ncol, fs, maxPages){
+    pages.innerHTML = '';
+    var pgNo = 0, pg, cols, ci, avail, els = [].slice.call(sheet.children).map(function(x){ return x.cloneNode(true); });
+    function newPage(){
+      pg = document.createElement('div'); pg.className = 'pg'; pg.style.fontSize = fs + 'px'; pages.appendChild(pg);
+      if (pgNo === 0) pg.appendChild(header());
+      var row = document.createElement('div'); row.className = 'cols'; pg.appendChild(row);
+      cols = []; for (var c = 0; c < ncol; c++){ var d = document.createElement('div'); d.className = 'col'; row.appendChild(d); cols.push(d); }
+      avail = H() - (row.getBoundingClientRect().top - pg.getBoundingClientRect().top);
+      ci = 0; pgNo++;
+    }
+    newPage();
+    for (var k = 0; k < els.length; k++){
+      var el = els[k]; cols[ci].appendChild(el);
+      if (cols[ci].scrollHeight > avail && cols[ci].children.length > 1){
+        cols[ci].removeChild(el);
+        if (++ci >= ncol){ if (pgNo >= maxPages) return 99; newPage(); }
+        cols[ci].appendChild(el);
+      }
+    }
+    return pgNo;
+  }
+  var LEVELS = ['', 'no-cf', 'no-cf no-def'];
+  function setLevel(l){ body.classList.remove('no-cf', 'no-def'); if (l) l.split(' ').forEach(function(c){ body.classList.add(c); }); }
+  function fit(){
+    body.classList.add('printing'); setLevel('');
+    var max = mode === 'two' ? 2 : 1, tries = mode === 'two' ? [[2, 14, 7], [3, 9, 6]] : [[2, 13, 6.5], [3, 8, 6]];
+    for (var L = 0; L < LEVELS.length; L++){
+      setLevel(LEVELS[L]);
+      for (var t = 0; t < tries.length; t++)
+        for (var fs = tries[t][1]; fs >= tries[t][2]; fs -= 0.25) if (layout(tries[t][0], fs, max) <= max) return;
+    }
+    layout(3, 6, 9);                                      /* does not fit: smallest size, as many pages as needed */
+  }
+  var preview = false;
+  function clear(){ body.classList.remove('printing'); setLevel(''); pages.innerHTML = ''; }
+  function done(){ if (!preview) clear(); }
+  window.addEventListener('beforeprint', function(){ if (!preview) fit(); });
+  window.addEventListener('afterprint', done);
+  function open(m){
+    mode = m; try { localStorage.setItem(KEY, m); } catch (e) {}
+    preview = true; fit();
+    var old = document.getElementById('pbar'); if (old) old.remove();
+    var bar = document.createElement('div'); bar.className = 'noprint'; bar.id = 'pbar';
+    bar.style.cssText = 'position:fixed;top:10px;right:10px;z-index:9';
+    bar.innerHTML = '<button class="prev" type="button">退出预览</button> <button class="btn" type="button">打印 / 存成 PDF</button>';
+    bar.children[0].onclick = function(){ preview = false; clear(); bar.remove(); };
+    bar.children[1].onclick = function(){ window.print(); };
+    body.appendChild(bar);
+    window.scrollTo(0, 0);
+  }
+  document.getElementById('prev2').addEventListener('click', function(){ open('two'); });
+  document.getElementById('prev').addEventListener('click', function(){ open('one'); });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+})();
+</script></body></html>
