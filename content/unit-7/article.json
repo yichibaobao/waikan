@@ -1,0 +1,1751 @@
+{
+ "meta": {
+  "slug": "unit-7",
+  "date": "2026-12-25",
+  "deck": "Unit test 7. Two sisters have eight weeks to save their grandfather's café, told with 94 expressions from articles 19–21.",
+  "short": "第 7 单元测试",
+  "tags": [
+   "单元测试",
+   "第 19–21 篇"
+  ],
+  "source": {
+   "type": "original"
+  },
+  "note": "第 7 单元测试：用《The Guest on the Sofa》《The Office That Went for a Walk》《Three Photographs and a Secret》三篇学过的 94 个表达写成的新文章。建议先关掉“标出生词”和“显示译文”，看自己能读懂多少，再对照讲解。这里的生词和原文章共用复习进度。这是一篇原创练习文章，人物和公司都是虚构的。",
+  "pronounce": {
+   "repercussions": "reepercussions",
+   "polyphenols": "polly-fee-nolls",
+   "limonoids": "limmo-noyds",
+   "1991": "nineteen ninety-one"
+  },
+  "title": "The café on Lantern Hill: one hectic summer, two sisters and a very old guitar"
+ },
+ "data": {
+  "sents": [
+   {
+    "kind": "title",
+    "en": "The café on Lantern Hill: one hectic summer, two sisters and a very old guitar",
+    "zh": "灯笼山上的咖啡馆：一个忙乱的夏天、两姐妹和一把很老的吉他",
+    "notes": [
+     "冒号后三样东西并列，概括故事。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "Everyone told them that the place was cursed.",
+    "zh": "人人都告诉她们，那地方受了诅咒。",
+    "notes": [
+     "cursed：受诅咒的。"
+    ]
+   },
+   {
+    "kind": "sub",
+    "en": "It was not cursed. It was only badly run, gloomy and full of old crap.",
+    "zh": "它没受诅咒，只是经营不善、阴沉昏暗，还堆满了破烂。",
+    "notes": [
+     "badly run：经营不善的，run 是过去分词。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "When their grandfather's café went bankrupt, Priya and Tess had eight weeks to save it.",
+    "zh": "祖父的咖啡馆破产后，普丽娅和苔丝有八个星期的时间来挽救它。",
+    "notes": [
+     "have + 时间 + to do：有多少时间做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "It stood on a winding lane overlooking the harbour, but inside it was dark, and on most days the cats outnumbered the customers.",
+    "zh": "它坐落在一条俯瞰港口的蜿蜒小巷上，可里面很暗，大多数日子里猫比顾客还多。",
+    "notes": [
+     "stand：（建筑）坐落于，过去式 stood。",
+     "overlooking the harbour 作后置定语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Priya, the elder, was an accountant who led a sedentary life and loved a good list.",
+    "zh": "姐姐普丽娅是会计，过着久坐不动的生活，热爱列清单。",
+    "notes": [
+     "the elder：（两人中）年长的那个。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "Tess was the vivacious one, with enough charisma to sell umbrellas in a desert.",
+    "zh": "苔丝则是活泼的那个，她的个人魅力大到能在沙漠里卖出雨伞。",
+    "notes": [
+     "enough + 名词 + to do：足够……去做某事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "They moved back into the old family house, where their parents, an uncle and two sets of in-laws were already fighting over one bathroom.",
+    "zh": "她们搬回了老宅，那里父母、一个叔叔和两家姻亲已经在抢同一个卫生间了。",
+    "notes": [
+     "fight over sth：为争夺某物而争吵。",
+     "where 引导非限制性定语从句。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 1,
+    "en": "“Can I crash in the kitchen?” Tess asked. “It can't hurt. At least it has a door.”",
+    "zh": "“我能在厨房凑合睡吗？”苔丝问，“试试又没坏处，至少它有扇门。”",
+    "notes": [
+     "at least：至少。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The first job was to make an inventory of everything in the building.",
+    "zh": "第一项工作是把楼里的所有东西列成清单。",
+    "notes": [
+     "不定式 to make 作表语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "They found an array of broken chairs, an ice tray in the shape of a skull, and a bag of potatoes with more green parts than brown ones.",
+    "zh": "她们找到各式各样的破椅子、一个头骨形状的冰格，还有一袋发绿的地方比棕色还多的土豆。",
+    "notes": [
+     "in the shape of：呈……的形状。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "“And we need a bug bomb,” said Priya, writing it down.",
+    "zh": "“我们还需要一个杀虫烟雾弹。”普丽娅边说边记下来。",
+    "notes": [
+     "writing it down：现在分词表示伴随动作。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "For two weeks the café looked like a construction site.",
+    "zh": "整整两个星期，咖啡馆看起来就像个工地。",
+    "notes": [
+     "look like + 名词：看起来像。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Tess painted the walls in a soft gradient from cream to gold, which added a touch of sunshine even on overcast days.",
+    "zh": "苔丝把墙刷成从奶油色到金色的柔和渐变，就算阴天也添了一丝阳光。",
+    "notes": [
+     "which 指前面整件事。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "The pale paint contrasted with the dark wooden floor, and by the end of June the room was well-lit and almost serene.",
+    "zh": "浅色的墙漆和深色木地板形成对比，到六月底，屋里明亮起来，甚至称得上宁静。",
+    "notes": [
+     "by the end of：到……末为止。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 2,
+    "en": "Their mother fed the workers. “Dig in,” she shouted every noon. “This soup is not getting any hotter!”",
+    "zh": "母亲负责给工人做饭。“开吃吧，”她每天中午都喊，“这汤可不会越放越热！”",
+    "notes": [
+     "feed：给……吃饭，过去式 fed。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Then there was the problem of Uncle Ravi.",
+    "zh": "接着是拉维叔叔的问题。",
+    "notes": [
+     "短句引出新人物。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Years ago, he had put the whole family through an ordeal by running away with a rock band.",
+    "zh": "多年前，他跟着一支摇滚乐队离家出走，让全家人备受煎熬。",
+    "notes": [
+     "by doing：通过做某事；这里说明原因。",
+     "run away：离家出走。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Since then he had turned his life around and become a diligent bus driver with a strict regimen of long walks and early nights.",
+    "zh": "后来他改过自新，成了勤恳的公交司机，严格坚持长距离散步和早睡。",
+    "notes": [
+     "early nights：早睡。",
+     "had turned ... and become：两个过去分词并列。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "But in terms of pure musicianship, nobody in town came close to him.",
+    "zh": "但单论音乐功底，镇上没人比得上他。",
+    "notes": [
+     "come close to sb：接近某人的水平。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Tess asked him to do them a solid and play on Friday nights.",
+    "zh": "苔丝请他帮个忙，每周五晚上来演奏。",
+    "notes": [
+     "on Friday nights：每个星期五晚上。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "He sat for a while in contemplation. “I sold my guitar,” he said at last, which threw her off completely.",
+    "zh": "他沉思了一会儿，最后说：“我把吉他卖了。”这让她完全懵了。",
+    "notes": [
+     "at last：终于。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "The buyer was a collector who had paid a premium for it: three grand, in cash.",
+    "zh": "买家是一位收藏家，出了高价：三千块，现金。",
+    "notes": [
+     "in cash：用现金。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "Within an hour, Tess had the man on speed dial. He wanted five thousand; her counteroffer was two, plus free coffee for life.",
+    "zh": "不到一小时，苔丝就把他设成了快速拨号。他开价五千，她还价两千，外加终身免费咖啡。",
+    "notes": [
+     "within an hour：一小时之内。",
+     "for life：终身。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 3,
+    "en": "“Come on,” she said. “We need a break here.” No amount of logic can explain it, but he said yes.",
+    "zh": "“拜托，”她说，“就通融一下吧。”这事再怎么讲道理也解释不通，可他答应了。",
+    "notes": [
+     "Come on：拜托，别这样嘛。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Not everybody wished them well. A property company wanted the land, and its smiling manager, Mr Voss, asserted that the building was unsafe.",
+    "zh": "并不是人人都盼着她们好。一家地产公司看中了这块地，满脸堆笑的经理沃斯先生一口咬定这栋楼不安全。",
+    "notes": [
+     "wish sb well：祝愿某人顺利。",
+     "property company：地产公司。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "He contended that live music was not conducive to sleep, and he brought three objectors to a town meeting.",
+    "zh": "他声称现场音乐不利于睡眠，还带了三个反对者参加镇民大会。",
+    "notes": [
+     "live music：现场音乐，live 读 /laɪv/。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "“I would opine,” said one of them, looking down at a card, “that this café is a danger to us all.”",
+    "zh": "“鄙人以为，”其中一人低头看着卡片说，“这家咖啡馆对我们所有人都是威胁。”",
+    "notes": [
+     "a danger to sb：对某人的威胁。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "Priya agreed that the point about noise had some merit, and she undertook to close by ten.",
+    "zh": "普丽娅同意噪音这一点有些道理，并答应十点前关门。",
+    "notes": [
+     "by ten：不晚于十点。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The board that ran the harbour still deemed it necessary to send an inspector.",
+    "zh": "管理港口的理事会仍然认为有必要派一名检查员来。",
+    "notes": [
+     "inspector：检查员。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "So Priya took out her lists and tried to ascertain who really owned the company.",
+    "zh": "于是普丽娅拿出她的清单，想查清这家公司的真正老板是谁。",
+    "notes": [
+     "who really owned ...：宾语从句，用陈述语序。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The unscrupulous Mr Voss, she discovered, had been signing other people's names on contracts without their consent, which is a felony.",
+    "zh": "她发现，无良的沃斯先生一直未经同意就在合同上签别人的名字，而这是重罪。",
+    "notes": [
+     "she discovered 是插入语。",
+     "had been signing：过去完成进行时，此前一直在做。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The repercussions were serious: an arrest, a trial and an asset seizure that included two boats and a gold bath.",
+    "zh": "后果很严重：逮捕、审判，还有资产没收，其中包括两条船和一个金浴缸。",
+    "notes": [
+     "trial：审判。",
+     "冒号后列举具体后果。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 4,
+    "en": "The man with the card sent a note to the café. “Sorry about the meeting,” it said. “I totally spaced.”",
+    "zh": "那个拿卡片的人给咖啡馆寄了张便条，上面写着：“开会那事对不起，我完全犯糊涂了。”",
+    "notes": [
+     "it said：（便条上）写着。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "On opening night the lane was bustling, and people sat on the cobblestones with plates on their knees.",
+    "zh": "开业当晚，小巷里熙熙攘攘，人们坐在石板路上，盘子搁在膝盖上。",
+    "notes": [
+     "with + 名词 + 介词短语：表示伴随状态。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Even passing cyclists stopped and leaned their bikes against the stone pillars by the door.",
+    "zh": "连路过的骑车人都停了下来，把车靠在门边的石柱上。",
+    "notes": [
+     "passing：路过的，形容词。",
+     "lean A against B：把 A 斜靠在 B 上。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "On the garden wall, the cats were basking in the evening sunlight.",
+    "zh": "花园围墙上，猫儿们正惬意地晒着傍晚的太阳。",
+    "notes": [
+     "evening sunlight：傍晚的阳光。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Tess, in a tan jacket and a white blouse, looked radiant.",
+    "zh": "苔丝穿着浅棕色夹克和白衬衫，容光焕发。",
+    "notes": [
+     "look + 形容词：看起来……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The lemon cake was tart and sweet at once; according to the menu, it was full of limonoids, and the green tea was rich in polyphenols.",
+    "zh": "柠檬蛋糕又酸又甜，菜单上说它富含柠檬苦素，绿茶则富含多酚。",
+    "notes": [
+     "at once：这里是“同时”。",
+     "be rich in：富含。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "In one corner there were hands-on activities for children, which mostly meant flour on the ceiling.",
+    "zh": "一个角落里有儿童动手活动，结果基本上就是面粉飞上了天花板。",
+    "notes": [
+     "mostly：大多，基本上。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Then the lights went down, and Uncle Ravi's silhouette appeared in the doorway, the mirror image of an old poster from 1991.",
+    "zh": "随后灯光暗下来，拉维叔叔的剪影出现在门口，和 1991 年的一张旧海报如出一辙。",
+    "notes": [
+     "the mirror image of ... 是 silhouette 的同位语。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "He was in formal attire, which nobody had seen since his wedding.",
+    "zh": "他一身正装，自从他婚礼以后就没人见他这么穿过。",
+    "notes": [
+     "in formal attire：身着正装。",
+     "since his wedding：自从他的婚礼以来。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "He played for an hour, and the crowd listened in awe.",
+    "zh": "他演奏了一个小时，人群听得惊叹不已。",
+    "notes": [
+     "the crowd：人群。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "Even Grandma, who had planned to watch a pay-per-view boxing match, put down her phone.",
+    "zh": "连原本打算付费看拳击赛的奶奶也放下了手机。",
+    "notes": [
+     "had planned to do：原本打算做。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 5,
+    "en": "The local paper acclaimed the “lively and vibrant” evening and the warm ambience of a compact room that was built for forty people and somehow held ninety.",
+    "zh": "当地报纸盛赞这个“生动而充满活力”的夜晚，也称赞这间小屋的温馨氛围：它本来只能坐四十人，却不知怎么挤进了九十人。",
+    "notes": [
+     "somehow：不知怎么地。",
+     "hold：容纳，过去式 held。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "The café is not rich, but it pays its bills. Music facilitates conversation, Tess says, and conversation sells cake.",
+    "zh": "咖啡馆没赚大钱，但付得起账单。苔丝说，音乐促进聊天，聊天卖出蛋糕。",
+    "notes": [
+     "pay the bills：付账单，维持开支。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "She strives to remember every customer's name, and Priya, to her own surprise, relishes a job that keeps her on her feet.",
+    "zh": "她努力记住每位顾客的名字；而普丽娅自己也没想到，她很享受这份要一直站着的工作。",
+    "notes": [
+     "on one's feet：站着。",
+     "to one's surprise：令某人惊讶的是。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "The town doctor even jokes that the prevalence of bad moods has fallen since they opened.",
+    "zh": "镇上的医生甚至开玩笑说，自从她们开业，坏心情的发病率都下降了。",
+    "notes": [
+     "has fallen since：现在完成时，与 since 连用。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "“In retrospect, it was never about money,” says Priya. “It took persistence, a little luck and the integrity to say no to Mr Voss.”",
+    "zh": "“现在回想起来，这从来不是钱的事，”普丽娅说，“靠的是坚持、一点运气，还有对沃斯先生说不的正直。”",
+    "notes": [
+     "it took ...：需要……，靠的是……。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "On the wall hangs a photo of their grandfather in the shade of his lemon tree, with the calm demeanour of a man who never opened his bills.",
+    "zh": "墙上挂着祖父在柠檬树荫下的照片，神态平静，一看就是从来不拆账单的人。",
+    "notes": [
+     "On the wall hangs ...：地点状语提前，主谓倒装。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "It conveys everything they wanted to keep.",
+    "zh": "它传达出她们想留住的一切。",
+    "notes": [
+     "everything (that) they wanted to keep：省略 that 的定语从句。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Is one small café of great significance? They laugh at the question, but the sense of fulfilment is written all over their faces.",
+    "zh": "一家小小的咖啡馆真有那么重要吗？她们听了只是笑，但满足感全写在脸上。",
+    "notes": [
+     "be written all over one's face：（情绪）全写在脸上。"
+    ]
+   },
+   {
+    "kind": "body",
+    "p": 6,
+    "en": "Just don't complain about the soup, or their mother may tweak off on you.",
+    "zh": "只是千万别抱怨那汤，不然她们的妈妈可能会冲你发火。",
+    "notes": [
+     "祈使句 + or：……否则……。",
+     "tweak off on sb 是少见的俚语，考试别用。"
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "id": 1,
+    "ref": "office-walk:5",
+    "m": [
+     "hectic"
+    ]
+   },
+   {
+    "id": 2,
+    "ref": "three-photographs:3",
+    "m": [
+     "gloomy"
+    ]
+   },
+   {
+    "id": 3,
+    "ref": "sofa-guest:27",
+    "m": [
+     "old crap"
+    ]
+   },
+   {
+    "id": 4,
+    "ref": "three-photographs:1",
+    "m": [
+     "bankrupt"
+    ]
+   },
+   {
+    "id": 5,
+    "ref": "three-photographs:20",
+    "m": [
+     "winding"
+    ]
+   },
+   {
+    "id": 6,
+    "ref": "three-photographs:17",
+    "m": [
+     "overlooking"
+    ]
+   },
+   {
+    "id": 7,
+    "ref": "canal-bikes:4",
+    "m": [
+     "outnumbered"
+    ]
+   },
+   {
+    "id": 8,
+    "ref": "office-walk:1",
+    "m": [
+     "sedentary"
+    ]
+   },
+   {
+    "id": 9,
+    "ref": "office-walk:3",
+    "m": [
+     "vivacious"
+    ]
+   },
+   {
+    "id": 10,
+    "ref": "office-walk:4",
+    "m": [
+     "charisma"
+    ]
+   },
+   {
+    "id": 11,
+    "ref": "sofa-guest:4",
+    "m": [
+     "in-laws"
+    ]
+   },
+   {
+    "id": 12,
+    "ref": "sofa-guest:2",
+    "m": [
+     "crash"
+    ]
+   },
+   {
+    "id": 13,
+    "ref": "sofa-guest:10",
+    "m": [
+     "can't hurt"
+    ]
+   },
+   {
+    "id": 14,
+    "ref": "sofa-guest:29",
+    "m": [
+     "inventory"
+    ]
+   },
+   {
+    "id": 15,
+    "ref": "three-photographs:5",
+    "m": [
+     "an array of"
+    ]
+   },
+   {
+    "id": 16,
+    "ref": "sofa-guest:12",
+    "m": [
+     "ice tray"
+    ]
+   },
+   {
+    "id": 17,
+    "ref": "three-photographs:29",
+    "m": [
+     "skull"
+    ]
+   },
+   {
+    "id": 18,
+    "ref": "sofa-guest:11",
+    "m": [
+     "green parts"
+    ]
+   },
+   {
+    "id": 19,
+    "ref": "sofa-guest:1",
+    "m": [
+     "bug bomb"
+    ]
+   },
+   {
+    "id": 20,
+    "ref": "three-photographs:16",
+    "m": [
+     "construction site"
+    ]
+   },
+   {
+    "id": 21,
+    "ref": "three-photographs:19",
+    "m": [
+     "gradient"
+    ]
+   },
+   {
+    "id": 22,
+    "ref": "three-photographs:24",
+    "m": [
+     "added a touch of"
+    ]
+   },
+   {
+    "id": 23,
+    "ref": "three-photographs:18",
+    "m": [
+     "overcast"
+    ]
+   },
+   {
+    "id": 24,
+    "ref": "three-photographs:13",
+    "m": [
+     "contrasted with"
+    ]
+   },
+   {
+    "id": 25,
+    "ref": "three-photographs:27",
+    "m": [
+     "well-lit"
+    ]
+   },
+   {
+    "id": 26,
+    "ref": "three-photographs:25",
+    "m": [
+     "serene"
+    ]
+   },
+   {
+    "id": 27,
+    "ref": "sofa-guest:6",
+    "m": [
+     "Dig in"
+    ]
+   },
+   {
+    "id": 28,
+    "ref": "sofa-guest:7",
+    "m": [
+     "not getting any hotter"
+    ]
+   },
+   {
+    "id": 29,
+    "ref": "sofa-guest:18",
+    "m": [
+     "put the whole family through an ordeal"
+    ]
+   },
+   {
+    "id": 30,
+    "ref": "sofa-guest:21",
+    "m": [
+     "turned his life around"
+    ]
+   },
+   {
+    "id": 31,
+    "ref": "three-photographs:38",
+    "m": [
+     "diligent"
+    ]
+   },
+   {
+    "id": 32,
+    "ref": "three-photographs:39",
+    "m": [
+     "regimen"
+    ]
+   },
+   {
+    "id": 33,
+    "ref": "sofa-guest:13",
+    "m": [
+     "in terms of"
+    ]
+   },
+   {
+    "id": 34,
+    "ref": "sofa-guest:14",
+    "m": [
+     "pure"
+    ]
+   },
+   {
+    "id": 35,
+    "ref": "sofa-guest:15",
+    "m": [
+     "musicianship"
+    ]
+   },
+   {
+    "id": 36,
+    "ref": "breaking-bad-s2e2:45",
+    "m": [
+     "do them a solid"
+    ]
+   },
+   {
+    "id": 37,
+    "ref": "three-photographs:22",
+    "m": [
+     "contemplation"
+    ]
+   },
+   {
+    "id": 38,
+    "ref": "three-photographs:26",
+    "m": [
+     "threw her off"
+    ]
+   },
+   {
+    "id": 39,
+    "ref": "sofa-guest:24",
+    "m": [
+     "paid a premium"
+    ]
+   },
+   {
+    "id": 40,
+    "ref": "sofa-guest:25",
+    "m": [
+     "three grand"
+    ]
+   },
+   {
+    "id": 41,
+    "ref": "sofa-guest:23",
+    "m": [
+     "speed dial"
+    ]
+   },
+   {
+    "id": 42,
+    "ref": "sofa-guest:26",
+    "m": [
+     "counteroffer"
+    ]
+   },
+   {
+    "id": 43,
+    "ref": "sofa-guest:28",
+    "m": [
+     "need a break"
+    ]
+   },
+   {
+    "id": 44,
+    "ref": "finders-keepers:38",
+    "m": [
+     "No amount of"
+    ]
+   },
+   {
+    "id": 45,
+    "ref": "office-walk:14",
+    "m": [
+     "asserted that"
+    ]
+   },
+   {
+    "id": 46,
+    "ref": "office-walk:11",
+    "m": [
+     "contended that"
+    ]
+   },
+   {
+    "id": 47,
+    "ref": "office-walk:7",
+    "m": [
+     "conducive to"
+    ]
+   },
+   {
+    "id": 48,
+    "ref": "office-walk:10",
+    "m": [
+     "objectors"
+    ]
+   },
+   {
+    "id": 49,
+    "ref": "office-walk:12",
+    "m": [
+     "I would opine"
+    ]
+   },
+   {
+    "id": 50,
+    "ref": "office-walk:13",
+    "m": [
+     "some merit"
+    ]
+   },
+   {
+    "id": 51,
+    "ref": "office-walk:6",
+    "m": [
+     "undertook to"
+    ]
+   },
+   {
+    "id": 52,
+    "ref": "three-photographs:4",
+    "m": [
+     "The board"
+    ]
+   },
+   {
+    "id": 53,
+    "ref": "three-photographs:6",
+    "m": [
+     "deemed it necessary"
+    ]
+   },
+   {
+    "id": 54,
+    "ref": "missing-librarian:23",
+    "m": [
+     "ascertain"
+    ]
+   },
+   {
+    "id": 55,
+    "ref": "office-walk:15",
+    "m": [
+     "unscrupulous"
+    ]
+   },
+   {
+    "id": 56,
+    "ref": "office-walk:16",
+    "m": [
+     "without their consent"
+    ]
+   },
+   {
+    "id": 57,
+    "ref": "sofa-guest:16",
+    "m": [
+     "felony"
+    ]
+   },
+   {
+    "id": 58,
+    "ref": "three-photographs:33",
+    "m": [
+     "repercussions"
+    ]
+   },
+   {
+    "id": 59,
+    "ref": "sofa-guest:17",
+    "m": [
+     "asset seizure"
+    ]
+   },
+   {
+    "id": 60,
+    "ref": "sofa-guest:3",
+    "m": [
+     "totally spaced"
+    ]
+   },
+   {
+    "id": 61,
+    "ref": "three-photographs:7",
+    "m": [
+     "bustling"
+    ]
+   },
+   {
+    "id": 62,
+    "ref": "three-photographs:14",
+    "m": [
+     "cobblestones"
+    ]
+   },
+   {
+    "id": 63,
+    "ref": "three-photographs:40",
+    "m": [
+     "cyclists"
+    ]
+   },
+   {
+    "id": 64,
+    "ref": "three-photographs:41",
+    "m": [
+     "pillars"
+    ]
+   },
+   {
+    "id": 65,
+    "ref": "three-photographs:43",
+    "m": [
+     "basking in the evening sunlight"
+    ]
+   },
+   {
+    "id": 66,
+    "ref": "three-photographs:8",
+    "m": [
+     "tan jacket"
+    ]
+   },
+   {
+    "id": 67,
+    "ref": "three-photographs:9",
+    "m": [
+     "blouse"
+    ]
+   },
+   {
+    "id": 68,
+    "ref": "three-photographs:11",
+    "m": [
+     "radiant"
+    ]
+   },
+   {
+    "id": 69,
+    "ref": "three-photographs:10",
+    "m": [
+     "tart and sweet"
+    ]
+   },
+   {
+    "id": 70,
+    "ref": "sofa-guest:9",
+    "m": [
+     "limonoids"
+    ]
+   },
+   {
+    "id": 71,
+    "ref": "sofa-guest:8",
+    "m": [
+     "polyphenols"
+    ]
+   },
+   {
+    "id": 72,
+    "ref": "three-photographs:35",
+    "m": [
+     "hands-on activities"
+    ]
+   },
+   {
+    "id": 73,
+    "ref": "three-photographs:28",
+    "m": [
+     "silhouette"
+    ]
+   },
+   {
+    "id": 74,
+    "ref": "three-photographs:21",
+    "m": [
+     "mirror image"
+    ]
+   },
+   {
+    "id": 75,
+    "ref": "three-photographs:42",
+    "m": [
+     "attire"
+    ]
+   },
+   {
+    "id": 76,
+    "ref": "three-photographs:30",
+    "m": [
+     "in awe"
+    ]
+   },
+   {
+    "id": 77,
+    "ref": "sofa-guest:22",
+    "m": [
+     "pay-per-view"
+    ]
+   },
+   {
+    "id": 78,
+    "ref": "three-photographs:34",
+    "m": [
+     "acclaimed"
+    ]
+   },
+   {
+    "id": 79,
+    "ref": "three-photographs:15",
+    "m": [
+     "lively and vibrant"
+    ]
+   },
+   {
+    "id": 80,
+    "ref": "three-photographs:37",
+    "m": [
+     "ambience"
+    ]
+   },
+   {
+    "id": 81,
+    "ref": "three-photographs:36",
+    "m": [
+     "compact"
+    ]
+   },
+   {
+    "id": 82,
+    "ref": "office-walk:8",
+    "m": [
+     "facilitates"
+    ]
+   },
+   {
+    "id": 83,
+    "ref": "office-walk:19",
+    "m": [
+     "strives to"
+    ]
+   },
+   {
+    "id": 84,
+    "ref": "office-walk:9",
+    "m": [
+     "relishes"
+    ]
+   },
+   {
+    "id": 85,
+    "ref": "office-walk:2",
+    "m": [
+     "prevalence"
+    ]
+   },
+   {
+    "id": 86,
+    "ref": "office-walk:18",
+    "m": [
+     "In retrospect"
+    ]
+   },
+   {
+    "id": 87,
+    "ref": "office-walk:20",
+    "m": [
+     "persistence"
+    ]
+   },
+   {
+    "id": 88,
+    "ref": "office-walk:17",
+    "m": [
+     "integrity"
+    ]
+   },
+   {
+    "id": 89,
+    "ref": "three-photographs:12",
+    "m": [
+     "in the shade of"
+    ]
+   },
+   {
+    "id": 90,
+    "ref": "three-photographs:32",
+    "m": [
+     "demeanour"
+    ]
+   },
+   {
+    "id": 91,
+    "ref": "three-photographs:23",
+    "m": [
+     "conveys"
+    ]
+   },
+   {
+    "id": 92,
+    "ref": "office-walk:21",
+    "m": [
+     "of great significance"
+    ]
+   },
+   {
+    "id": 93,
+    "ref": "office-walk:22",
+    "m": [
+     "sense of fulfilment"
+    ]
+   },
+   {
+    "id": 94,
+    "ref": "sofa-guest:19",
+    "m": [
+     "tweak off on"
+    ]
+   }
+  ],
+  "cloze": [
+   {
+    "id": 1,
+    "i": 0,
+    "ans": "hectic",
+    "hint": "忙乱的，忙得不可开交的"
+   },
+   {
+    "id": 2,
+    "i": 2,
+    "ans": "gloomy",
+    "hint": "阴沉的，昏暗的"
+   },
+   {
+    "id": 3,
+    "i": 2,
+    "ans": "crap",
+    "hint": "（粗俗口语）破烂，垃圾"
+   },
+   {
+    "id": 4,
+    "i": 3,
+    "ans": "bankrupt",
+    "hint": "破产的，倒闭的"
+   },
+   {
+    "id": 5,
+    "i": 4,
+    "ans": "winding",
+    "hint": "蜿蜒的，弯弯曲曲的"
+   },
+   {
+    "id": 6,
+    "i": 4,
+    "ans": "overlooking",
+    "hint": "俯瞰，朝向（某处）"
+   },
+   {
+    "id": 7,
+    "i": 4,
+    "ans": "outnumbered",
+    "hint": "数量超过（过去式）"
+   },
+   {
+    "id": 8,
+    "i": 5,
+    "ans": "sedentary",
+    "hint": "久坐不动的"
+   },
+   {
+    "id": 9,
+    "i": 6,
+    "ans": "vivacious",
+    "hint": "活泼的，充满活力的"
+   },
+   {
+    "id": 10,
+    "i": 6,
+    "ans": "charisma",
+    "hint": "个人魅力，感召力"
+   },
+   {
+    "id": 11,
+    "i": 7,
+    "ans": "in-laws",
+    "hint": "姻亲"
+   },
+   {
+    "id": 12,
+    "i": 8,
+    "ans": "crash",
+    "hint": "（在某人家）借住、过夜"
+   },
+   {
+    "id": 13,
+    "i": 8,
+    "ans": "hurt",
+    "hint": "没坏处，试试也无妨"
+   },
+   {
+    "id": 14,
+    "i": 9,
+    "ans": "inventory",
+    "hint": "库存，存货"
+   },
+   {
+    "id": 15,
+    "i": 10,
+    "ans": "array",
+    "hint": "一系列，各种各样的"
+   },
+   {
+    "id": 16,
+    "i": 10,
+    "ans": "tray",
+    "hint": "制冰盒，冰格"
+   },
+   {
+    "id": 17,
+    "i": 10,
+    "ans": "skull",
+    "hint": "头骨，颅骨"
+   },
+   {
+    "id": 18,
+    "i": 10,
+    "ans": "green",
+    "hint": "（食物）发绿的部分"
+   },
+   {
+    "id": 19,
+    "i": 11,
+    "ans": "bomb",
+    "hint": "杀虫烟雾弹"
+   },
+   {
+    "id": 20,
+    "i": 12,
+    "ans": "construction",
+    "hint": "建筑工地"
+   },
+   {
+    "id": 21,
+    "i": 13,
+    "ans": "gradient",
+    "hint": "（颜色的）渐变"
+   },
+   {
+    "id": 22,
+    "i": 13,
+    "ans": "touch",
+    "hint": "增添一点……"
+   },
+   {
+    "id": 23,
+    "i": 13,
+    "ans": "overcast",
+    "hint": "阴天的，乌云密布的"
+   },
+   {
+    "id": 24,
+    "i": 14,
+    "ans": "contrasted",
+    "hint": "与……形成对比"
+   },
+   {
+    "id": 25,
+    "i": 14,
+    "ans": "well-lit",
+    "hint": "光线充足的，明亮的"
+   },
+   {
+    "id": 26,
+    "i": 14,
+    "ans": "serene",
+    "hint": "宁静的，安详的"
+   },
+   {
+    "id": 27,
+    "i": 15,
+    "ans": "Dig",
+    "hint": "开动，开吃"
+   },
+   {
+    "id": 28,
+    "i": 15,
+    "ans": "hotter",
+    "hint": "再不吃就凉了（幽默的催促）"
+   },
+   {
+    "id": 29,
+    "i": 17,
+    "ans": "ordeal",
+    "hint": "让某人经历磨难"
+   },
+   {
+    "id": 30,
+    "i": 18,
+    "ans": "turned",
+    "hint": "改变人生，重新做人"
+   },
+   {
+    "id": 31,
+    "i": 18,
+    "ans": "diligent",
+    "hint": "勤奋的，认真刻苦的"
+   },
+   {
+    "id": 32,
+    "i": 18,
+    "ans": "regimen",
+    "hint": "（饮食、锻炼、治疗的）计划，养生法"
+   },
+   {
+    "id": 33,
+    "i": 19,
+    "ans": "terms",
+    "hint": "就……而言，在……方面"
+   },
+   {
+    "id": 34,
+    "i": 19,
+    "ans": "pure",
+    "hint": "纯粹的"
+   },
+   {
+    "id": 35,
+    "i": 19,
+    "ans": "musicianship",
+    "hint": "音乐素养，演奏功力"
+   },
+   {
+    "id": 36,
+    "i": 20,
+    "ans": "solid",
+    "hint": "人情，帮忙（do sb a ___）"
+   },
+   {
+    "id": 37,
+    "i": 21,
+    "ans": "contemplation",
+    "hint": "沉思，深思"
+   },
+   {
+    "id": 38,
+    "i": 21,
+    "ans": "threw",
+    "hint": "使某人困惑，打乱某人的思路"
+   },
+   {
+    "id": 39,
+    "i": 22,
+    "ans": "premium",
+    "hint": "出高价，付溢价"
+   },
+   {
+    "id": 40,
+    "i": 22,
+    "ans": "grand",
+    "hint": "（口语）一千块"
+   },
+   {
+    "id": 41,
+    "i": 23,
+    "ans": "speed",
+    "hint": "快速拨号"
+   },
+   {
+    "id": 42,
+    "i": 23,
+    "ans": "counteroffer",
+    "hint": "还价，反提议"
+   },
+   {
+    "id": 43,
+    "i": 24,
+    "ans": "break",
+    "hint": "求通融，请放我一马"
+   },
+   {
+    "id": 44,
+    "i": 24,
+    "ans": "amount",
+    "hint": "再多的……也不（No ___ of）"
+   },
+   {
+    "id": 45,
+    "i": 25,
+    "ans": "asserted",
+    "hint": "断言，坚称"
+   },
+   {
+    "id": 46,
+    "i": 26,
+    "ans": "contended",
+    "hint": "主张，声称"
+   },
+   {
+    "id": 47,
+    "i": 26,
+    "ans": "conducive",
+    "hint": "有助于……的，有利于……的"
+   },
+   {
+    "id": 48,
+    "i": 26,
+    "ans": "objectors",
+    "hint": "反对者"
+   },
+   {
+    "id": 49,
+    "i": 27,
+    "ans": "opine",
+    "hint": "（正式或幽默）发表意见，认为"
+   },
+   {
+    "id": 50,
+    "i": 28,
+    "ans": "merit",
+    "hint": "价值，优点"
+   },
+   {
+    "id": 51,
+    "i": 28,
+    "ans": "undertook",
+    "hint": "承担，从事"
+   },
+   {
+    "id": 52,
+    "i": 29,
+    "ans": "board",
+    "hint": "董事会，理事会"
+   },
+   {
+    "id": 53,
+    "i": 29,
+    "ans": "deemed",
+    "hint": "认为，视为"
+   },
+   {
+    "id": 54,
+    "i": 30,
+    "ans": "ascertain",
+    "hint": "查明，弄清楚"
+   },
+   {
+    "id": 55,
+    "i": 31,
+    "ans": "unscrupulous",
+    "hint": "不择手段的，无良的"
+   },
+   {
+    "id": 56,
+    "i": 31,
+    "ans": "consent",
+    "hint": "同意，许可"
+   },
+   {
+    "id": 57,
+    "i": 31,
+    "ans": "felony",
+    "hint": "（法律）重罪"
+   },
+   {
+    "id": 58,
+    "i": 32,
+    "ans": "repercussions",
+    "hint": "（间接的）影响，后果"
+   },
+   {
+    "id": 59,
+    "i": 32,
+    "ans": "seizure",
+    "hint": "资产没收，资产查封"
+   },
+   {
+    "id": 60,
+    "i": 33,
+    "ans": "spaced",
+    "hint": "（口语）忘得一干二净"
+   },
+   {
+    "id": 61,
+    "i": 34,
+    "ans": "bustling",
+    "hint": "熙熙攘攘的，热闹繁忙的"
+   },
+   {
+    "id": 62,
+    "i": 34,
+    "ans": "cobblestones",
+    "hint": "（铺路用的）圆石，鹅卵石"
+   },
+   {
+    "id": 63,
+    "i": 35,
+    "ans": "cyclists",
+    "hint": "骑自行车的人"
+   },
+   {
+    "id": 64,
+    "i": 35,
+    "ans": "pillars",
+    "hint": "柱子，支柱"
+   },
+   {
+    "id": 65,
+    "i": 36,
+    "ans": "basking",
+    "hint": "惬意地晒太阳，沐浴在阳光里"
+   },
+   {
+    "id": 66,
+    "i": 37,
+    "ans": "tan",
+    "hint": "浅棕色的，驼色的"
+   },
+   {
+    "id": 67,
+    "i": 37,
+    "ans": "blouse",
+    "hint": "女式衬衫"
+   },
+   {
+    "id": 68,
+    "i": 37,
+    "ans": "radiant",
+    "hint": "灿烂的，容光焕发的"
+   },
+   {
+    "id": 69,
+    "i": 38,
+    "ans": "tart",
+    "hint": "酸的"
+   },
+   {
+    "id": 70,
+    "i": 38,
+    "ans": "limonoids",
+    "hint": "柠檬苦素类化合物"
+   },
+   {
+    "id": 71,
+    "i": 38,
+    "ans": "polyphenols",
+    "hint": "多酚"
+   },
+   {
+    "id": 72,
+    "i": 39,
+    "ans": "hands-on",
+    "hint": "动手的，亲身实践的"
+   },
+   {
+    "id": 73,
+    "i": 40,
+    "ans": "silhouette",
+    "hint": "（背光的）黑色轮廓，剪影"
+   },
+   {
+    "id": 74,
+    "i": 40,
+    "ans": "mirror",
+    "hint": "镜像"
+   },
+   {
+    "id": 75,
+    "i": 41,
+    "ans": "attire",
+    "hint": "服装，衣着"
+   },
+   {
+    "id": 76,
+    "i": 42,
+    "ans": "awe",
+    "hint": "敬畏，惊叹"
+   },
+   {
+    "id": 77,
+    "i": 43,
+    "ans": "pay-per-view",
+    "hint": "按次付费观看的"
+   },
+   {
+    "id": 78,
+    "i": 44,
+    "ans": "acclaimed",
+    "hint": "称赞，为……喝彩"
+   },
+   {
+    "id": 79,
+    "i": 44,
+    "ans": "vibrant",
+    "hint": "生动活泼、充满活力的"
+   },
+   {
+    "id": 80,
+    "i": 44,
+    "ans": "ambience",
+    "hint": "氛围，情调"
+   },
+   {
+    "id": 81,
+    "i": 44,
+    "ans": "compact",
+    "hint": "小巧的，紧凑的"
+   },
+   {
+    "id": 82,
+    "i": 45,
+    "ans": "facilitates",
+    "hint": "促进"
+   },
+   {
+    "id": 83,
+    "i": 46,
+    "ans": "strives",
+    "hint": "努力，力求"
+   },
+   {
+    "id": 84,
+    "i": 46,
+    "ans": "relishes",
+    "hint": "享受，津津有味地做"
+   },
+   {
+    "id": 85,
+    "i": 47,
+    "ans": "prevalence",
+    "hint": "普遍（程度），盛行"
+   },
+   {
+    "id": 86,
+    "i": 48,
+    "ans": "retrospect",
+    "hint": "回想起来，事后看来"
+   },
+   {
+    "id": 87,
+    "i": 48,
+    "ans": "persistence",
+    "hint": "坚持不懈，毅力"
+   },
+   {
+    "id": 88,
+    "i": 48,
+    "ans": "integrity",
+    "hint": "正直，诚信"
+   },
+   {
+    "id": 89,
+    "i": 49,
+    "ans": "shade",
+    "hint": "在……的阴凉处"
+   },
+   {
+    "id": 90,
+    "i": 49,
+    "ans": "demeanour",
+    "hint": "举止，神态"
+   },
+   {
+    "id": 91,
+    "i": 50,
+    "ans": "conveys",
+    "hint": "传达，表达（感受、信息）"
+   },
+   {
+    "id": 92,
+    "i": 51,
+    "ans": "significance",
+    "hint": "意义重大，非常重要"
+   },
+   {
+    "id": 93,
+    "i": 51,
+    "ans": "fulfilment",
+    "hint": "满足感，成就感"
+   },
+   {
+    "id": 94,
+    "i": 52,
+    "ans": "tweak",
+    "hint": "（俚语）冲某人发飙、失控"
+   }
+  ],
+  "breakdown": {
+   "en": "The unscrupulous Mr Voss, she discovered, had been signing other people's names on contracts without their consent, which is a felony.",
+   "points": [
+    "主干：The unscrupulous Mr Voss had been signing other people's names on contracts。",
+    "she discovered 是插入语，相当于 She discovered that ...，前后用逗号隔开。",
+    "had been signing：过去完成进行时，表示在她发现之前他一直在这么做。",
+    "without their consent：介词短语作状语，their 指 other people。",
+    "which is a felony：非限制性定语从句，which 指前面整件事。"
+   ]
+  }
+ }
+}

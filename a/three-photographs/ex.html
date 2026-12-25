@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Three Photographs and a Secret · 例句默写纸 · 外刊精读</title><style>
+:root{--bg:#FFF8F1;--fg:#3B2F2A;--muted:#8C7B71;--line:#E9D8CA;--accent:#3F86D6;--soft:#E4F0FC;--surface:#fff}
+html[data-lang="ko"]{--accent:#E8618F;--soft:#FDE6EF} html[data-lang="ja"]{--accent:#3F9E6C;--soft:#DFF3E7} html[data-lang="yue"]{--accent:#D9693A;--soft:#FCE9DE}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 ui-rounded,'SF Pro Rounded',system-ui,-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.in{max-width:820px;margin:0 auto;padding:24px 16px 56px}
+.top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.back{color:var(--muted);text-decoration:none;font-weight:700;font-size:14px}
+.btn,.prev{appearance:none;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;line-height:1.2;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn{border:0;background:var(--accent);color:#fff} .prev{border:2px solid var(--line);background:var(--surface);color:var(--muted);padding:6px 14px;font-size:13px}
+h1{margin:6px 0 2px;font-weight:800;font-size:24px;line-height:1.3} h2{margin:0 0 6px;font-size:18px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px;padding:12px 14px;background:var(--surface);border-radius:16px}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600}
+.sheet{background:var(--surface);border-radius:16px;padding:16px 18px}
+.blk{margin:0 0 6px;color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.04em}
+.q{break-inside:avoid;page-break-inside:avoid;margin:0 0 12px}
+.zh{margin:0;font-size:15.5px;line-height:1.6} .zh b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 13px ui-monospace,Menlo,monospace}
+.hint{display:none;margin:2px 0 0 1.9em;color:var(--muted);font-size:12.5px}
+.hints .hint{display:block}
+.ln{height:30px;margin-left:1.9em;border-bottom:1px solid #C9B8AA}
+.gap{height:8px}
+.ans{margin-top:22px}
+.noans .ans{display:none}
+.a{margin:0 0 6px;font:400 15px/1.55 Georgia,'Times New Roman',serif} .a b{display:inline-block;min-width:1.8em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.a .r{display:block;margin-left:2.2em;color:var(--muted);font:400 12.5px/1.5 ui-rounded,system-ui,sans-serif}
+.foot{margin:12px 0 0;color:var(--muted);font-size:12.5px}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff} .in{max-width:none;padding:0} .noprint{display:none!important}
+  h1{font-size:16px;margin:0} .sub{font-size:9.5px;margin:0 0 6px}
+  .sheet{padding:0;border-radius:0}
+  .zh{font-size:11.5px} .zh b{font-size:10px} .hint{font-size:9.5px}
+  .q{margin:0 0 7px} .ln{height:8.5mm;border-bottom-color:#999}
+  .ans{margin-top:0;break-before:page;page-break-before:always}
+  h2{font-size:14px} .a{font-size:11px;margin:0 0 3px} .a b{font-size:9px} .a .r{font-size:9.5px}
+  .foot{display:none}
+}
+
+.sheet{counter-reset:q}
+.it{break-inside:avoid;page-break-inside:avoid;margin:0 0 8px;counter-increment:q}
+.zh2{margin:0;font-size:14.5px;line-height:1.55}
+.zh2::before,.a::before{display:inline-block;min-width:2em;color:var(--muted);font:700 12px ui-monospace,Menlo,monospace}
+.zh2::before{content:counter(q)}
+.cl{margin:2px 0 0 2em;font:400 15px/1.9 Georgia,'Times New Roman',serif}
+.cl u{display:inline-block;min-width:5em;border-bottom:1px solid #777;text-decoration:none;color:transparent}
+.it .ln{margin-left:2em}
+.m-cloze .ln,.m-sent .cl{display:none}
+.one .e1{display:none}
+.list{counter-reset:a}
+.a{counter-increment:a} .a::before{content:counter(a)}
+#mm{position:absolute;left:-9999px;top:0;width:1px;height:277mm}
+.tip{margin:0 0 12px;color:var(--muted);font-size:13px}
+/* print: explicit pages (div.pg) each with two (or three) side-by-side columns (div.col); the script fills them in order and
+   picks the largest type that fits. No CSS multi-column: Safari/WebKit lays columns out wrongly when printing. */
+@page{size:A4;margin:10mm}
+body.printing{background:#fff}
+.printing .in{width:186mm;max-width:none;padding:0;margin:0 auto;line-height:1.35}
+.printing .top,.printing .ctl,.printing .foot,.printing .tip,.printing .sheet,.printing .in > h1,.printing .in > .sub{display:none}
+.pages{display:none}
+.printing .pages{display:block}
+.pg{break-after:page;page-break-after:always;overflow:hidden}
+.pg:last-child{break-after:auto;page-break-after:auto}
+@media screen{.printing .pg{margin-bottom:10mm;padding-bottom:8mm;border-bottom:1px dashed #999}}
+.pg h1{font-size:1.5em;margin:0} .pg .sub{font-size:.85em;margin:0 0 .5em}
+.cols{display:flex;gap:5mm;align-items:flex-start}
+.col{flex:1 1 0;min-width:0;overflow:hidden}
+.col + .col{border-left:.3pt solid #ccc;padding-left:2.5mm}
+.pg .it{margin:0 0 .5em}
+.pg .zh2{font-size:1em;line-height:1.3} .pg .zh2::before,.pg .a::before{font-size:.85em}
+.pg .cl{font-size:1.05em;line-height:1.85;margin:0 0 0 2em}
+.pg .it .ln{height:2.3em;margin-left:2em;border-bottom:.4pt solid #888}
+.pg h2{font-size:1.2em;margin:0 0 .3em}
+.pg .a{font-size:1em;margin:0 0 .25em} .pg .a .r{font-size:.85em}
+.pg .zh2::before{content:attr(data-n)} .pg .a::before{content:attr(data-n)}
+@media print{.noprint{display:none!important}}
+</style></head><body class="m-sent"><div class="in"><div class="top noprint"><a class="back" href="./#words">‹ 回到文章</a><span><a class="prev" href="list.html">单词表</a> <button class="prev" type="button" id="prevBtn">预览打印效果</button> <button class="btn" type="button" id="printBtn">打印 / 存成 PDF</button></span></div><h1>Three Photographs and a Secret · 例句默写纸</h1><p class="sub">2026-12-25 · 生词例句 · 看中文写出英文例句（或填出空着的词），写完再看最后的答案。　姓名 ________　日期 ________</p><div class="ctl noprint"><label><input type="radio" name="mode" value="sent"> 整句默写（看中文写整句）</label><label><input type="radio" name="mode" value="cloze"> 挖空填词（句子里空出生词）</label><label><input type="checkbox" id="one"> 每个词只要 1 句</label><label><input type="checkbox" id="withans"> 附答案（另起一页）</label></div><p class="tip noprint">打印：点“预览打印效果”→“打印”，打印设置里选“双面打印”。默写占一张纸的正反两面，答案在第三页（单独一张）。</p><div class="sheet"><div class="qs" id="qs1"><div class="it e0"><p class="zh2">这家公司去年破产了。</p><p class="cl">The company went <u>bankrupt</u> last year.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">高房租可能让小店破产。</p><p class="cl">High rents could make small shops <u>bankrupt</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">夏天游客比本地人还多。</p><p class="cl">Tourists <u>outnumber</u> locals in summer.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">对方人数是我们的三倍。</p><p class="cl">We were <u>outnumbered</u> three to one.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">灰色的天空让街道显得阴沉。</p><p class="cl">The grey sky makes the street look <u>gloomy</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">你今天怎么这么闷闷不乐？</p><p class="cl">Why are you so <u>gloomy</u> today?</p><div class="ln"></div></div><div class="it e0"><p class="zh2">董事会批准了这项计划。</p><p class="cl">The <u>board</u> approved the plan.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她是一家慈善机构的理事。</p><p class="cl">She sits on the <u>board</u> of a charity.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这家店卖各种各样的奶酪。</p><p class="cl">The shop sells <u>an array of</u> cheeses.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">学生可以从众多课程中选择。</p><p class="cl">Students can choose from <u>a wide array of</u> courses.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">这座桥被认定为不安全。</p><p class="cl">The bridge was <u>deemed</u> unsafe.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">如果认为有必要，我们会修改规则。</p><p class="cl">We will change the rules if we <u>deem</u> it necessary.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">市场里满是购物的人。</p><p class="cl">The market is <u>bustling with</u> shoppers.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我在一座繁忙的港口城市长大。</p><p class="cl">I grew up in a <u>bustling</u> port city.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">他穿着一条浅棕色裤子。</p><p class="cl">He is wearing <u>tan</u> trousers.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她的驼色包和鞋子很搭。</p><p class="cl">Her <u>tan</u> bag matches her shoes.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她穿了一件真丝衬衫去面试。</p><p class="cl">She wore a silk <u>blouse</u> to the interview.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这件衬衫需要熨一下。</p><p class="cl">This <u>blouse</u> needs ironing.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这些莓果太酸，不加糖没法吃。</p><p class="cl">These berries are too <u>tart</u> to eat without sugar.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们回家路上买了两个蛋挞。</p><p class="cl">We bought two egg <u>tarts</u> on the way home.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她对我们露出灿烂的笑容。</p><p class="cl">She gave us a <u>radiant</u> smile.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">新娘容光焕发。</p><p class="cl">The bride looked <u>radiant</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们在一棵老橡树的树荫下吃了午饭。</p><p class="cl">We had lunch <u>in the shade of</u> an old oak.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">阴凉处凉快多了。</p><p class="cl">It's much cooler <u>in the shade</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">白墙和深色地板形成了对比。</p><p class="cl">The white walls <u>contrasted with</u> the dark floor.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">与嘈杂的街道相反，花园里一片寂静。</p><p class="cl"><u>In contrast to</u> the noisy street, the garden was silent.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">我们沿着一条狭窄的石板老街走。</p><p class="cl">We walked down a narrow <u>cobblestone</u> street.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">下雨时圆石路很滑。</p><p class="cl">The <u>cobblestones</u> are slippery when it rains.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">老港口如今是一片充满活力的区域。</p><p class="cl">The old port is now a <u>lively and vibrant</u> area.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她用鲜艳的颜色作画。</p><p class="cl">She paints in <u>vibrant</u> colours.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">工地上每个人都必须戴安全帽。</p><p class="cl">Everyone on the <u>construction site</u> must wear a hard hat.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我公寓旁边有个很吵的工地。</p><p class="cl">There is a noisy <u>construction site</u> next to my flat.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">我们订了一间能俯瞰大海的房间。</p><p class="cl">We booked a room <u>overlooking</u> the sea.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这家咖啡馆俯瞰着主广场。</p><p class="cl">The café <u>overlooks</u> the main square.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">整个下午都是阴天。</p><p class="cl">The sky was <u>overcast</u> all afternoon.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">那是个又冷又阴的早晨。</p><p class="cl">It was a cold, <u>overcast</u> morning.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">海报底色是由蓝到绿的渐变。</p><p class="cl">The poster has a blue-to-green <u>gradient</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这条路坡度很陡。</p><p class="cl">The road has a steep <u>gradient</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">一条蜿蜒的公路穿过群山。</p><p class="cl">A <u>winding</u> road runs through the mountains.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">我们爬上盘旋的楼梯到了顶层。</p><p class="cl">We climbed the <u>winding</u> staircase to the top.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">湖面映出群山的倒影。</p><p class="cl">The lake shows a <u>mirror image</u> of the mountains.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这两栋房子左右对称，如同镜像。</p><p class="cl">The two houses are <u>mirror images</u> of each other.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她坐在窗边静静沉思。</p><p class="cl">She sat by the window <u>in quiet contemplation</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这座花园适合休息和沉思。</p><p class="cl">The garden is a place for rest and <u>contemplation</u>.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">这张照片传达出孤独感。</p><p class="cl">The photo <u>conveys</u> a sense of loneliness.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">言语无法表达我有多感激。</p><p class="cl">Words cannot <u>convey</u> how grateful I am.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">花给房间增添了一抹色彩。</p><p class="cl">The flowers <u>add a touch of</u> colour to the room.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他的声音里带着一丝悲伤。</p><p class="cl">There was <u>a touch of</u> sadness in his voice.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">清晨的湖面宁静安详。</p><p class="cl">The lake looks <u>serene</u> in the morning.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她神情安详。</p><p class="cl">Her face was <u>serene</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">最后一个问题把我弄懵了。</p><p class="cl">The last question <u>threw me off</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">别被他的口音弄糊涂了。</p><p class="cl">Don't be <u>thrown off</u> by his accent.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">走路回家时走光线充足的街道。</p><p class="cl">Walk home along <u>well-lit</u> streets.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">厨房现代又明亮。</p><p class="cl">The kitchen is modern and <u>well lit</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">树的剪影在夕阳下十分突出。</p><p class="cl">The <u>silhouette</u> of the tree stands out against the sunset.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我们只能看见两个人的轮廓。</p><p class="cl">We could see only the <u>silhouettes</u> of two people.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">头盔保护你的头骨。</p><p class="cl">A helmet protects your <u>skull</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他们在洞里发现了一个动物头骨。</p><p class="cl">They found an animal <u>skull</u> in the cave.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我们惊叹地望着群山。</p><p class="cl">We gazed at the mountains <u>in awe</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">寺庙的规模令游客心生敬畏。</p><p class="cl">The size of the temple fills visitors with <u>awe</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">警方正在查明起火原因。</p><p class="cl">Police are trying to <u>ascertain</u> the cause of the fire.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">我看到了一个我判断是狐狸的东西。</p><p class="cl">I saw what I <u>ascertained</u> to be a fox.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">那位护士举止沉着友善。</p><p class="cl">The nurse has a calm and friendly <u>demeanour</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">他一看到警察神态就变了。</p><p class="cl">His <u>demeanour</u> changed when he saw the police.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这个决定带来了严重后果。</p><p class="cl">The decision had serious <u>repercussions</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">失去港口会影响整个地区。</p><p class="cl">Losing the port would have <u>repercussions</u> for the whole region.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">这部电影广受好评。</p><p class="cl">The film was widely <u>acclaimed</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她的第一部小说赢得了评论界的好评。</p><p class="cl">Her first novel won critical <u>acclaim</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">孩子通过动手活动学得最好。</p><p class="cl">Children learn best through <u>hands-on activities</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这份工作给了我实践经验。</p><p class="cl">The job gave me <u>hands-on</u> experience.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">我为旅行买了一台小型相机。</p><p class="cl">I bought a <u>compact</u> camera for the trip.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">这套公寓小巧但舒适。</p><p class="cl">The flat is <u>compact</u> but comfortable.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">这家餐厅氛围轻松。</p><p class="cl">The restaurant has a relaxed <u>ambience</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">蜡烛给房间增添了浪漫情调。</p><p class="cl">Candles give the room a romantic <u>ambience</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">她是个勤奋的学生。</p><p class="cl">She is a <u>diligent</u> student.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">多年勤奋练习使他成为优秀的钢琴家。</p><p class="cl">Years of <u>diligent</u> practice made him a fine pianist.</p><div class="ln"></div><div class="ln"></div></div><div class="it e0"><p class="zh2">医生给他定了严格的养生计划。</p><p class="cl">The doctor put him on a strict <u>regimen</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">游泳是她每日锻炼计划的一部分。</p><p class="cl">Swimming is part of her daily <u>regimen</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">几个骑自行车的人正沿着河边骑行。</p><p class="cl">Several <u>cyclists</u> are riding along the river.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">司机停下来让一位骑车人先过。</p><p class="cl">The driver stopped to let a <u>cyclist</u> pass.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">屋顶由四根石柱支撑。</p><p class="cl">The roof is supported by four stone <u>pillars</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">她是当地社区的中坚人物。</p><p class="cl">She is a <u>pillar</u> of the local community.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">请来宾着正装出席。</p><p class="cl">Guests are asked to wear formal <u>attire</u>.</p><div class="ln"></div></div><div class="it e1"><p class="zh2">舞者们身着传统服装。</p><p class="cl">The dancers are in traditional <u>attire</u>.</p><div class="ln"></div></div><div class="it e0"><p class="zh2">游客们正在沙滩上惬意地晒太阳。</p><p class="cl">Tourists are <u>basking in the sunlight</u> on the beach.</p><div class="ln"></div><div class="ln"></div></div><div class="it e1"><p class="zh2">球队陶醉在球迷的赞美声中。</p><p class="cl">The team <u>basked in</u> the praise of their fans.</p><div class="ln"></div></div></div><div class="ans"><h2>答案（例句原文，生词加粗）</h2><div class="list"><p class="a e0">The company went <strong>bankrupt</strong> last year.</p><p class="a e1">High rents could make small shops <strong>bankrupt</strong>.</p><p class="a e0">Tourists <strong>outnumber</strong> locals in summer.</p><p class="a e1">We were <strong>outnumbered</strong> three to one.</p><p class="a e0">The grey sky makes the street look <strong>gloomy</strong>.</p><p class="a e1">Why are you so <strong>gloomy</strong> today?</p><p class="a e0">The <strong>board</strong> approved the plan.</p><p class="a e1">She sits on the <strong>board</strong> of a charity.</p><p class="a e0">The shop sells <strong>an array of</strong> cheeses.</p><p class="a e1">Students can choose from <strong>a wide array of</strong> courses.</p><p class="a e0">The bridge was <strong>deemed</strong> unsafe.</p><p class="a e1">We will change the rules if we <strong>deem</strong> it necessary.</p><p class="a e0">The market is <strong>bustling with</strong> shoppers.</p><p class="a e1">I grew up in a <strong>bustling</strong> port city.</p><p class="a e0">He is wearing <strong>tan</strong> trousers.</p><p class="a e1">Her <strong>tan</strong> bag matches her shoes.</p><p class="a e0">She wore a silk <strong>blouse</strong> to the interview.</p><p class="a e1">This <strong>blouse</strong> needs ironing.</p><p class="a e0">These berries are too <strong>tart</strong> to eat without sugar.</p><p class="a e1">We bought two egg <strong>tarts</strong> on the way home.</p><p class="a e0">She gave us a <strong>radiant</strong> smile.</p><p class="a e1">The bride looked <strong>radiant</strong>.</p><p class="a e0">We had lunch <strong>in the shade of</strong> an old oak.</p><p class="a e1">It's much cooler <strong>in the shade</strong>.</p><p class="a e0">The white walls <strong>contrasted with</strong> the dark floor.</p><p class="a e1"><strong>In contrast to</strong> the noisy street, the garden was silent.</p><p class="a e0">We walked down a narrow <strong>cobblestone</strong> street.</p><p class="a e1">The <strong>cobblestones</strong> are slippery when it rains.</p><p class="a e0">The old port is now a <strong>lively and vibrant</strong> area.</p><p class="a e1">She paints in <strong>vibrant</strong> colours.</p><p class="a e0">Everyone on the <strong>construction site</strong> must wear a hard hat.</p><p class="a e1">There is a noisy <strong>construction site</strong> next to my flat.</p><p class="a e0">We booked a room <strong>overlooking</strong> the sea.</p><p class="a e1">The café <strong>overlooks</strong> the main square.</p><p class="a e0">The sky was <strong>overcast</strong> all afternoon.</p><p class="a e1">It was a cold, <strong>overcast</strong> morning.</p><p class="a e0">The poster has a blue-to-green <strong>gradient</strong>.</p><p class="a e1">The road has a steep <strong>gradient</strong>.</p><p class="a e0">A <strong>winding</strong> road runs through the mountains.</p><p class="a e1">We climbed the <strong>winding</strong> staircase to the top.</p><p class="a e0">The lake shows a <strong>mirror image</strong> of the mountains.</p><p class="a e1">The two houses are <strong>mirror images</strong> of each other.</p><p class="a e0">She sat by the window <strong>in quiet contemplation</strong>.</p><p class="a e1">The garden is a place for rest and <strong>contemplation</strong>.</p><p class="a e0">The photo <strong>conveys</strong> a sense of loneliness.</p><p class="a e1">Words cannot <strong>convey</strong> how grateful I am.</p><p class="a e0">The flowers <strong>add a touch of</strong> colour to the room.</p><p class="a e1">There was <strong>a touch of</strong> sadness in his voice.</p><p class="a e0">The lake looks <strong>serene</strong> in the morning.</p><p class="a e1">Her face was <strong>serene</strong>.</p><p class="a e0">The last question <strong>threw me off</strong>.</p><p class="a e1">Don't be <strong>thrown off</strong> by his accent.</p><p class="a e0">Walk home along <strong>well-lit</strong> streets.</p><p class="a e1">The kitchen is modern and <strong>well lit</strong>.</p><p class="a e0">The <strong>silhouette</strong> of the tree stands out against the sunset.</p><p class="a e1">We could see only the <strong>silhouettes</strong> of two people.</p><p class="a e0">A helmet protects your <strong>skull</strong>.</p><p class="a e1">They found an animal <strong>skull</strong> in the cave.</p><p class="a e0">We gazed at the mountains <strong>in awe</strong>.</p><p class="a e1">The size of the temple fills visitors with <strong>awe</strong>.</p><p class="a e0">Police are trying to <strong>ascertain</strong> the cause of the fire.</p><p class="a e1">I saw what I <strong>ascertained</strong> to be a fox.</p><p class="a e0">The nurse has a calm and friendly <strong>demeanour</strong>.</p><p class="a e1">His <strong>demeanour</strong> changed when he saw the police.</p><p class="a e0">The decision had serious <strong>repercussions</strong>.</p><p class="a e1">Losing the port would have <strong>repercussions</strong> for the whole region.</p><p class="a e0">The film was widely <strong>acclaimed</strong>.</p><p class="a e1">Her first novel won critical <strong>acclaim</strong>.</p><p class="a e0">Children learn best through <strong>hands-on activities</strong>.</p><p class="a e1">The job gave me <strong>hands-on</strong> experience.</p><p class="a e0">I bought a <strong>compact</strong> camera for the trip.</p><p class="a e1">The flat is <strong>compact</strong> but comfortable.</p><p class="a e0">The restaurant has a relaxed <strong>ambience</strong>.</p><p class="a e1">Candles give the room a romantic <strong>ambience</strong>.</p><p class="a e0">She is a <strong>diligent</strong> student.</p><p class="a e1">Years of <strong>diligent</strong> practice made him a fine pianist.</p><p class="a e0">The doctor put him on a strict <strong>regimen</strong>.</p><p class="a e1">Swimming is part of her daily <strong>regimen</strong>.</p><p class="a e0">Several <strong>cyclists</strong> are riding along the river.</p><p class="a e1">The driver stopped to let a <strong>cyclist</strong> pass.</p><p class="a e0">The roof is supported by four stone <strong>pillars</strong>.</p><p class="a e1">She is a <strong>pillar</strong> of the local community.</p><p class="a e0">Guests are asked to wear formal <strong>attire</strong>.</p><p class="a e1">The dancers are in traditional <strong>attire</strong>.</p><p class="a e0">Tourists are <strong>basking in the sunlight</strong> on the beach.</p><p class="a e1">The team <strong>basked in</strong> the praise of their fans.</p></div></div></div><p class="foot">选项会记住，下次打开还是这样。</p></div><div id="mm"></div><script>
+/* 例句默写纸. Options: 整句默写 / 挖空填词, one example per word, answers. Print (or 预览): the exercise is split over two pages
+   (front and back of one sheet) with the largest type that fits, page 1 filled first; the answers follow on a new page. If even
+   two pages are not enough, one example per word is used (and the preview says so). */
+(function(){
+  var b = document.body, root = document.documentElement, key = 'wk-ex-print', st = {mode:'sent', one:false, ans:true};
+  try { var r = JSON.parse(localStorage.getItem(key) || 'null'); if (r) st = {mode:r.mode === 'cloze' ? 'cloze' : 'sent', one:!!r.one, ans:r.ans !== false}; } catch (e) {}
+  var M = document.querySelectorAll('input[name=mode]'), one = document.getElementById('one'), ans = document.getElementById('withans');
+  function draw(){
+    b.classList.toggle('m-sent', st.mode === 'sent'); b.classList.toggle('m-cloze', st.mode === 'cloze');
+    b.classList.toggle('one', st.one); b.classList.toggle('noans', !st.ans);
+    M.forEach(function(x){ x.checked = x.value === st.mode; }); one.checked = st.one; ans.checked = st.ans;
+  }
+  function save(){ try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} }
+  M.forEach(function(x){ x.addEventListener('change', function(){ st.mode = x.value; save(); draw(); }); });
+  one.addEventListener('change', function(){ st.one = one.checked; save(); draw(); });
+  ans.addEventListener('change', function(){ st.ans = ans.checked; save(); draw(); });
+
+  /* print layout: copies of the visible items are laid into explicit pages and columns (measured on screen in mm-sized boxes) */
+  var inn = document.querySelector('.in'), pages = document.createElement('div'); pages.className = 'pages'; inn.appendChild(pages);
+  var SPARE = 0.95, auto1 = false, over = false, preview = false;
+  function H(){ return document.getElementById('mm').getBoundingClientRect().height * SPARE; }
+  function visible(sel){ return [].slice.call(document.querySelectorAll(sel)).filter(function(x){ return getComputedStyle(x).display !== 'none'; }); }
+  /* lay `els` (clones) into pages of `ncol` columns at font size fs; returns the number of pages used */
+  function layout(els, ncol, fs, head, maxPages){
+    pages.innerHTML = '';
+    var pgNo = 0, pg, cols, ci, avail;
+    function newPage(){
+      pg = document.createElement('div'); pg.className = 'pg'; pg.style.fontSize = fs + 'px'; pages.appendChild(pg);
+      if (pgNo === 0 && head) pg.appendChild(head.cloneNode(true));
+      var row = document.createElement('div'); row.className = 'cols'; pg.appendChild(row);
+      cols = []; for (var c = 0; c < ncol; c++){ var d = document.createElement('div'); d.className = 'col'; row.appendChild(d); cols.push(d); }
+      avail = H() - (row.getBoundingClientRect().top - pg.getBoundingClientRect().top);
+      ci = 0; pgNo++;
+    }
+    newPage();
+    for (var k = 0; k < els.length; k++){
+      var el = els[k]; cols[ci].appendChild(el);
+      if (cols[ci].scrollHeight > avail && cols[ci].children.length > 1){     /* full: move it to the next column / page */
+        cols[ci].removeChild(el);
+        if (++ci >= ncol){ if (pgNo >= maxPages) return 99; newPage(); }
+        cols[ci].appendChild(el);
+      }
+    }
+    return pgNo;
+  }
+  function clones(sel, attr){
+    var n = 0;
+    return visible(sel).map(function(x){ var c = x.cloneNode(true); n++; var t = c.querySelector(attr) || c; t.setAttribute('data-n', n); return c; });
+  }
+  var ansPage = null;
+  function header(){ var d = document.createElement('div'); d.appendChild(document.querySelector('h1').cloneNode(true)); d.appendChild(document.querySelector('.sub').cloneNode(true)); return d; }
+  function fitEx(){
+    var head = header();
+    var cols = st.mode === 'cloze' ? [2, 3] : [2];
+    for (var c = 0; c < cols.length; c++)
+      for (var f = 14; f >= 7.5; f -= 0.25){ var els = clones('#qs1 .it', '.zh2'); if (layout(els, cols[c], f, head, 2) <= 2) return true; }
+    return false;
+  }
+  function fitAns(){
+    var exPages = [].slice.call(pages.children);
+    var h2 = document.querySelector('.ans h2');
+    for (var f = 12; f >= 6; f -= 0.25){
+      var els = clones('.ans .a', '.a');
+      var keep = document.createDocumentFragment(); exPages.forEach(function(p){ keep.appendChild(p); });
+      var n = layout(els, 2, f, h2, 1);
+      var ap = pages.firstChild;
+      pages.insertBefore(keep, ap);
+      if (n <= 1) return;
+      pages.removeChild(ap);
+    }
+  }
+  function tipText(){
+    var t = document.getElementById('ptip'); if (!t) return;
+    t.textContent = over ? '这课词太多，两面也放不下，会多出一页。' : auto1 ? '两句放不下两面，已自动改成每个词 1 句。' : '';
+    t.style.display = t.textContent ? '' : 'none';
+  }
+  function fit(){
+    b.classList.add('printing'); auto1 = over = false;
+    if (!fitEx()){
+      if (!st.one){ b.classList.add('one'); auto1 = true; }
+      if (!fitEx()){ over = true; layout(clones('#qs1 .it', '.zh2'), st.mode === 'cloze' ? 3 : 2, 7.5, header(), 9); }
+    }
+    if (st.ans) fitAns();
+    tipText();
+  }
+  function clear(){ b.classList.remove('printing'); pages.innerHTML = ''; if (auto1){ auto1 = false; draw(); } }
+  window.addEventListener('beforeprint', function(){ if (!preview) fit(); });
+  window.addEventListener('afterprint', function(){ if (!preview) clear(); });
+  document.getElementById('prevBtn').addEventListener('click', function(){
+    preview = true; fit();
+    var old = document.getElementById('pbar'); if (old) old.remove();
+    var bar = document.createElement('div'); bar.className = 'noprint'; bar.id = 'pbar';
+    bar.style.cssText = 'position:fixed;top:10px;right:10px;z-index:9;display:flex;gap:6px;align-items:center';
+    bar.innerHTML = '<span id="ptip" style="font-size:12px;color:#8C7B71;background:#fff;padding:4px 8px;border-radius:8px"></span><button class="prev" type="button">退出预览</button> <button class="btn" type="button">打印 / 存成 PDF</button>';
+    bar.children[1].onclick = function(){ preview = false; clear(); bar.remove(); };
+    bar.children[2].onclick = function(){ window.print(); };
+    document.body.appendChild(bar);
+    tipText();
+    window.scrollTo(0, 0);
+  });
+  document.getElementById('printBtn').addEventListener('click', function(){ window.print(); });
+  draw();
+})();
+</script></body></html>
